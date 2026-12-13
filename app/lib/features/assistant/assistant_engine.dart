@@ -3,6 +3,7 @@ import '../../services/ai/ai_agent.dart';
 import '../../services/ai/ai_model.dart';
 import '../../services/ai/ai_prompts.dart';
 import '../../services/ai/ai_safety.dart';
+import '../../services/ml/trade_classifier.dart';
 import 'assistant_intent.dart';
 import 'assistant_search.dart';
 
@@ -17,7 +18,20 @@ class AssistantReply {
     this.aiFailure,
     this.aiFailureDetail = '',
     this.missingTrades = const {},
+    this.offTopic = false,
   });
+
+  /// Refused as off-topic (FR-157, BR-52): see [AssistantEngine.answer].
+  /// Nothing was searched, and nothing was sent to a model.
+  const AssistantReply.refused({required this.query})
+    : jobs = const [],
+      workers = const [],
+      prose = null,
+      model = null,
+      aiFailure = null,
+      aiFailureDetail = '',
+      missingTrades = const {},
+      offTopic = true;
 
   /// What was searched for — what the app's own sentence describes when the
   /// model wrote none.
@@ -45,6 +59,8 @@ class AssistantReply {
   /// reach this worker — Section 8 — and the way to change that is to add the
   /// trade, which the screen says.
   final Set<JobTag> missingTrades;
+
+  final bool offTopic;
 
   bool get isHelp => query.intent == AssistantIntent.unclear;
 }
@@ -87,13 +103,35 @@ class AssistantEngine {
   /// to be shown.
   static const setAside = 'set_aside';
 
+  /// With a [classifier], an off-topic request is refused before anything
+  /// else happens: no search, and no model asked — a model asked anything
+  /// may answer anything. Without one (it could not be loaded, or a test
+  /// leaves it out) the word list and the model answer as before.
+  ///
+  /// **Off-topic is when both say so**: the classifier reads `off_topic`
+  /// and the word list finds nothing the app is for in it — no trade, work,
+  /// worker, place near by, voice note or own post
+  /// ([AssistantIntentReader.namesWork]). The classifier alone is not
+  /// enough. It learned from job descriptions ("the kitchen tap is
+  /// leaking"), and reads short searches — "plumber chahiye", "find work",
+  /// "who is good near me" — as off-topic, which are exactly what the word
+  /// list knows. A question with a trade word that is not a request ("how do
+  /// I fix a pipe myself") then gets a search, not an answer: nothing
+  /// outside the app is said.
   Future<AssistantReply> answer(
     String text, {
     required AssistantData data,
     AiModel? model,
     String language = 'en',
+    TradeClassifier? classifier,
   }) async {
     final request = AiSafety.userText(text);
+    if ((classifier?.classify(request)?.isOffTopic ?? false) &&
+        !reader.namesWork(request, isWorker: data.isWorker)) {
+      return const AssistantReply.refused(
+        query: AssistantQuery(intent: AssistantIntent.unclear),
+      );
+    }
     if (model != null) {
       try {
         return await _withModel(request, data, model, language);

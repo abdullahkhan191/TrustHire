@@ -39,6 +39,7 @@ import 'package:trust_hire/services/bid_repository.dart';
 import 'package:trust_hire/services/job_repository.dart';
 import 'package:trust_hire/services/local_store.dart';
 import 'package:trust_hire/services/media_store.dart';
+import 'package:trust_hire/services/ml/trade_classifier.dart';
 
 import 'support/fake_ai.dart';
 import 'support/harness.dart';
@@ -620,9 +621,13 @@ void main() {
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
 
+      TradeClassifier.forget();
       await tester.pumpWidget(
         appHarness(store: store, child: const AssistantScreen()),
       );
+      // The trade classifier is read as the screen opens; wait for it, so
+      // what is refused does not depend on how fast the file was read.
+      await tester.runAsync(TradeClassifier.load);
       await tester.pumpAndSettle();
 
       await tester.tap(find.text('Who can fix wiring?'));
@@ -646,8 +651,12 @@ void main() {
         reason: 'painting is not one of the device account\'s trades',
       );
 
+      // Not about work: refused by the trade classifier (FR-157).
       await ask('What is the weather?');
-      expect(find.textContaining('I can find open jobs'), findsOneWidget);
+      expect(
+        find.textContaining('I can only help with TrustHire'),
+        findsOneWidget,
+      );
     });
   });
 

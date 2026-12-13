@@ -10,14 +10,15 @@ University Islamabad.
 app/                     Flutter app (Android first, also builds for web)
   lib/                   Source: models, app (controllers), features, services, core, widgets
   test/                  Widget and unit tests
-  assets/                Demo data, fonts, images, audio
+  assets/                Demo data, fonts, images, audio, the trade classifier
   tool/                  Scripts that generate assets and check the tests
 backend/
   database/              PostgreSQL schema: migrations/, test/, tool/
   ai-worker/             Cloudflare Worker between the app and the AI model
   stripe/                Creates Stripe test-mode payment links
 ml/
-  trade_classifier/      Trained model: job text to trade or off-topic (see its README)
+  trade_classifier/      Trained model: job text to trade or off-topic (see its README);
+                         the app runs it from app/assets/ml/
 docs/
   product/               Overview, demo script, list of claims the app makes
   design/                Design system and brand guidelines

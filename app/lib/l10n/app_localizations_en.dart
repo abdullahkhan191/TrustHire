@@ -668,6 +668,9 @@ class AppStringsEn extends AppStrings {
   String get tagsHelp => 'Choose 1 to 3. This decides who sees your job.';
 
   @override
+  String get tradeSuggestion => 'From your words, this sounds like:';
+
+  @override
   String get tagsRequired => 'Choose at least one kind of work.';
 
   @override
@@ -2249,6 +2252,10 @@ class AppStringsEn extends AppStrings {
   @override
   String get assistantHelp =>
       'I can find open jobs, and people in the directory. Try “painting jobs near me” or “who can fix wiring?”';
+
+  @override
+  String get assistantOffTopic =>
+      'I can only help with TrustHire: finding work, and people to do it. Try “painting jobs near me”.';
 
   @override
   String assistantFoundJobs(int count, String what) {

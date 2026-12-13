@@ -13,7 +13,18 @@
   Roman Urdu and Urdu that gives a job's trade, marks a question about the app,
   or refuses anything else. Dataset, training script and results included
   (test accuracy 0.75; 87% of off-topic questions refused on a separate
-  challenge set). Not connected to the app yet.
+  challenge set).
+- The trade classifier runs in the app, on the phone
+  (`app/lib/services/ml/trade_classifier.dart`, model in `app/assets/ml/`):
+  - The assistant refuses a question outside the app (FR-157) before searching
+    or asking an AI model: "I can only help with TrustHire". It refuses only
+    when the classifier says off-topic and the word list finds no trade, work,
+    worker, "near me", voice note or own post, because the classifier reads
+    short searches like "plumber chahiye" as off-topic.
+  - The job form suggests the trade its title and message describe; tapping
+    the suggestion adds it. It is never chosen for the user.
+  - Tests ATC-45 to ATC-49, including one that checks the app gives the class
+    scikit-learn gives for all 1,454 sentences.
 
 ## [0.39.1] - 2026-12-13
 

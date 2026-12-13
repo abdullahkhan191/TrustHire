@@ -13,8 +13,18 @@ It is meant for two things in the app:
   rules") before it reaches the language model, so the assistant answers only
   job and app questions.
 
-It is not connected to the app yet. `results/model.json` holds everything the
-app needs to run it on the phone.
+Both are in the app. `export_for_app.py` copies `results/model.json` to
+`app/assets/ml/trade_classifier.json`, and the app runs it on the phone
+(`app/lib/services/ml/trade_classifier.dart`). The app's test
+`app/test/trade_classifier_test.dart` checks that it gives the class this
+script gives for every one of the 1,454 sentences.
+
+In the assistant, the model alone does not decide a refusal. It was trained on
+job descriptions ("the kitchen tap is leaking"), and reads short searches such
+as "plumber chahiye", "who can fix wiring?" or "find work" as off-topic. So a
+question is refused only when the model says `off_topic` **and** the app's
+word list finds no trade, work, worker, "near me", voice note or "my posts" in
+it. Adding short search sentences to the dataset is the next thing to do.
 
 ## Files
 
@@ -25,6 +35,7 @@ app needs to run it on the phone.
 | `data/trade_text.csv`, `data/challenge.csv` | Built by `build_dataset.py` |
 | `build_dataset.py` | Joins the demo job titles and the written files, removes repeats |
 | `train.py` | Splits, compares models, trains, tests, checks refusals, draws the charts, exports the model |
+| `export_for_app.py` | Copies the model into the app and writes the answers the app's test checks against |
 | `results/` | `metrics.json`, `report.txt`, `train_log.txt`, five charts, `model.json` |
 
 ## Run
@@ -35,6 +46,7 @@ From this folder, with Python 3.10 or newer:
 python -m pip install -r requirements.txt
 python build_dataset.py
 python train.py
+python export_for_app.py
 ```
 
 The split and the folds use a fixed seed (42), so a rerun gives the same numbers.
@@ -122,7 +134,7 @@ app questions 32%.
 
 The keyword rules refuse many off-topic questions only because they understand
 nothing that is not on their word list: they also refuse every app question and
-a third of the job requests.
+103 of the 189 job requests in the test part.
 
 ## Limits
 
@@ -136,6 +148,9 @@ a third of the job requests.
   only read, phone numbers are never shown, and the language model has its own
   rules.
 - Urdu script is weaker than English and Roman Urdu.
+- **Short searches are not in the dataset.** "plumber chahiye", "find work" and
+  "who is good near me" are read as off-topic, which is why the app does not
+  refuse on the model alone.
 - Close trades are confused: tailoring and painting ("pant" and "paint"),
   electrical and gardening, General work (`misc`) and moving.
 - One label per sentence. A job with two trades is labelled with its first.

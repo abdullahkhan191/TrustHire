@@ -300,8 +300,10 @@ the account's initial.
   this account's trades, so no painting job reaches it — and it says where to
   add one. The same rules as everywhere else; asking is another way in, not a
   way around them.
-- **It only does jobs and workers.** Ask it about the weather and it says what
-  it can do instead.
+- **It only does jobs and workers.** Ask it about the weather and it says
+  "I can only help with TrustHire", with an example to try. A trained trade
+  classifier on the phone decides this, before anything is searched or sent to
+  an AI model.
 - **The bar at the top says who answered** — here, a word list in English,
   Urdu and Roman Urdu, with no AI. That is what you get with the AI off, and it
   is not the lesser mode: with the AI assistant on (Stop 8b), the model is told what

@@ -1217,6 +1217,12 @@ abstract class AppStrings {
   /// **'Choose 1 to 3. This decides who sees your job.'**
   String get tagsHelp;
 
+  /// Above a trade the classifier suggests from the job title and message; tapping it adds the trade
+  ///
+  /// In en, this message translates to:
+  /// **'From your words, this sounds like:'**
+  String get tradeSuggestion;
+
   /// No description provided for @tagsRequired.
   ///
   /// In en, this message translates to:
@@ -3736,6 +3742,12 @@ abstract class AppStrings {
   /// In en, this message translates to:
   /// **'I can find open jobs, and people in the directory. Try “painting jobs near me” or “who can fix wiring?”'**
   String get assistantHelp;
+
+  /// The assistant refusing a question that is not about work or the app (FR-157)
+  ///
+  /// In en, this message translates to:
+  /// **'I can only help with TrustHire: finding work, and people to do it. Try “painting jobs near me”.'**
+  String get assistantOffTopic;
 
   /// Assistant result count
   ///

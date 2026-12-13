@@ -81,6 +81,7 @@ flutter:
     - assets/images/
     - assets/images/jobs/
     - assets/audio/
+    - assets/ml/
 
   # Atkinson Hyperlegible Next (SIL Open Font License, beside the files),
   # since 0.24: drawn for readers with low vision, so I, l and 1 differ, and

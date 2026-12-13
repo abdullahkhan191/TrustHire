@@ -13,6 +13,7 @@ import '../../core/tokens.dart';
 import '../../l10n/app_localizations.dart';
 import '../../services/ai/ai_safety.dart';
 import '../../services/media_store.dart';
+import '../../services/ml/trade_classifier.dart';
 import '../ai/ai_consent.dart';
 import '../directory/directory_screen.dart';
 import '../jobs/job_details_sheet.dart';
@@ -59,6 +60,19 @@ class _AssistantScreenState extends State<AssistantScreen> {
   final _scroll = ScrollController();
   final _turns = <_Turn>[];
   bool _thinking = false;
+
+  /// Read as the screen opens, and used once it is. Never waited for: until
+  /// it is read, or if it cannot be, the assistant answers as it did before
+  /// it had one, rather than not at all.
+  TradeClassifier? _classifier;
+
+  @override
+  void initState() {
+    super.initState();
+    TradeClassifier.load().then((classifier) {
+      if (mounted) _classifier = classifier;
+    }, onError: (Object _) {});
+  }
 
   @override
   void dispose() {
@@ -123,6 +137,7 @@ class _AssistantScreenState extends State<AssistantScreen> {
       data: data,
       model: model,
       language: language,
+      classifier: _classifier,
     );
     if (!mounted) return;
 
@@ -409,6 +424,7 @@ class _Answered extends StatelessWidget {
   /// only sentence shown when the model wrote none.
   String _sentence(AppStrings strings) {
     final query = reply.query;
+    if (reply.offTopic) return strings.assistantOffTopic;
     if (reply.isHelp) return strings.assistantHelp;
 
     final joiner = strings.localeName == 'ur' ? '، ' : ', ';

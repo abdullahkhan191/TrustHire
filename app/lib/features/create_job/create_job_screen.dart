@@ -11,8 +11,10 @@ import '../../core/theme.dart';
 import '../../core/layout.dart';
 import '../../core/tokens.dart';
 import '../../models/job.dart';
+import '../../models/job_tag.dart';
 import '../../services/capture_service.dart';
 import '../../services/media_store.dart';
+import '../../services/ml/trade_classifier.dart';
 import '../../widgets/state_views.dart';
 import '../../widgets/fare_field.dart';
 import '../fare_advice/fare_advice_panel.dart';
@@ -59,12 +61,32 @@ class _CreateJobScreenState extends State<CreateJobScreen> {
   final TextEditingController _descriptionController = TextEditingController();
   final TextEditingController _fareController = TextEditingController();
 
+  /// Null until read, and for good if it cannot be: the form then simply
+  /// offers no suggestion.
+  TradeClassifier? _classifier;
+
   @override
   void initState() {
     super.initState();
     _titleController.text = _draft.title;
     _descriptionController.text = _draft.description;
     _fareController.text = _draft.startingFare;
+    TradeClassifier.load().then((classifier) {
+      if (mounted) setState(() => _classifier = classifier);
+    }, onError: (Object _) {});
+  }
+
+  /// The trade the title and message sound like, when there is one worth
+  /// offering: not already chosen, room for it, and not Other, which says
+  /// nothing. Offered, never chosen for the person — the tags decide who
+  /// sees the job (FR-028), so the choice stays theirs.
+  JobTag? get _suggestedTag {
+    final text = '${_draft.title} ${_draft.description}';
+    if (TradeClassifier.normalise(text).length < 4) return null;
+    final tag = _classifier?.classify(text)?.tag;
+    if (tag == null || tag == JobTag.misc) return null;
+    if (_draft.tags.contains(tag) || !_draft.canAddTag) return null;
+    return tag;
   }
 
   @override
@@ -221,6 +243,14 @@ class _CreateJobScreenState extends State<CreateJobScreen> {
                   decoration: InputDecoration(hintText: strings.messageHint),
                 ),
 
+                if (_suggestedTag case final tag?) ...[
+                  const SizedBox(height: BrandSizing.spaceSm),
+                  _TradeSuggestion(
+                    tag: tag,
+                    onAdd: () => _draft.toggleTag(tag),
+                  ),
+                ],
+
                 // Asked for, never required. Someone who recorded a voice note
                 // because writing is hard must still be able to post — that is
                 // the product — so this says who the words would help and then
@@ -329,6 +359,36 @@ class _CreateJobScreenState extends State<CreateJobScreen> {
           ),
         );
       },
+    );
+  }
+}
+
+/// A trade the trade classifier read in the title and message, one tap from
+/// being added.
+class _TradeSuggestion extends StatelessWidget {
+  const _TradeSuggestion({required this.tag, required this.onAdd});
+
+  final JobTag tag;
+  final VoidCallback onAdd;
+
+  @override
+  Widget build(BuildContext context) {
+    final strings = AppStrings.of(context);
+    return Wrap(
+      spacing: BrandSizing.spaceSm,
+      crossAxisAlignment: WrapCrossAlignment.center,
+      children: [
+        Text(
+          strings.tradeSuggestion,
+          style: Theme.of(context).textTheme.labelSmall,
+        ),
+        ActionChip(
+          key: const ValueKey('trade-suggestion'),
+          avatar: Icon(tag.icon, size: 18),
+          label: Text(tag.label(strings)),
+          onPressed: onAdd,
+        ),
+      ],
     );
   }
 }

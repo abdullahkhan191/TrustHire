@@ -677,6 +677,9 @@ class AppStringsUr extends AppStrings {
       '1 سے 3 چنیں۔ اسی سے طے ہوتا ہے کہ آپ کا کام کون دیکھے گا۔';
 
   @override
+  String get tradeSuggestion => 'آپ کے الفاظ سے یہ کام لگتا ہے:';
+
+  @override
   String get tagsRequired => 'کم از کم ایک قسم چنیں۔';
 
   @override
@@ -2259,6 +2262,10 @@ class AppStringsUr extends AppStrings {
   @override
   String get assistantHelp =>
       'میں کھلے کام اور ڈائریکٹری میں لوگ تلاش کر سکتا ہوں۔ آزمائیں: “میرے قریب رنگ کا کام” یا “وائرنگ کون ٹھیک کر سکتا ہے؟”';
+
+  @override
+  String get assistantOffTopic =>
+      'میں صرف ٹرسٹ ہائر میں مدد کر سکتا ہوں: کام اور کام کرنے والے ڈھونڈنا۔ آزمائیں: “میرے قریب رنگ کا کام”۔';
 
   @override
   String assistantFoundJobs(int count, String what) {

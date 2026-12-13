@@ -240,6 +240,20 @@ class AssistantIntentReader {
     'مستری',
   ];
 
+  /// Words in [_person] that ask for somebody without saying it is for
+  /// work: "who won the match?" uses them as much as "who can paint?".
+  static const _asking = {
+    'who',
+    'someone',
+    'somebody',
+    'anyone',
+    '=kaun',
+    '=kon',
+    '=koi',
+    'کون',
+    'کوئی',
+  };
+
   /// Work to do.
   static const _work = [
     '=job',
@@ -383,17 +397,38 @@ class AssistantIntentReader {
   /// whose titles happen to say wiring.
   List<String> narrowingWords(String text) => _narrowing(_tokens(text));
 
+  static bool _has(List<String> tokens, String flat, String term) {
+    if (term.contains(' ')) return flat.contains(' $term');
+    if (_nonAscii.hasMatch(term)) {
+      return tokens.any((token) => token.startsWith(term));
+    }
+    return tokens.any((token) => _matches(term, token));
+  }
+
+  /// Whether [text] names something this app is for: a trade, work, a
+  /// worker, somewhere near, a voice note or this person's own posts — not
+  /// only a question word like "who".
+  ///
+  /// What overrules the trade classifier when it reads a request as
+  /// off-topic; see [AssistantEngine.answer].
+  bool namesWork(String text, {required bool isWorker}) {
+    final tokens = _tokens(text);
+    final flat = ' ${tokens.join(' ')} ';
+    bool has(String term) => _has(tokens, flat, term);
+    final query = read(text, isWorker: isWorker);
+    return query.tags.isNotEmpty ||
+        query.nearMe ||
+        query.voiceNote ||
+        query.mine ||
+        _work.any(has) ||
+        _person.where((term) => !_asking.contains(term)).any(has);
+  }
+
   AssistantQuery read(String text, {required bool isWorker}) {
     final tokens = _tokens(text);
     final flat = ' ${tokens.join(' ')} ';
 
-    bool has(String term) {
-      if (term.contains(' ')) return flat.contains(' $term');
-      if (_nonAscii.hasMatch(term)) {
-        return tokens.any((token) => token.startsWith(term));
-      }
-      return tokens.any((token) => _matches(term, token));
-    }
+    bool has(String term) => _has(tokens, flat, term);
 
     final tags = {
       for (final entry in _trade.entries)

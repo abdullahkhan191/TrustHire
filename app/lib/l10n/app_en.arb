@@ -394,6 +394,10 @@
   "tagMisc": "General work",
   "fieldTags": "Kind of work",
   "tagsHelp": "Choose 1 to 3. This decides who sees your job.",
+  "tradeSuggestion": "From your words, this sounds like:",
+  "@tradeSuggestion": {
+    "description": "Above a trade the classifier suggests from the job title and message; tapping it adds the trade"
+  },
   "tagsRequired": "Choose at least one kind of work.",
   "roleWorker": "Looking for work",
   "roleHirer": "Hiring someone",
@@ -1682,6 +1686,10 @@
   "assistantHelp": "I can find open jobs, and people in the directory. Try “painting jobs near me” or “who can fix wiring?”",
   "@assistantHelp": {
     "description": "When a request is not about jobs or workers"
+  },
+  "assistantOffTopic": "I can only help with TrustHire: finding work, and people to do it. Try “painting jobs near me”.",
+  "@assistantOffTopic": {
+    "description": "The assistant refusing a question that is not about work or the app (FR-157)"
   },
   "assistantFoundJobs": "{count, plural, =1{1 open job for {what}.} other{{count} open jobs for {what}.}}",
   "@assistantFoundJobs": {
