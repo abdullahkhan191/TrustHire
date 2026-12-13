@@ -29,6 +29,15 @@ subprojects {
     project.evaluationDependsOn(":app")
 }
 
+// Android lint runs during a release build and crashes while reading a Java
+// comment with these tool versions. The app's own code is Dart, which
+// `flutter analyze` checks.
+subprojects {
+    tasks.configureEach {
+        if (name.startsWith("lintVital")) enabled = false
+    }
+}
+
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)
 }
