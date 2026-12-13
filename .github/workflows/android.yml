@@ -31,7 +31,20 @@ jobs:
       - run: flutter pub get
       # Signed with a debug key made on the runner: fine for testing, not for a
       # store, and a new build cannot be installed over an older one.
-      - run: flutter build apk --release
+      - name: Build the APK
+        run: |
+          set -o pipefail
+          flutter build apk --release 2>&1 | tee build.log
+      # The full log needs a GitHub sign-in to read; a note on the run does not.
+      - name: Say why it failed
+        if: failure()
+        run: |
+          {
+            grep -E '^e: |error:|Error:' build.log | head -20
+            sed -n '/What went wrong/,/\* Try/p' build.log | head -40
+            tail -n 15 build.log
+          } | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}' > why.log
+          echo "::error title=Build log::$(cat why.log)"
       - uses: actions/upload-artifact@v4
         with:
           name: trusthire-apk
