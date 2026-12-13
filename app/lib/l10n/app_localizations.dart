@@ -4030,6 +4030,72 @@ abstract class AppStrings {
   /// In en, this message translates to:
   /// **'Their rating'**
   String get hirerRating;
+
+  /// No description provided for @arrivalPinGive.
+  ///
+  /// In en, this message translates to:
+  /// **'Give this code to the worker'**
+  String get arrivalPinGive;
+
+  /// No description provided for @arrivalPinExpiresIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Expires in {time}'**
+  String arrivalPinExpiresIn(String time);
+
+  /// No description provided for @arrivalPinNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New code'**
+  String get arrivalPinNew;
+
+  /// No description provided for @arrivalPinExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'Code expired'**
+  String get arrivalPinExpired;
+
+  /// No description provided for @arrivalPinWorkerWaiting.
+  ///
+  /// In en, this message translates to:
+  /// **'The hirer has confirmed you are here. Ask them for the code to start.'**
+  String get arrivalPinWorkerWaiting;
+
+  /// No description provided for @arrivalPinEnter.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter code'**
+  String get arrivalPinEnter;
+
+  /// No description provided for @arrivalPinEnterTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the code from the hirer'**
+  String get arrivalPinEnterTitle;
+
+  /// No description provided for @arrivalPinStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start job'**
+  String get arrivalPinStart;
+
+  /// No description provided for @arrivalPinDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get arrivalPinDelete;
+
+  /// No description provided for @arrivalPinWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'{left, plural, =1{Wrong code. 1 try left} other{Wrong code. {left} tries left}}'**
+  String arrivalPinWrong(int left);
+
+  /// No description provided for @arrivalPinLocked.
+  ///
+  /// In en, this message translates to:
+  /// **'Too many tries. Try again in {time}'**
+  String arrivalPinLocked(String time);
 }
 
 class _AppStringsDelegate extends LocalizationsDelegate<AppStrings> {

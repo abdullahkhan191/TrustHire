@@ -1920,5 +1920,19 @@
   "rateHirerPublic": "Workers see this rating when they look at your jobs.",
   "reviewsCount": "{count, plural, =1{1 review} other{{count} reviews}}",
   "@reviewsCount": {"placeholders": {"count": {"type": "int"}}},
-  "hirerRating": "Their rating"
+  "hirerRating": "Their rating",
+  "arrivalPinGive": "Give this code to the worker",
+  "arrivalPinExpiresIn": "Expires in {time}",
+  "@arrivalPinExpiresIn": {"placeholders": {"time": {"type": "String"}}},
+  "arrivalPinNew": "New code",
+  "arrivalPinExpired": "Code expired",
+  "arrivalPinWorkerWaiting": "The hirer has confirmed you are here. Ask them for the code to start.",
+  "arrivalPinEnter": "Enter code",
+  "arrivalPinEnterTitle": "Enter the code from the hirer",
+  "arrivalPinStart": "Start job",
+  "arrivalPinDelete": "Delete",
+  "arrivalPinWrong": "{left, plural, =1{Wrong code. 1 try left} other{Wrong code. {left} tries left}}",
+  "@arrivalPinWrong": {"placeholders": {"left": {"type": "int"}}},
+  "arrivalPinLocked": "Too many tries. Try again in {time}",
+  "@arrivalPinLocked": {"placeholders": {"time": {"type": "String"}}}
 }

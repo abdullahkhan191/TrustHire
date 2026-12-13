@@ -15,6 +15,8 @@ import '../../widgets/state_views.dart';
 import '../../widgets/status_pill.dart';
 import '../jobs/photo_gallery.dart';
 import '../ratings/rating_sheet.dart';
+import 'arrival_pin_widgets.dart';
+import 'arrival_rules.dart';
 import 'job_lifecycle.dart';
 import 'submit_work_sheet.dart';
 
@@ -113,6 +115,21 @@ class JobStatusPanel extends StatelessWidget {
           NoticePanel(message: ending, icon: Icons.info_outline_rounded),
         ],
 
+        // Arrival: the hirer holds the code, the worker is told to ask for it.
+        if (job.status == JobStatus.accepted && job.arrivalPin != null) ...[
+          if (role == JobRole.hirer) ...[
+            const SizedBox(height: BrandSizing.spaceSm),
+            ArrivalPinCard(job: job),
+          ],
+          if (role == JobRole.worker) ...[
+            const SizedBox(height: BrandSizing.spaceSm),
+            NoticePanel(
+              icon: Icons.pin_rounded,
+              message: strings.arrivalPinWorkerWaiting,
+            ),
+          ],
+        ],
+
         // What the worker sent, and whose move it is now.
         if (job.status == JobStatus.submitted && role != JobRole.bystander) ...[
           const SizedBox(height: BrandSizing.spaceSm),
@@ -167,6 +184,7 @@ class JobStatusPanel extends StatelessWidget {
               onPressed: () => _run(context, action),
               child: Text(switch (action) {
                 JobAction.confirmArrival => strings.confirmArrival,
+                JobAction.enterPin => strings.arrivalPinEnter,
                 JobAction.submitWork => strings.submitWork,
                 JobAction.markComplete => strings.markComplete,
                 JobAction.cancel => strings.cancelJob,
@@ -309,6 +327,18 @@ Future<void> runJobAction(
   // error, so nothing is said and nothing is written.
   final next = lifecycle.resultOf(action, job: job, role: role);
   if (next == null) return;
+
+  // Confirming arrival only makes the code; the job starts when it is entered.
+  if (action == JobAction.confirmArrival) {
+    await jobs.saveJob(
+      job.withArrivalPin(const ArrivalRules().newPin(now: DateTime.now())),
+    );
+    return;
+  }
+  if (action == JobAction.enterPin) {
+    await EnterPinSheet.open(context, job.id);
+    return;
+  }
 
   if (action == JobAction.submitWork) {
     final sent = await SubmitWorkSheet.open(context);

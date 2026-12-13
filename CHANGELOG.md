@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [0.39.0] - 2026-12-13
+
+### Added
+
+- Arrival PIN (FR-149 to FR-152, FR-199). Confirming arrival shows the hirer a
+  four digit code; the job starts only when the worker enters it. The code lasts
+  thirty minutes, three wrong tries lock entry for ten minutes, and the hirer
+  can ask for a new one. Arrival is confirmed by hand: there is no 100 m check
+  yet, and the code is stored on the device until there is a server.
+
 ## [0.38.0] - 2026-12-13
 
 ### Changed

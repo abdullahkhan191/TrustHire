@@ -11,8 +11,12 @@ enum JobRole { hirer, worker, bystander }
 
 /// Something a person can do to a job right now.
 enum JobAction {
-  /// The hirer says the worker has arrived and work has begun.
+  /// The hirer says the worker has arrived, which makes the arrival PIN
+  /// (FR-149). The job has not started yet.
   confirmArrival,
+
+  /// The worker enters that PIN, which starts the job (FR-151, BR-15).
+  enterPin,
 
   /// The worker says the work is done and sends it to the hirer (FR-055).
   submitWork,
@@ -80,8 +84,12 @@ class JobLifecycle {
 
     return switch ((role, job.status)) {
       (JobRole.hirer, JobStatus.open) => const [JobAction.cancel],
-      (JobRole.hirer, JobStatus.accepted) => const [
-        JobAction.confirmArrival,
+      (JobRole.hirer, JobStatus.accepted) => [
+        if (job.arrivalPin == null) JobAction.confirmArrival,
+        JobAction.cancel,
+      ],
+      (JobRole.worker, JobStatus.accepted) => [
+        if (job.arrivalPin != null) JobAction.enterPin,
         JobAction.cancel,
       ],
       (JobRole.hirer, JobStatus.inProgress) => const [JobAction.cancel],
@@ -108,7 +116,8 @@ class JobLifecycle {
     if (!actionsFor(job, role: role).contains(action)) return null;
 
     return switch (action) {
-      JobAction.confirmArrival => JobStatus.inProgress,
+      JobAction.confirmArrival => JobStatus.accepted,
+      JobAction.enterPin => JobStatus.inProgress,
       JobAction.submitWork => JobStatus.submitted,
       JobAction.markComplete => JobStatus.completed,
       JobAction.cancel => JobStatus.cancelled,

@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../l10n/app_localizations.dart';
 import 'account.dart';
+import 'arrival_pin.dart';
 import 'job_status.dart';
 import 'job_tag.dart';
 
@@ -84,6 +85,7 @@ class Job {
     this.statusChangedAt,
     this.submissionNote,
     this.submissionPhotoPath,
+    this.arrivalPin,
   });
 
   final String id;
@@ -175,6 +177,21 @@ class Job {
   /// Separate from [copyWith] on purpose: editing a job and moving it forward
   /// are different acts, and the edit form must not be able to do the second
   /// by accident.
+  /// Set when the hirer confirms the worker has arrived, and dropped once the
+  /// worker has entered it and the work has started (BR-15).
+  final ArrivalPin? arrivalPin;
+
+  /// The hirer confirming arrival, or replacing the code. Only an accepted job
+  /// that has not started can have one.
+  Job withArrivalPin(ArrivalPin pin) =>
+      status == JobStatus.accepted ? _rebuild(arrivalPin: pin) : this;
+
+  /// The worker has entered the right code.
+  Job withWorkStarted({DateTime? at}) =>
+      status == JobStatus.accepted && arrivalPin != null
+      ? _rebuild(status: JobStatus.inProgress, at: at, clearArrivalPin: true)
+      : this;
+
   Job withStatus(JobStatus next, {DateTime? at}) =>
       _rebuild(status: next, at: at);
 
@@ -406,6 +423,8 @@ class Job {
     DateTime? at,
     String? submissionNote,
     String? submissionPhotoPath,
+    ArrivalPin? arrivalPin,
+    bool clearArrivalPin = false,
   }) {
     return Job(
       id: id,
@@ -438,6 +457,7 @@ class Job {
           : (at ?? DateTime.now()),
       submissionNote: submissionNote ?? this.submissionNote,
       submissionPhotoPath: submissionPhotoPath ?? this.submissionPhotoPath,
+      arrivalPin: clearArrivalPin ? null : (arrivalPin ?? this.arrivalPin),
     );
   }
 
@@ -501,6 +521,7 @@ class Job {
       statusChangedAt: statusChangedAt,
       submissionNote: submissionNote,
       submissionPhotoPath: submissionPhotoPath,
+      arrivalPin: arrivalPin,
     );
   }
 
@@ -554,6 +575,9 @@ class Job {
       listedFare: (json['listedFare'] as num?)?.round(),
       submissionNote: json['submissionNote'] as String?,
       submissionPhotoPath: json['submissionPhotoPath'] as String?,
+      arrivalPin: json['arrivalPin'] == null
+          ? null
+          : ArrivalPin.fromJson(json['arrivalPin'] as Map<String, dynamic>),
     );
   }
 
@@ -584,5 +608,6 @@ class Job {
     'listedFare': listedFare,
     'submissionNote': submissionNote,
     'submissionPhotoPath': submissionPhotoPath,
+    'arrivalPin': arrivalPin?.toJson(),
   };
 }

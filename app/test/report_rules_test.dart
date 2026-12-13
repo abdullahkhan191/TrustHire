@@ -10,6 +10,8 @@ import 'package:trust_hire/app/rating_controller.dart';
 import 'package:trust_hire/app/wallet_controller.dart';
 import 'package:trust_hire/features/create_job/create_job_screen.dart';
 import 'package:trust_hire/features/jobs/job_details_sheet.dart';
+import 'package:trust_hire/features/lifecycle/arrival_pin_widgets.dart';
+import 'package:trust_hire/features/lifecycle/arrival_rules.dart';
 import 'package:trust_hire/features/lifecycle/job_lifecycle.dart';
 import 'package:trust_hire/features/lifecycle/job_status_panel.dart';
 import 'package:trust_hire/features/messaging/messaging_rules.dart';
@@ -17,6 +19,7 @@ import 'package:trust_hire/features/messaging/thread_screen.dart';
 import 'package:trust_hire/features/ratings/rating_rules.dart';
 import 'package:trust_hire/l10n/app_localizations.dart';
 import 'package:trust_hire/models/account.dart';
+import 'package:trust_hire/models/arrival_pin.dart';
 import 'package:trust_hire/models/job.dart';
 import 'package:trust_hire/models/job_status.dart';
 import 'package:trust_hire/models/job_tag.dart';
@@ -391,6 +394,181 @@ void main() {
       expect(
         rules.reputationScore(many, platformAverage: 3),
         closeTo(4.99, 0.001),
+      );
+    });
+  });
+
+  group('Arrival PIN', () {
+    const rules = ArrivalRules();
+    final start = DateTime(2026, 12, 13, 10);
+
+    ArrivalPin pin() => ArrivalPin(code: '4821', createdAt: start);
+
+    DateTime after(int minutes, [int seconds = 0]) =>
+        start.add(Duration(minutes: minutes, seconds: seconds));
+
+    Widget panel(LocalStore store, JobController jobs, AccountController who) =>
+        appHarness(
+          store: store,
+          jobs: jobs,
+          accounts: who,
+          child: Scaffold(
+            body: Consumer<JobController>(
+              builder: (_, controller, _) => SingleChildScrollView(
+                child: JobStatusPanel(job: controller.jobById('atc-job')!),
+              ),
+            ),
+          ),
+        );
+
+    Future<void> type(WidgetTester tester, String code) async {
+      for (final digit in code.split('')) {
+        await tester.tap(find.widgetWithText(TextButton, digit));
+      }
+      await tester.pump();
+    }
+
+    String wrongFor(String code) =>
+        '${(int.parse(code[0]) + 1) % 10}${code.substring(1)}';
+
+    testWidgets('ATC-14 FR-149: confirming arrival shows the hirer a code', (
+      tester,
+    ) async {
+      tallScreen(tester);
+      final (store, jobs) = await appWith([job()]);
+      await tester.pumpWidget(
+        panel(store, jobs, await signedInAs(store, hirer)),
+      );
+      await settle(tester);
+
+      await tester.tap(find.text(strings.confirmArrival));
+      await settle(tester);
+
+      final saved = jobs.jobById('atc-job')!;
+      expect(saved.status, JobStatus.accepted, reason: 'not started yet');
+      expect(saved.arrivalPin!.code, matches(RegExp(r'^\d{4}$')));
+      expect(find.text(strings.arrivalPinGive), findsOneWidget);
+      expect(
+        find.text(saved.arrivalPin!.code.split('').join('  ')),
+        findsOneWidget,
+      );
+    });
+
+    testWidgets('ATC-15 SEC-10: the worker is never shown the code', (
+      tester,
+    ) async {
+      tallScreen(tester);
+      final (store, jobs) = await appWith([job().withArrivalPin(pin())]);
+      await tester.pumpWidget(
+        panel(store, jobs, await signedInAs(store, worker)),
+      );
+      await settle(tester);
+
+      expect(find.byType(ArrivalPinCard), findsNothing);
+      expect(find.textContaining('4  8  2  1'), findsNothing);
+      expect(find.text(strings.arrivalPinEnter), findsOneWidget);
+    });
+
+    testWidgets('ATC-16 FR-150, FR-151, BR-15: the right code starts the job', (
+      tester,
+    ) async {
+      tallScreen(tester);
+      final fresh = const ArrivalRules().newPin(now: DateTime.now());
+      final (store, jobs) = await appWith([job().withArrivalPin(fresh)]);
+      await tester.pumpWidget(
+        panel(store, jobs, await signedInAs(store, worker)),
+      );
+      await settle(tester);
+
+      expect(find.text(strings.submitWork), findsNothing);
+      await tester.tap(find.text(strings.arrivalPinEnter));
+      await settle(tester);
+
+      final startButton = find.widgetWithText(
+        ElevatedButton,
+        strings.arrivalPinStart,
+      );
+      await type(tester, fresh.code.substring(0, 3));
+      expect(
+        tester.widget<ElevatedButton>(startButton).onPressed,
+        isNull,
+        reason: 'disabled until all four digits are in',
+      );
+      await tester.tap(find.byTooltip(strings.arrivalPinDelete));
+      await tester.tap(find.byTooltip(strings.arrivalPinDelete));
+      await tester.tap(find.byTooltip(strings.arrivalPinDelete));
+
+      await type(tester, wrongFor(fresh.code));
+      await tester.tap(startButton);
+      await settle(tester);
+      expect(find.text(strings.arrivalPinWrong(2)), findsOneWidget);
+      expect(jobs.jobById('atc-job')!.status, JobStatus.accepted);
+
+      await type(tester, fresh.code);
+      await tester.tap(startButton);
+      await settle(tester);
+      expect(jobs.jobById('atc-job')!.status, JobStatus.inProgress);
+      expect(find.text(strings.submitWork), findsOneWidget);
+
+      // And it is still started after the app is opened again.
+      final again = JobController(JobRepository(store, MediaStore(store)));
+      await again.load();
+      expect(again.jobById('atc-job')!.status, JobStatus.inProgress);
+    });
+
+    test('ATC-17 FR-152: three wrong tries lock entry for ten minutes', () {
+      var held = pin();
+      final results = <PinCheck>[];
+      for (var i = 0; i < 3; i++) {
+        final outcome = rules.check(held, '0000', now: after(1));
+        results.add(outcome.result);
+        held = outcome.pin;
+      }
+      expect(results, [PinCheck.wrong, PinCheck.wrong, PinCheck.locked]);
+
+      // Even the right code is refused until the lock has been served.
+      expect(
+        rules.check(held, '4821', now: after(10, 59)).result,
+        PinCheck.locked,
+      );
+      expect(
+        rules.check(held, '4821', now: after(11)).result,
+        PinCheck.correct,
+      );
+    });
+
+    test('ATC-18 FR-152, FR-199: a code lasts thirty minutes', () {
+      expect(
+        rules.check(pin(), '4821', now: after(29, 59)).result,
+        PinCheck.correct,
+      );
+      expect(
+        rules.check(pin(), '4821', now: after(30)).result,
+        PinCheck.expired,
+      );
+    });
+
+    test('ATC-19 FR-152: a new code cancels the old and keeps a lock', () {
+      final replaced = rules.newPin(now: after(31), previous: pin());
+      expect(replaced.code, isNot('4821'));
+      expect(
+        rules.check(replaced, '4821', now: after(31)).result,
+        PinCheck.wrong,
+      );
+      expect(
+        rules.check(replaced, replaced.code, now: after(31)).result,
+        PinCheck.correct,
+      );
+
+      final locked = ArrivalPin(
+        code: '4821',
+        createdAt: start,
+        lockedUntil: after(12),
+      );
+      final duringLock = rules.newPin(now: after(5), previous: locked);
+      expect(
+        rules.check(duringLock, duringLock.code, now: after(6)).result,
+        PinCheck.locked,
       );
     });
   });

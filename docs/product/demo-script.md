@@ -262,6 +262,19 @@ carries a count.
 
 ---
 
+## Stop 5c1 — Arrival PIN
+
+**Be the hirer** of a job that was accepted and has not started.
+
+1. Open the job and tap **They have arrived**. A four digit code appears, with
+   a thirty minute countdown and **New code**.
+2. **Switch to the worker**, open the job, tap **Enter code**, type it and tap
+   **Start job**. The job is now *Under way*.
+3. A wrong code says how many tries are left; after three, entry locks for ten
+   minutes.
+
+---
+
 ## Stop 5c2 — Finishing the work
 
 **Be Usman**, on a job that is under way.

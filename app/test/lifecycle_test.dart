@@ -5,6 +5,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:trust_hire/features/bidding/bidding_rules.dart';
+import 'package:trust_hire/features/lifecycle/arrival_rules.dart';
 import 'package:trust_hire/features/lifecycle/job_lifecycle.dart';
 import 'package:trust_hire/models/bid.dart';
 import 'package:trust_hire/models/job.dart';
@@ -220,14 +221,22 @@ void main() {
       live = live.withAcceptedBid(workerId: 'w', fare: 1800);
       expect(live.status, JobStatus.accepted);
 
-      live = live.withStatus(
-        lifecycle.resultOf(
-          JobAction.confirmArrival,
-          job: live,
-          role: JobRole.hirer,
-        )!,
+      // Confirming arrival makes a code; entering it starts the work.
+      live = live.withArrivalPin(
+        const ArrivalRules().newPin(now: DateTime(2026, 12, 13)),
       );
+      expect(live.status, JobStatus.accepted);
+      expect(
+        lifecycle.resultOf(
+          JobAction.enterPin,
+          job: live,
+          role: JobRole.worker,
+        ),
+        JobStatus.inProgress,
+      );
+      live = live.withWorkStarted();
       expect(live.status, JobStatus.inProgress);
+      expect(live.arrivalPin, isNull);
 
       live = live.withStatus(
         lifecycle.resultOf(

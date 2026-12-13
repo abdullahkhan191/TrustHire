@@ -2493,4 +2493,50 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get hirerRating => 'Their rating';
+
+  @override
+  String get arrivalPinGive => 'Give this code to the worker';
+
+  @override
+  String arrivalPinExpiresIn(String time) {
+    return 'Expires in $time';
+  }
+
+  @override
+  String get arrivalPinNew => 'New code';
+
+  @override
+  String get arrivalPinExpired => 'Code expired';
+
+  @override
+  String get arrivalPinWorkerWaiting =>
+      'The hirer has confirmed you are here. Ask them for the code to start.';
+
+  @override
+  String get arrivalPinEnter => 'Enter code';
+
+  @override
+  String get arrivalPinEnterTitle => 'Enter the code from the hirer';
+
+  @override
+  String get arrivalPinStart => 'Start job';
+
+  @override
+  String get arrivalPinDelete => 'Delete';
+
+  @override
+  String arrivalPinWrong(int left) {
+    String _temp0 = intl.Intl.pluralLogic(
+      left,
+      locale: localeName,
+      other: 'Wrong code. $left tries left',
+      one: 'Wrong code. 1 try left',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String arrivalPinLocked(String time) {
+    return 'Too many tries. Try again in $time';
+  }
 }

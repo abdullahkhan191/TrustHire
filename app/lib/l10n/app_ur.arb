@@ -655,5 +655,16 @@
   "messagesFinished": "یہ کام مکمل ہو چکا۔ گفتگو صرف پڑھی جا سکتی ہے۔",
   "rateHirerPublic": "کام کرنے والے آپ کے کام دیکھتے وقت یہ ریٹنگ دیکھتے ہیں۔",
   "reviewsCount": "{count, plural, =1{1 رائے} other{{count} آراء}}",
-  "hirerRating": "ان کی ریٹنگ"
+  "hirerRating": "ان کی ریٹنگ",
+  "arrivalPinGive": "یہ کوڈ کارکن کو دیں",
+  "arrivalPinExpiresIn": "{time} میں ختم ہو جائے گا",
+  "arrivalPinNew": "نیا کوڈ",
+  "arrivalPinExpired": "کوڈ کی مدت ختم ہو گئی",
+  "arrivalPinWorkerWaiting": "آپ کی آمد کی تصدیق ہو گئی ہے۔ کام شروع کرنے کے لیے ان سے کوڈ پوچھیں۔",
+  "arrivalPinEnter": "کوڈ درج کریں",
+  "arrivalPinEnterTitle": "کام دینے والے کا کوڈ درج کریں",
+  "arrivalPinStart": "کام شروع کریں",
+  "arrivalPinDelete": "مٹائیں",
+  "arrivalPinWrong": "{left, plural, =1{غلط کوڈ۔ 1 کوشش باقی ہے} other{غلط کوڈ۔ {left} کوششیں باقی ہیں}}",
+  "arrivalPinLocked": "بہت زیادہ کوششیں۔ {time} بعد دوبارہ کوشش کریں"
 }

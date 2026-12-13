@@ -2503,4 +2503,50 @@ class AppStringsUr extends AppStrings {
 
   @override
   String get hirerRating => 'ان کی ریٹنگ';
+
+  @override
+  String get arrivalPinGive => 'یہ کوڈ کارکن کو دیں';
+
+  @override
+  String arrivalPinExpiresIn(String time) {
+    return '$time میں ختم ہو جائے گا';
+  }
+
+  @override
+  String get arrivalPinNew => 'نیا کوڈ';
+
+  @override
+  String get arrivalPinExpired => 'کوڈ کی مدت ختم ہو گئی';
+
+  @override
+  String get arrivalPinWorkerWaiting =>
+      'آپ کی آمد کی تصدیق ہو گئی ہے۔ کام شروع کرنے کے لیے ان سے کوڈ پوچھیں۔';
+
+  @override
+  String get arrivalPinEnter => 'کوڈ درج کریں';
+
+  @override
+  String get arrivalPinEnterTitle => 'کام دینے والے کا کوڈ درج کریں';
+
+  @override
+  String get arrivalPinStart => 'کام شروع کریں';
+
+  @override
+  String get arrivalPinDelete => 'مٹائیں';
+
+  @override
+  String arrivalPinWrong(int left) {
+    String _temp0 = intl.Intl.pluralLogic(
+      left,
+      locale: localeName,
+      other: 'غلط کوڈ۔ $left کوششیں باقی ہیں',
+      one: 'غلط کوڈ۔ 1 کوشش باقی ہے',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String arrivalPinLocked(String time) {
+    return 'بہت زیادہ کوششیں۔ $time بعد دوبارہ کوشش کریں';
+  }
 }
