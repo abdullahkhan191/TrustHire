@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated
+build/
+.dart_tool/
+node_modules/
+.wrangler/
+__pycache__/
+*.log
+
+# Editors and local tool settings
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

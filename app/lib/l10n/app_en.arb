@@ -1,0 +1,1935 @@
+{
+  "@@locale": "en",
+  "appTitle": "Trust Hire",
+  "languageName": "English",
+  "navMap": "Map",
+  "navJobs": "Jobs",
+  "navSettings": "Settings",
+  "postAJob": "Post a job",
+  "chooseOffer": "Choose {amount}",
+  "@chooseOffer": {
+    "description": "The one button under a hirer's offers, once one is selected",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "chooseAnOffer": "Choose an offer",
+  "@chooseAnOffer": {
+    "description": "The same button before an offer is selected; disabled"
+  },
+  "jobCountOf": "{shown} of {total} jobs",
+  "@jobCountOf": {
+    "description": "How many jobs the filters leave, out of how many there are; a heading over the results",
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "contactYours": "This is your number. Everyone else sees it behind Show number.",
+  "@contactYours": {
+    "description": "On the poster's own job, in place of the Show Contact button"
+  },
+  "showAsList": "Show as a list",
+  "@showAsList": {
+    "description": "Switches the Jobs destination from the map to a list of the same results"
+  },
+  "showOnMap": "Show on the map",
+  "@showOnMap": {
+    "description": "Switches the Jobs destination from the list back to the map"
+  },
+  "ask": "Ask",
+  "@ask": {
+    "description": "Short label for the button that opens Ask Trust Hire, inside a search bar"
+  },
+  "yourJobsTab": "Your jobs",
+  "@yourJobsTab": {
+    "description": "Activity tab holding the jobs you posted, offered on and saved"
+  },
+  "moreActions": "More actions",
+  "@moreActions": {
+    "description": "Tooltip on the overflow menu of a job"
+  },
+  "nearbyWork": "Nearby work",
+  "findWork": "Find work",
+  "jobCount": "{count, plural, =1{1 job} other{{count} jobs}}",
+  "@jobCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "jobCountFiltered": "{shown} of {total}",
+  "@jobCountFiltered": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "loadingJobs": "Loading nearby jobs…",
+  "couldNotLoadJobs": "Could not load jobs. Pull down to try again.",
+  "close": "Close",
+  "dismiss": "Dismiss",
+  "showAllJobs": "Show all jobs",
+  "nearMeLabel": "Near me",
+  "clusterLabel": "{count} jobs here. Tap to zoom in.",
+  "@clusterLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mapLabel": "Map of nearby jobs",
+  "yourLocation": "Your location",
+  "mapImagesNotLoading": "Map images are not loading. Jobs are still shown in the right places.",
+  "noJobsMatchHere": "No jobs match here. Try a wider area or a different time.",
+  "locationOff": "Location access is off. You can still move the map and choose an area manually.",
+  "locationOffForApp": "Location access is off for this app. You can still move the map and choose an area manually.",
+  "locationServiceOff": "Location is switched off on this device. You can still move the map and choose an area manually.",
+  "locationNotFound": "Could not find your location. You can still move the map and choose an area manually.",
+  "searchJobs": "Search jobs",
+  "clearSearch": "Clear search",
+  "todaysJobs": "Today's jobs",
+  "tomorrow": "Tomorrow",
+  "thisWeek": "This week",
+  "anyTime": "Any time",
+  "nearMe": "Near me",
+  "anyDistance": "Any distance",
+  "withinFive": "Within 5 km",
+  "withinTen": "Within 10 km",
+  "voiceNote": "Voice note",
+  "photos": "Photos",
+  "more": "More",
+  "clear": "Clear",
+  "clearAll": "Clear all",
+  "clearFilters": "Clear filters",
+  "showJobs": "Show jobs",
+  "filterHowFar": "How far",
+  "filterIncludes": "What it includes",
+  "filterKindWarning": "Jobs that did not say what kind they are will be hidden.",
+  "noJobsYet": "No jobs yet",
+  "postTheFirstJob": "Post the first job to see it here.",
+  "noJobsMatch": "No jobs match",
+  "tryWiderArea": "Try a wider area or a different time.",
+  "postedAgo": "Posted {when}",
+  "@postedAgo": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "onThisDevice": "Your posting",
+  "detailWhen": "When",
+  "detailPostedBy": "Posted by",
+  "detailKindOfWork": "Kind of work",
+  "generalAreaNotice": "This is the general area. The exact spot is shared once a worker is chosen.",
+  "jobNoLongerHere": "This job is no longer here.",
+  "photoOfCount": "Photo {index} of {total}",
+  "@photoOfCount": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "photoCount": "{count, plural, =1{1 photo} other{{count} photos}}",
+  "@photoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "listen": "Listen",
+  "pause": "Pause",
+  "playing": "Playing",
+  "voiceNoteCouldNotPlay": "This voice note could not be played.",
+  "postAJobTitle": "Post a job",
+  "editJobTitle": "Edit job",
+  "whatWorkDoYouNeed": "What work do you need?",
+  "anyOneIsEnough": "Add a voice note, photo, or short message. Any one is enough.",
+  "tellPeopleAboutTheJob": "Tell people about the job",
+  "speakNaturally": "Speak naturally. You do not need to prepare anything.",
+  "recordAVoiceNote": "Record a voice note",
+  "recording": "Recording…",
+  "stopRecording": "Stop recording",
+  "discard": "Discard",
+  "voiceNoteAdded": "Voice note added",
+  "recordAgain": "Record again",
+  "removeVoiceNote": "Remove voice note",
+  "microphoneOff": "Microphone access is off. You can still add a photo or type a short message.",
+  "takePhoto": "Take photo",
+  "choosePhoto": "Choose photo",
+  "removePhoto": "Remove photo",
+  "fieldTitle": "Title",
+  "titleHint": "Short title. You can add this later.",
+  "fieldMessage": "Message",
+  "messageHint": "Anything else worth knowing.",
+  "fieldArea": "Area",
+  "areaHelp": "Choose the general area. Only this area is shown until you choose someone. Then they get the exact spot.",
+  "moveMapToChooseArea": "Move the map to choose the area",
+  "clearTime": "Clear time",
+  "whenIsWorkNeeded": "When is the work needed?",
+  "whatTime": "What time?",
+  "addAtLeastOne": "Add at least one voice note, photo, or message.",
+  "couldNotSave": "Could not save your job. Try again.",
+  "saveJob": "Post job",
+  "saveChanges": "Save changes",
+  "postedOnThisDevice": "Your job has been posted on this device.",
+  "changesSaved": "Your changes have been saved on this device.",
+  "editJob": "Edit job",
+  "deleteJob": "Delete job",
+  "deleteThisJob": "Delete this job?",
+  "deleteJobExplanation": "It will be removed from this device. This cannot be undone.",
+  "keepJob": "Keep job",
+  "jobDeleted": "Job deleted from this device.",
+  "settingsStorageNotice": "This POC keeps jobs only on this device and needs no account. Nothing is uploaded, except what the AI assistant sends once you turn it on.",
+  "appearance": "Appearance",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "language": "Language",
+  "restoreSeedExplanation": "Restoring the seed data removes every job you created on this device and brings back the original examples.",
+  "restoreSeedData": "Restore demo data",
+  "restoreSeedTitle": "Restore seed data?",
+  "restoreSeedWarning": "Jobs you created on this device will be removed. This cannot be undone.",
+  "keepMyJobs": "Keep my jobs",
+  "seedRestored": "Seed data restored.",
+  "voiceNoteJob": "Voice note job",
+  "photoJob": "Photo job",
+  "untitledJob": "Untitled job",
+  "veryClose": "Very close",
+  "metresAway": "{metres} m away",
+  "@metresAway": {
+    "placeholders": {
+      "metres": {
+        "type": "int"
+      }
+    }
+  },
+  "kilometresAway": "{km} km away",
+  "@kilometresAway": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "metresPlain": "{metres} m",
+  "@metresPlain": {
+    "placeholders": {
+      "metres": {
+        "type": "int"
+      }
+    }
+  },
+  "kilometresPlain": "{km} km",
+  "@kilometresPlain": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "metresArea": "{metres} m area",
+  "@metresArea": {
+    "placeholders": {
+      "metres": {
+        "type": "int"
+      }
+    }
+  },
+  "kilometresArea": "{km} km area",
+  "@kilometresArea": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "todayAt": "Today, {time}",
+  "@todayAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "clock": "{time}",
+  "@clock": {
+    "description": "A time of day. English shows the formatted time with its own AM or PM. Urdu has no usable AM/PM in the date data (it printed 'a' and 'p'), so it names the part of the day instead: period is morning, afternoon, evening or night.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "tomorrowAt": "Tomorrow, {time}",
+  "@tomorrowAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "yesterdayAt": "Yesterday, {time}",
+  "@yesterdayAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "dayAt": "{day}, {time}",
+  "@dayAt": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "wasOn": "Was {date}",
+  "@wasOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "justNow": "Just now",
+  "minutesAgo": "{count, plural, =1{1 minute ago} other{{count} minutes ago}}",
+  "@minutesAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "{count, plural, =1{1 hour ago} other{{count} hours ago}}",
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysAgo": "{count, plural, =1{1 day ago} other{{count} days ago}}",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "contact": "Contact",
+  "contactShow": "Show number",
+  "contactHiddenNotice": "Contact details are shown only when you ask for them.",
+  "callNumber": "Call",
+  "whatsAppNumber": "WhatsApp",
+  "copyNumber": "Copy number",
+  "numberCopied": "Number copied.",
+  "couldNotOpenDialer": "Could not open the phone app. The number is above, so you can dial it yourself.",
+  "couldNotOpenWhatsApp": "Could not open WhatsApp. The number is above, so you can message it yourself.",
+  "noContactGiven": "This job has no contact details.",
+  "fieldContact": "Phone number",
+  "contactHint": "So people can reach you. You can add this later.",
+  "contactHelp": "Shown only to people who tap to see it.",
+  "whatsAppMessage": "Salaam, I saw your job on Trust Hire.",
+  "saveThisJob": "Save this job",
+  "removeFromSaved": "Remove from saved",
+  "jobSaved": "Saved. Find it under Saved.",
+  "jobUnsaved": "Removed from saved.",
+  "noSavedJobs": "Nothing saved yet",
+  "noSavedJobsMessage": "Tap the bookmark on a job to keep it here.",
+  "noPostings": "You have not posted any work yet",
+  "noPostingsMessage": "Anything you post shows up here.",
+  "savedTab": "Saved",
+  "postedTab": "Posted",
+  "savedJobGone": "A job you saved is no longer here.",
+  "onboardWelcomeTitle": "Nearby work, made simple",
+  "onboardWelcomeBody": "Trust Hire shows work happening near you, on a map. No account, nothing to fill in.",
+  "onboardVoiceTitle": "Say it, do not type it",
+  "onboardVoiceBody": "Post a job with a voice note, a photo, or a few words. Any one of them is enough, and there is never a form to fill in.",
+  "onboardLocationTitle": "Work near you",
+  "onboardLocationBody": "If you share your location, jobs are sorted by how close they are. You can say no and still use everything. Just move the map yourself.",
+  "onboardPrivacyNote": "Your exact location stays hidden while people are offering. It is shared only with the person you choose.",
+  "onboardNext": "Next",
+  "onboardSkip": "Skip",
+  "onboardAllowLocation": "Share my location",
+  "onboardNotNow": "Not now",
+  "onboardStepOf": "Step {step} of {total}",
+  "@onboardStepOf": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "showIntroAgain": "Show intro again",
+  "introReset": "The intro will show next time you open the app.",
+  "tagPlumbing": "Plumbing",
+  "tagElectrical": "Electrical",
+  "tagPainting": "Painting",
+  "tagCarpentry": "Carpentry",
+  "tagMasonry": "Masonry",
+  "tagConstruction": "Construction",
+  "tagApplianceRepair": "Appliance repair",
+  "tagCleaning": "Cleaning",
+  "tagMoving": "Moving",
+  "tagDriving": "Driving",
+  "tagGardening": "Gardening",
+  "tagTailoring": "Tailoring",
+  "tagCooking": "Cooking",
+  "tagTutoring": "Tutoring",
+  "tagSecurity": "Security",
+  "tagLegal": "Legal advice",
+  "tagMedical": "Medical",
+  "tagBeauty": "Beauty",
+  "tagMisc": "General work",
+  "fieldTags": "Kind of work",
+  "tagsHelp": "Choose 1 to 3. This decides who sees your job.",
+  "tagsRequired": "Choose at least one kind of work.",
+  "roleWorker": "Looking for work",
+  "roleHirer": "Hiring someone",
+  "myTrades": "My trades",
+  "myTradesHelp": "You see general work by default. Add your own trade to see those jobs too.",
+  "whatBringsYouHere": "What brings you here",
+  "@whatBringsYouHere": {
+    "description": "Settings section asking whether the user is a worker or a hirer"
+  },
+  "roleWorkerHelp": "You see jobs near you that match your trades.",
+  "@roleWorkerHelp": {
+    "description": "Explains the worker role"
+  },
+  "roleHirerHelp": "You post jobs and choose who does them.",
+  "@roleHirerHelp": {
+    "description": "Explains the hirer role"
+  },
+  "generalWorkAlwaysOn": "General work is always on, so you never miss an untagged job.",
+  "@generalWorkAlwaysOn": {
+    "description": "Explains why the default trade cannot be switched off"
+  },
+  "tradeCount": "{count, plural, =0{General work only} =1{General work and 1 trade} other{General work and {count} trades}}",
+  "@tradeCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noJobsForTrades": "Nothing here for your trades",
+  "@noJobsForTrades": {
+    "description": "Empty feed heading when the visibility rule hid everything"
+  },
+  "noJobsForTradesHelp": "Jobs only reach you when they match a trade you do. Add a trade to see more.",
+  "@noJobsForTradesHelp": {
+    "description": "Empty feed body when the visibility rule hid everything"
+  },
+  "addATrade": "Add a trade",
+  "@addATrade": {
+    "description": "Button opening the trades screen"
+  },
+  "navInbox": "Inbox",
+  "@navInbox": {
+    "description": "Navigation destination: updates and messages, with a badge for what is waiting."
+  },
+  "navProfile": "Profile",
+  "@navProfile": {
+    "description": "Bottom navigation label for role, trades and settings"
+  },
+  "audioOnlyJob": "Described by voice only",
+  "@audioOnlyJob": {
+    "description": "Label on a job whose only description is a voice note"
+  },
+  "audioOnlyJobHelp": "There is no written description of this work. Ask the poster if you cannot play the voice note.",
+  "@audioOnlyJobHelp": {
+    "description": "Explains an audio-only job to someone who cannot hear it"
+  },
+  "addWordsForVoiceNote": "Some people cannot play a voice note. A few words here help them find your job.",
+  "@addWordsForVoiceNote": {
+    "description": "Prompt to add text alongside a voice note"
+  },
+  "jobsNearby": "Work on this map",
+  "@jobsNearby": {
+    "description": "Heading over the list beside the map on a wide screen"
+  },
+  "openDetails": "Open details",
+  "@openDetails": {
+    "description": "Button on a job row that opens the full details"
+  },
+  "fieldStartingFare": "Starting fare",
+  "@fieldStartingFare": {
+    "description": "Label on the fare field of the posting form"
+  },
+  "startingFareHelp": "Optional. Workers see it as a starting point and offer their own fare.",
+  "@startingFareHelp": {
+    "description": "Explains the starting fare"
+  },
+  "fareHint": "Rs. 2,000",
+  "@fareHint": {
+    "description": "Placeholder in a fare field"
+  },
+  "rupees": "Rs. {amount}",
+  "@rupees": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "startsAt": "Starts at {amount}",
+  "@startsAt": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "offerAFare": "Offer a fare",
+  "@offerAFare": {
+    "description": "Button that opens the bidding sheet"
+  },
+  "changeMyOffer": "Change my offer",
+  "@changeMyOffer": {
+    "description": "Button when this device has already bid"
+  },
+  "yourOffer": "You offered {fare}",
+  "@yourOffer": {
+    "placeholders": {
+      "fare": {
+        "type": "String"
+      }
+    }
+  },
+  "sendOffer": "Send offer",
+  "@sendOffer": {
+    "description": "Confirms a bid"
+  },
+  "withdrawOffer": "Withdraw",
+  "@withdrawOffer": {
+    "description": "Removes this worker's bid"
+  },
+  "offerMessageHint": "Anything the hirer should know (optional)",
+  "@offerMessageHint": {
+    "description": "Placeholder for the optional bid message"
+  },
+  "fareMustBePositive": "Enter a fare above zero.",
+  "@fareMustBePositive": {
+    "description": "Error when a bid is zero or negative"
+  },
+  "fareLooksTooHigh": "That looks like a typo. Check the amount.",
+  "@fareLooksTooHigh": {
+    "description": "Error when a bid is implausibly high"
+  },
+  "offersOnThisJob": "Offers",
+  "@offersOnThisJob": {
+    "description": "Heading over the bids on a job"
+  },
+  "offerCount": "{count, plural, =0{No offers yet} =1{1 offer} other{{count} offers}}",
+  "@offerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noOffersYet": "Nobody has offered yet. Workers nearby who do this kind of work will see it.",
+  "@noOffersYet": {
+    "description": "Empty state under a hirer's job"
+  },
+  "chooseThisWorker": "Choose",
+  "@chooseThisWorker": {
+    "description": "Button that accepts a bid"
+  },
+  "chosen": "Chosen",
+  "@chosen": {
+    "description": "Label on the accepted bid"
+  },
+  "notChosen": "Not chosen",
+  "@notChosen": {
+    "description": "Label on a bid the hirer passed over"
+  },
+  "fareLocked": "The fare is fixed once you choose. It cannot be changed afterwards.",
+  "@fareLocked": {
+    "description": "Warns the hirer before accepting"
+  },
+  "confirmChoose": "Choose this worker at {amount}?",
+  "@confirmChoose": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cannotBidOwnJob": "This is your own job.",
+  "@cannotBidOwnJob": {
+    "description": "Why the bid button is absent"
+  },
+  "cannotBidAccepted": "This job has been given to someone.",
+  "@cannotBidAccepted": {
+    "description": "Why bidding is closed"
+  },
+  "offerWithdrawn": "Withdrawn",
+  "@offerWithdrawn": {
+    "description": "Confirmation after withdrawing a bid"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Dismisses a dialog without acting"
+  },
+  "statusOpen": "Taking offers",
+  "@statusOpen": {
+    "description": "Job status: posted, nobody chosen yet"
+  },
+  "statusAccepted": "Worker chosen",
+  "@statusAccepted": {
+    "description": "Job status: a worker has been picked"
+  },
+  "statusInProgress": "Under way",
+  "@statusInProgress": {
+    "description": "Job status: the worker has arrived and started"
+  },
+  "statusCompleted": "Finished",
+  "@statusCompleted": {
+    "description": "Job status: the work is done"
+  },
+  "statusCancelled": "Called off",
+  "@statusCancelled": {
+    "description": "Job status: cancelled by either side"
+  },
+  "statusExpired": "No longer listed",
+  "@statusExpired": {
+    "description": "Job status: expired without being taken"
+  },
+  "confirmArrival": "They have arrived",
+  "@confirmArrival": {
+    "description": "Hirer confirms the worker turned up"
+  },
+  "markComplete": "Work is finished",
+  "@markComplete": {
+    "description": "Hirer marks the job done"
+  },
+  "cancelJob": "Call this off",
+  "@cancelJob": {
+    "description": "Cancels a job"
+  },
+  "cancelJobExplanation": "The other person will be told. This cannot be undone.",
+  "@cancelJobExplanation": {
+    "description": "Warning before cancelling"
+  },
+  "exactLocationShown": "This is the exact spot, shared because you two are working together.",
+  "@exactLocationShown": {
+    "description": "Shown on an accepted job's map"
+  },
+  "jobFinished": "This work is finished.",
+  "@jobFinished": {
+    "description": "Notice on a completed job"
+  },
+  "jobCalledOff": "This work was called off.",
+  "@jobCalledOff": {
+    "description": "Notice on a cancelled job"
+  },
+  "jobExpired": "Nobody was chosen, so this is no longer listed.",
+  "@jobExpired": {
+    "description": "Notice on an expired job"
+  },
+  "navWallet": "Wallet",
+  "@navWallet": {
+    "description": "Section heading for the token wallet"
+  },
+  "walletBalance": "Balance",
+  "@walletBalance": {
+    "description": "Label above the token balance"
+  },
+  "walletTopUp": "Top-up",
+  "@walletTopUp": {
+    "description": "Ledger entry: bought tokens"
+  },
+  "walletCommission": "Commission",
+  "@walletCommission": {
+    "description": "Ledger entry: the platform's 5%"
+  },
+  "walletFirstJobCredit": "First job credit",
+  "@walletFirstJobCredit": {
+    "description": "Ledger entry: the Rs. 500 starter credit"
+  },
+  "walletLoyaltyBonus": "Loyalty bonus",
+  "@walletLoyaltyBonus": {
+    "description": "Ledger entry: the 1,000-token bonus"
+  },
+  "walletCancellationPenalty": "Cancellation charge",
+  "@walletCancellationPenalty": {
+    "description": "Ledger entry: the penalty for walking away"
+  },
+  "walletExplanation": "Trust Hire takes 5% of the agreed fare when a job is finished. Tokens are not real money.",
+  "@walletExplanation": {
+    "description": "Explains the wallet"
+  },
+  "walletInDebt": "You owe {amount}. You can still take one more job before your account is paused.",
+  "@walletInDebt": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "walletLocked": "Your account is paused until you clear what you owe. Top up to start getting work again.",
+  "@walletLocked": {
+    "description": "Warning when locked out"
+  },
+  "walletEmpty": "Nothing has moved yet. Your first job's commission will show up here.",
+  "@walletEmpty": {
+    "description": "Empty ledger"
+  },
+  "topUpTitle": "Add tokens",
+  "@topUpTitle": {
+    "description": "Title of the top-up screen"
+  },
+  "topUpNotReal": "This is a demonstration. No real payment is taken and no card details are asked for.",
+  "@topUpNotReal": {
+    "description": "Says the top-up is simulated"
+  },
+  "topUpConfirm": "Add {amount}",
+  "@topUpConfirm": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "topUpDone": "{amount} added to your wallet.",
+  "@topUpDone": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "loyaltyProgress": "{amount} more in top-ups earns a 1,000 token bonus.",
+  "@loyaltyProgress": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "firstJobCreditWaiting": "Your first job's commission is covered up to {amount}.",
+  "@firstJobCreditWaiting": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "rateThisJob": "How did it go?",
+  "@rateThisJob": {
+    "description": "Title of the rating sheet"
+  },
+  "rateWorker": "Rate the person who did the work",
+  "@rateWorker": {
+    "description": "Prompt for a hirer"
+  },
+  "rateHirer": "Rate the person who hired you",
+  "@rateHirer": {
+    "description": "Prompt for a worker"
+  },
+  "rateHirerPrivate": "This is not shown to them or to anyone else. It helps us spot people who cause trouble.",
+  "@rateHirerPrivate": {
+    "description": "Explains that the hirer's rating is internal"
+  },
+  "rateWorkerPublic": "This is shown on their profile.",
+  "@rateWorkerPublic": {
+    "description": "Explains that the worker's rating is public"
+  },
+  "rateNoteHint": "Anything we should know (optional)",
+  "@rateNoteHint": {
+    "description": "Placeholder for the optional note"
+  },
+  "sendRating": "Send",
+  "@sendRating": {
+    "description": "Confirms a rating"
+  },
+  "ratingThanks": "Thank you.",
+  "@ratingThanks": {
+    "description": "Confirmation after rating"
+  },
+  "starsChosen": "{count} of 5",
+  "@starsChosen": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "alreadyRated": "You have rated this job.",
+  "@alreadyRated": {
+    "description": "Shown once a rating exists"
+  },
+  "workerStanding": "Their record",
+  "@workerStanding": {
+    "description": "Heading over a worker's public numbers"
+  },
+  "jobsCompleted": "{count, plural, =0{No jobs finished yet} =1{1 job finished} other{{count} jobs finished}}",
+  "@jobsCompleted": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "averageFare": "Usually charges around {amount}",
+  "@averageFare": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notRatedYet": "Not rated yet",
+  "@notRatedYet": {
+    "description": "Shown for a worker nobody has rated"
+  },
+  "newToTrustHire": "New to Trust Hire",
+  "@newToTrustHire": {
+    "description": "Shown for a worker with no history"
+  },
+  "factRating": "Rating",
+  "@factRating": {
+    "description": "Label under a worker's average star rating in their record's fact bar."
+  },
+  "factJobsFinished": "Jobs finished",
+  "@factJobsFinished": {
+    "description": "Label under the count of jobs a worker has finished, in their record's fact bar."
+  },
+  "factUsualFare": "Usual fare",
+  "@factUsualFare": {
+    "description": "Label under the average fare a worker charges, in their record's fact bar. An aggregate, never per job."
+  },
+  "accountYou": "You",
+  "@accountYou": {
+    "description": "Name of the account the app starts on"
+  },
+  "accountYouHelp": "The account this device started on",
+  "logIn": "Log in",
+  "@logIn": {
+    "description": "Button on the profile: choose which demo person to be."
+  },
+  "logOut": "Log out",
+  "@logOut": {
+    "description": "Button on the profile: stop being a demo person and go back to being a guest on this device."
+  },
+  "notLoggedIn": "Not logged in",
+  "@notLoggedIn": {
+    "description": "Profile heading when nobody is logged in."
+  },
+  "guestHelp": "You are using Trust Hire as a guest. What you do is kept on this device.",
+  "@guestHelp": {
+    "description": "Under the profile heading when nobody is logged in."
+  },
+  "logInTitle": "Log in",
+  "@logInTitle": {
+    "description": "Title of the sheet listing the people you can log in as."
+  },
+  "logInExplain": "Signing in with a password comes later. For now, choose who to be: post a job as one person, make an offer as another, and see both sides of the same hire.",
+  "@logInExplain": {
+    "description": "Explains the demo log-in sheet."
+  },
+  "loggedInAs": "Logged in as {name}",
+  "@loggedInAs": {
+    "description": "Confirmation after logging in.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "loggedOutNote": "Logged out. You are a guest on this device.",
+  "@loggedOutNote": {
+    "description": "Confirmation after logging out."
+  },
+  "accountPostings": "{count, plural, =0{No jobs posted} =1{1 job posted} other{{count} jobs posted}}",
+  "@accountPostings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yourStanding": "Your record",
+  "@yourStanding": {
+    "description": "Heading for your own rating, completed count and fare average"
+  },
+  "offersTab": "Offers",
+  "@offersTab": {
+    "description": "Activity tab holding the jobs you have bid on"
+  },
+  "noOffers": "No offers yet",
+  "noOffersMessage": "Open a job and name your price. Offers you make show up here.",
+  "offerWaiting": "Waiting",
+  "offerNotChosen": "Not chosen",
+  "acceptBooking": "Accept this booking",
+  "declineBooking": "Decline",
+  "declineBookingTitle": "Decline this booking?",
+  "declineBookingExplanation": "The person who booked you will be told, and can book someone else. Nothing is charged for declining.",
+  "bookingRequest": "Booked directly with you",
+  "bookingAwaitingWorker": "Waiting for the worker to accept",
+  "bookedFrom": "Booked from the directory",
+  "navUpdates": "Updates",
+  "updatesTab": "Updates",
+  "updatesTitle": "What happened",
+  "updatesEmpty": "Nothing yet",
+  "updatesEmptyMessage": "Offers, decisions and payments show up here as they happen. Post a job or make an offer to get things moving.",
+  "updatesNew": "{count, plural, =1{1 new} other{{count} new}}",
+  "@updatesNew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifOfferReceived": "{name} offered {amount}",
+  "@notifOfferReceived": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notifOfferAccepted": "Your offer of {amount} was accepted",
+  "@notifOfferAccepted": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notifOfferPassedOver": "Another offer was chosen for this job",
+  "notifJobStarted": "Work has started",
+  "notifJobCompleted": "Job finished",
+  "notifJobCompletedFare": "Job finished at {amount}",
+  "@notifJobCompletedFare": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notifJobCancelled": "This job was called off",
+  "notifJobExpired": "Your job ran out of time with nobody on it",
+  "notifRatingReceived": "You were rated {stars} out of 5",
+  "@notifRatingReceived": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "notifCommissionCharged": "Commission of {amount} charged",
+  "@notifCommissionCharged": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notifWalletCredited": "{amount} added to your wallet",
+  "@notifWalletCredited": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notifWalletLocked": "Bidding is paused until you settle what you owe",
+  "notifSubscriptionExpiring": "Your directory listing is ending soon",
+  "notifSubscriptionLapsed": "Your directory listing has ended, so people can no longer find you",
+  "notifVerificationApproved": "Your account has been approved",
+  "notifVerificationRejected": "Your account has been suspended. See CNIC and phone",
+  "refusalMessageEdited": "A message cannot be changed after it is sent.",
+  "you": "You",
+  "messagesTitle": "Messages",
+  "messagesTab": "Messages",
+  "threadMessageHint": "Write a message",
+  "sendMessage": "Send",
+  "messageThreadWith": "With {name}",
+  "@messageThreadWith": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "messagesEmpty": "No messages yet",
+  "messagesEmptyMessage": "Anything you agree here stays with the job, so both of you can look it up later.",
+  "noThreads": "No conversations yet",
+  "noThreadsMessage": "A thread opens once a job is accepted, the same moment you each get the other's location.",
+  "messagesNotYetOpen": "Messages open once somebody is chosen for this job.",
+  "messagesClosed": "This job is over, so the thread is read-only.",
+  "messagesNotYours": "This conversation is between the hirer and the worker.",
+  "messageTooLong": "That is too long to send. Try splitting it up.",
+  "openMessages": "Messages",
+  "openMessagesWithCount": "Messages · {count} new",
+  "@openMessagesWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifMessageReceived": "{name} sent you a message",
+  "@notifMessageReceived": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "messageReadReceipt": "Read",
+  "messageSentReceipt": "Sent",
+  "navDirectory": "Directory",
+  "directoryTitle": "Book a professional",
+  "directoryIntro": "Set prices, no haggling. Book someone directly and they say yes or no.",
+  "directoryEmpty": "Nobody listed here yet",
+  "directoryEmptyMessage": "The directory holds workers who list fixed prices. Try another kind of work, or post a job on the map instead.",
+  "directoryAllWork": "All work",
+  "searchDirectory": "Search by name or service",
+  "directoryOrderLabel": "Order",
+  "directoryOrderByName": "By name",
+  "directoryOrderByDistance": "Nearest first",
+  "directoryOrderByPrice": "Cheapest first",
+  "directoryWithinReach": "Only people who travel to me",
+  "directoryTravelsToMe": "Travel to me",
+  "@directoryTravelsToMe": {
+    "description": "Directory filter chip: only people who travel to the hirer. Short; the tooltip says it in full"
+  },
+  "directoryWithinReachOff": "Showing everyone, including people who do not travel this far.",
+  "directoryNoMatch": "Nothing matches that",
+  "directoryNoMatchMessage": "Try fewer words, another kind of work, or turn off \"Only people who travel to me\".",
+  "directoryCount": "{count, plural, =0{No one} =1{1 person} other{{count} people}}",
+  "@directoryCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "travelsUpTo": "Travels up to {distance}",
+  "@travelsUpTo": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "worksRemotely": "Works remotely",
+  "fromPrice": "From {amount}",
+  "@fromPrice": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "serviceMenu": "What they do",
+  "credentialsHeading": "Qualifications and experience",
+  "credentialsUnverified": "Given by the worker. Trust Hire has not checked these.",
+  "serviceAreaHeading": "Where they work",
+  "serviceAreaRadius": "Travels up to {distance}",
+  "@serviceAreaRadius": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "serviceAreaRemote": "Works remotely, no travel needed",
+  "bookThis": "Book this",
+  "bookingTitle": "Book {service}",
+  "@bookingTitle": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "bookingListPrice": "Their price",
+  "bookingYouPay": "You pay",
+  "bookingSaving": "You save {amount} by booking here.",
+  "@bookingSaving": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "bookingDiscountWhy": "Trust Hire gives you half of its own fee back. The worker is paid the same either way.",
+  "bookingConfirm": "Send this booking",
+  "bookingSent": "Booking sent. {name} will accept or decline.",
+  "@bookingSent": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "bookingUnavailable": "This listing has changed. Open it again to see the current prices.",
+  "myListing": "My directory listing",
+  "myListingSubtitle": "{count, plural, =0{Nothing listed} =1{1 service listed} other{{count} services listed}}",
+  "@myListingSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "premiumHeading": "Be found in the directory",
+  "premiumPitch": "Hirers search the directory and book you at your own price, with no bidding. Listing is a subscription.",
+  "premiumActive": "Listed until {date}",
+  "@premiumActive": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "premiumDaysLeft": "{count, plural, =0{Ends today} =1{1 day left} other{{count} days left}}",
+  "@premiumDaysLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "premiumLapsed": "Your listing has ended. Jobs already booked are unaffected, and you can still bid as normal.",
+  "premiumMonthly": "Monthly",
+  "premiumYearly": "Yearly",
+  "premiumSimulated": "Nothing is charged. This is a demonstration and takes no card details.",
+  "premiumStarted": "You are in the directory.",
+  "addService": "Add a service",
+  "serviceTitleLabel": "What is it",
+  "servicePriceLabel": "Your price, in rupees",
+  "serviceDescriptionLabel": "Anything else about it (optional)",
+  "serviceKindLabel": "What kind of work",
+  "saveService": "Add it",
+  "removeService": "Remove",
+  "noServicesYet": "Nothing listed yet",
+  "noServicesYetMessage": "Add what you do and what you charge. Hirers book these at the price you set.",
+  "addCredential": "Add a qualification",
+  "credentialTitleLabel": "What it is",
+  "credentialIssuerLabel": "Who gave it (optional)",
+  "credentialYearLabel": "Year (optional)",
+  "credentialKindQualification": "Qualification",
+  "credentialKindCertification": "Certificate",
+  "credentialKindExperience": "Experience",
+  "credentialKindMembership": "Membership",
+  "howFarYouTravel": "How far you travel",
+  "remoteOnlyLabel": "I work remotely, no travel",
+  "whereYouWorkFrom": "Where you travel from",
+  "whereYouWorkFromHelp": "Your radius is measured from here. Only the area is shown, never an address.",
+  "useMyLocation": "Use my current location",
+  "workFromNotSet": "Not set. You appear to everyone, wherever they are",
+  "workFromSet": "Set. People further than your radius will not see you.",
+  "listingNeedsService": "Add at least one service before hirers can find you.",
+  "someone": "Someone",
+  "@someone": {
+    "description": "Stands in for a name the app does not have"
+  },
+  "bookingWhatNext": "They will accept or decline. Nothing is charged either way.",
+  "@bookingWhatNext": {
+    "description": "What happens after a booking is sent"
+  },
+  "walletAdminAdjustment": "Adjusted by Trust Hire",
+  "@walletAdminAdjustment": {
+    "description": "Ledger label for a manual admin correction"
+  },
+  "adminPanel": "Admin",
+  "adminSubtitle": "{count, plural, =0{Nothing waiting} =1{1 thing waiting} other{{count} things waiting}}",
+  "@adminSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adminTabUsers": "Users",
+  "adminTabDisputes": "Disputes",
+  "adminTabJobs": "Jobs",
+  "adminTabLog": "Log",
+  "adminQueueEmpty": "Nothing to review",
+  "adminQueueEmptyMessage": "New accounts appear here when somebody signs up.",
+  "adminApprove": "Approve",
+  "adminSuspend": "Suspend",
+  "adminReinstate": "Put back",
+  "statusPending": "Waiting",
+  "statusApproved": "Approved",
+  "statusSuspended": "Suspended",
+  "signalCnicOnFile": "CNIC uploaded",
+  "signalCnicMissing": "No CNIC",
+  "signalCnicShape": "Number looks right",
+  "signalPhoneVerified": "Phone confirmed",
+  "signalPhoneUnverified": "Phone not confirmed",
+  "signalSimMismatch": "SIM name does not match the CNIC",
+  "signalCaveat": "These are plausibility checks, not identity checks. Trust Hire does not look anybody up on a government database.",
+  "simMismatchCaveat": "Often a family member's SIM. Look before deciding.",
+  "adminOpenCnic": "Open the CNIC",
+  "adminCnicLocked": "The CNIC can only be opened while there is an open dispute about this person.",
+  "adminCnicOpened": "Opened. This has been recorded in the log.",
+  "cnicNumberLabel": "Number on file",
+  "cnicNameLabel": "Name on the card",
+  "cnicNoPhoto": "No photo is shipped with the demo.",
+  "adminNoDisputes": "No disputes",
+  "adminNoDisputesMessage": "A dispute is raised against a job. It is also the only thing that unlocks a CNIC.",
+  "disputeAbout": "About {name}",
+  "@disputeAbout": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "disputeRaisedBy": "Raised by {name}",
+  "@disputeRaisedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "disputeOpen": "Open",
+  "disputeClosed": "Closed",
+  "adminCloseDispute": "Close it",
+  "adminAdjustWallet": "Adjust the balance",
+  "adminUnlockWallet": "Unlock the account",
+  "adminWalletLocked": "Locked out, {amount} owed",
+  "@adminWalletLocked": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "adminWalletBalance": "Balance {amount}",
+  "@adminWalletBalance": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "adminNoteLabel": "Why (recorded in the log)",
+  "adminNoteRequired": "An override needs a reason. That is what makes it reviewable.",
+  "adminApply": "Do it",
+  "adminAmountLabel": "How many tokens, plus or minus",
+  "adminLogEmpty": "Nothing logged yet",
+  "adminLogEmptyMessage": "Every admin action lands here, with what it was, who it was about, why, and when.",
+  "adminLogIntro": "Every admin action, oldest at the bottom. Nothing here can be edited or removed.",
+  "actionApproveUser": "Approved an account",
+  "actionSuspendUser": "Suspended an account",
+  "actionReinstateUser": "Put an account back",
+  "actionViewCnic": "Opened a CNIC",
+  "actionAdjustWallet": "Adjusted a balance",
+  "actionUnlockWallet": "Unlocked an account",
+  "actionCancelJob": "Cancelled a job",
+  "actionCloseDispute": "Closed a dispute",
+  "adminJobsIntro": "Every job on the platform, newest first, with its offers.",
+  "adminOffersOn": "{count, plural, =0{No offers} =1{1 offer} other{{count} offers}}",
+  "@adminOffersOn": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountStaffHelp": "Trust Hire's own account, for the admin panel",
+  "@accountStaffHelp": {
+    "description": "Subtitle for the staff demo account"
+  },
+  "adminPanelTile": "Approvals, disputes and the log",
+  "@adminPanelTile": {
+    "description": "What the admin panel holds, on the tile that opens it"
+  },
+  "verification": "Verification",
+  "verificationTile": "CNIC and phone",
+  "verificationSubtitle": "{done, plural, =0{Nothing submitted yet} =1{1 of 3 steps done} =2{2 of 3 steps done} other{All three steps done}}",
+  "@verificationSubtitle": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      }
+    }
+  },
+  "verificationIntro": "Two things, and neither is an identity check. Trust Hire confirms that a CNIC number is the right shape and that a phone answers a code. It does not look anybody up.",
+  "verificationWhyBother": "Hirers see whether a worker has been through this. It is not required to use the app, and skipping it does not hide your jobs.",
+  "verifyCnicHeading": "Your CNIC",
+  "verifyCnicNumber": "CNIC number",
+  "verifyCnicHint": "13 digits, with or without dashes",
+  "verifyNameOnCard": "Name, exactly as printed on the card",
+  "verifyDateOfBirth": "Date of birth",
+  "verifyChooseDate": "Choose",
+  "verifyCnicPhoto": "Photo of the card",
+  "verifyCnicPhotoNote": "No photo is uploaded in this demo. The step is here because the real one stores a picture, and a screen that hides that would be describing a different app.",
+  "verifyCnicSubmit": "Submit CNIC",
+  "verifyCnicBadNumber": "That is not 13 digits. Nothing was saved.",
+  "verifyCnicDone": "CNIC submitted",
+  "verifyCnicOnFile": "On file since {date}",
+  "@verifyCnicOnFile": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "verifyCnicMasked": "Stored as {masked}",
+  "@verifyCnicMasked": {
+    "placeholders": {
+      "masked": {
+        "type": "String"
+      }
+    }
+  },
+  "verifyCnicMaskExplain": "Only this much is kept. The whole number never leaves this screen. The app has no use for it, and holding one would mean keeping a national identity number for no reason.",
+  "verifyCnicNotPlausible": "The card is on file, but the automated check could not confirm it. Someone will look.",
+  "verifyCnicPlausible": "The number is the right shape, and the card has a name and a date of birth.",
+  "verifyPhoneHeading": "Your phone",
+  "verifyPhoneNumber": "Mobile number",
+  "verifyPhoneHint": "03xx xxxxxxx",
+  "verifyPhoneBad": "That is not a Pakistani mobile number.",
+  "verifySendCode": "Send me a code",
+  "verifyResendCode": "Send another",
+  "verifyResendIn": "Send another in {seconds}s",
+  "@verifyResendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "verifyCodeLabel": "The 6-digit code",
+  "verifyCodeSubmit": "Confirm",
+  "verifyCodeSentTo": "Sent to {phone}",
+  "@verifyCodeSentTo": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "verifyCodeWrong": "That code is not right. {left, plural, =1{1 try left} other{{left} tries left}}",
+  "@verifyCodeWrong": {
+    "placeholders": {
+      "left": {
+        "type": "int"
+      }
+    }
+  },
+  "verifyCodeExpired": "That code has run out. Ask for another.",
+  "verifyCodeSpent": "Too many tries. Ask for a new code.",
+  "verifyPhoneDone": "Phone confirmed",
+  "verifyPhoneConfirmedOn": "Confirmed {date}",
+  "@verifyPhoneConfirmedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "verifyDemoSms": "In this demo the message appears here instead of arriving by SMS",
+  "verifyDemoSmsWhy": "There is no server yet to send from, so nothing leaves the device. Everything else about this step is real: the expiry, the tries, and the wait before you can ask again.",
+  "verifySimHeading": "Name on the SIM",
+  "verifySimMatched": "The name on your card matches the name on this account.",
+  "verifySimFlagged": "The name on your card does not match the name on this account. Someone will look at it. This is not a rejection, and using a family member's SIM is an ordinary reason for it.",
+  "verifySimNotWired": "A real check asks the network who a number is registered to. That is not wired up here, so this compares against your account name instead.",
+  "verifyLimitNoLookup": "Nobody has asked NADRA whether this card exists. That check is out of scope.",
+  "verifyLimitPhotoUnreviewed": "Your photo has not been looked at, and will not be unless a dispute is raised about you.",
+  "verifyLimitSimFlag": "A name mismatch is a reason for a person to look, not evidence of anything.",
+  "verifyStatusPending": "Waiting to be looked at",
+  "verifyStatusApproved": "Approved",
+  "verifyStatusSuspended": "Suspended",
+  "backendSection": "Backend",
+  "backendExplain": "There is no server yet. This is a stand-in that behaves like one. It refuses the same things the real database would, and it can be switched off so you can see what happens when the network goes.",
+  "syncSettled": "Everything is saved",
+  "syncSending": "Sending",
+  "syncOffline": "No connection. Your work is safe",
+  "syncNeedsAttention": "Something needs you",
+  "syncWaiting": "{count, plural, =0{Nothing waiting} =1{1 change waiting} other{{count} changes waiting}}",
+  "@syncWaiting": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncNow": "Sync now",
+  "syncPretendOffline": "Pretend there is no connection",
+  "syncRefusals": "Changes that did not go through",
+  "syncAcknowledge": "I have read these",
+  "syncNeverPulled": "Nothing fetched yet",
+  "syncLastPulled": "Last fetched {when}",
+  "@syncLastPulled": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "refusalFareIsLocked": "The fare was fixed when the offer was accepted, so it could not be changed.",
+  "refusalWorkerSwapped": "Somebody had already been chosen for this job.",
+  "refusalOwnJob": "A job cannot be taken by the person who posted it.",
+  "refusalAnotherOfferWon": "Another offer on this job had already been accepted.",
+  "refusalOfferMismatch": "This offer does not match what the job records.",
+  "refusalAppendOnly": "This is a record of something that happened. It can be added to, never changed.",
+  "refusalCommissionCharged": "Commission had already been charged for this job.",
+  "refusalJobNotFinished": "Only a finished job can be rated.",
+  "refusalAlreadyRated": "This job had already been rated from your side.",
+  "refusalChangedElsewhere": "Somebody else changed this while you were offline, so your change was not applied.",
+  "refusalUnreachable": "This has not been sent yet. It is saved on this device.",
+  "fareAdviceAsk": "Suggest a fare",
+  "@fareAdviceAsk": {
+    "description": "Button on the posting form that asks for a starting fare"
+  },
+  "fareAdviceOnDevice": "Worked out on this device from similar jobs.",
+  "@fareAdviceOnDevice": {
+    "description": "Where the fare suggestion comes from"
+  },
+  "fareAdviceNeedsTags": "Choose a tag first, so there is work to compare with.",
+  "@fareAdviceNeedsTags": {
+    "description": "Why the fare suggestion cannot run yet"
+  },
+  "fareAdviceRange": "{low} – {high}",
+  "@fareAdviceRange": {
+    "description": "The suggested fare range",
+    "placeholders": {
+      "low": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      }
+    }
+  },
+  "fareAdviceSuggested": "Suggested starting fare: {amount}",
+  "@fareAdviceSuggested": {
+    "description": "The single suggested starting fare",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "fareAdviceFromAgreed": "{count, plural, =1{From 1 agreed fare for similar work.} other{From {count} agreed fares for similar work.}}",
+  "@fareAdviceFromAgreed": {
+    "description": "What the suggestion rests on",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fareAdviceFromAsked": "{count, plural, =1{No agreed fares yet, so this is from what 1 hirer opened at.} other{No agreed fares yet, so this is from what {count} hirers opened at.}}",
+  "@fareAdviceFromAsked": {
+    "description": "When only asked fares exist",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fareAdviceNothing": "No similar jobs to compare with yet. Choose what you think is fair, and workers will tell you if it is not.",
+  "@fareAdviceNothing": {
+    "description": "When there is nothing to base a suggestion on"
+  },
+  "fareAdviceUse": "Use {amount}",
+  "@fareAdviceUse": {
+    "description": "Puts the suggested fare into the field",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "fareAdviceCaveat": "A suggestion from past jobs, not a price. Workers can still offer their own.",
+  "@fareAdviceCaveat": {
+    "description": "What a fare suggestion does not establish"
+  },
+  "topUpPayWithStripe": "Pay {amount} with Stripe",
+  "@topUpPayWithStripe": {
+    "description": "Starts a Stripe Checkout payment",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "topUpCouldNotOpen": "The payment page could not be opened.",
+  "@topUpCouldNotOpen": {
+    "description": "The browser could not open Stripe"
+  },
+  "topUpNotMatched": "Stripe has that payment, but it does not match this wallet, so nothing was added.",
+  "@topUpNotMatched": {
+    "description": "A paid session that cannot be credited here"
+  },
+  "refusalPaymentCredited": "That payment had already been turned into tokens.",
+  "@refusalPaymentCredited": {
+    "description": "The server refused crediting a Stripe payment twice"
+  },
+  "topUpStripeLinkNotice": "Stripe test mode. No real money moves. Pay with card 4242 4242 4242 4242, any future date and any CVC, and untick “Save my information with Link”. Stripe brings you back here once it is paid.",
+  "@topUpStripeLinkNotice": {
+    "description": "Explains a Stripe Payment Link top-up on the GitHub Pages site"
+  },
+  "topUpStripeLinkCaveat": "On this site the payment is confirmed by Stripe sending you back, not checked by a server. The wallet only lives in this browser either way.",
+  "@topUpStripeLinkCaveat": {
+    "description": "What a Payment Link top-up does not establish"
+  },
+  "fareAgreedLabel": "Agreed fare",
+  "@fareAgreedLabel": {
+    "description": "Under the fare on a job row, once a worker has been chosen"
+  },
+  "fareOpenToOffers": "Open to offers",
+  "@fareOpenToOffers": {
+    "description": "Where the fare would be on a job row, when the hirer gave none"
+  },
+  "profileYourWork": "Your work",
+  "@profileYourWork": {
+    "description": "Profile group: standing, verification, trades, wallet, listing"
+  },
+  "profileThisDemo": "This demo",
+  "@profileThisDemo": {
+    "description": "Profile group: where the data lives, the intro, restoring the seed"
+  },
+  "fareHintAmount": "2,000",
+  "@fareHintAmount": {
+    "description": "Example amount in an empty fare field; the currency is shown beside it"
+  },
+  "directoryPriceFrom": "Starting price",
+  "@directoryPriceFrom": {
+    "description": "Under the lowest service price on a directory card"
+  },
+  "walletHistory": "History",
+  "@walletHistory": {
+    "description": "Heading over the wallet's ledger"
+  },
+  "walletColumnEntry": "Entry",
+  "@walletColumnEntry": {
+    "description": "Column heading over what each wallet ledger line was (a top-up, a commission)."
+  },
+  "walletColumnAmount": "Amount",
+  "@walletColumnAmount": {
+    "description": "Column heading over the signed amount of each wallet ledger line."
+  },
+  "walletBalanceAfter": "Balance {amount}",
+  "@walletBalanceAfter": {
+    "description": "The wallet balance after one ledger line, shown under its amount.",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "aiSection": "AI assistant",
+  "@aiSection": {
+    "description": "Heading of the profile group for the AI, which runs on Cloudflare for Trust Hire."
+  },
+  "aiExplain": "{model}, running on Cloudflare for Trust Hire, explains fare suggestions and answers questions about jobs and workers. When it is on, your question and the job details it needs go there to be answered. Phone numbers never do, nothing is kept, and it can only show what the app already shows you.",
+  "aiNotInThisBuild": "This version of the app has no AI. The assistant and fare suggestions still work, from the app's own data.",
+  "@aiNotInThisBuild": {
+    "description": "Shown in the AI group when the build was made without an AI endpoint."
+  },
+  "@aiExplain": {
+    "description": "What the AI is and what leaves the device when it is on.",
+    "placeholders": {
+      "model": {
+        "type": "String",
+        "example": "Llama 4 Scout"
+      }
+    }
+  },
+  "aiStatusOff": "Off",
+  "@aiStatusOff": {
+    "description": "AI status pill"
+  },
+  "aiStatusReady": "On",
+  "@aiStatusReady": {
+    "description": "Status pill: the AI is switched on."
+  },
+  "aiTurnOn": "Turn on",
+  "@aiTurnOn": {
+    "description": "Switch the AI on"
+  },
+  "aiTurnOff": "Turn off",
+  "@aiTurnOff": {
+    "description": "Switch the AI off"
+  },
+  "aiTryAgain": "Try again",
+  "@aiTryAgain": {
+    "description": "Retry starting the AI"
+  },
+  "aiConsentTitle": "Turn on the AI assistant?",
+  "@aiConsentTitle": {
+    "description": "Title of the dialog asking consent before anything is sent to the AI."
+  },
+  "aiConsentBody": "{model} answers on Cloudflare, for Trust Hire. Your question, and the job details it needs to answer, are sent there. Phone numbers never are, and nothing is kept. You can turn it off in your profile.",
+  "@aiConsentBody": {
+    "description": "Body of the consent dialog: what is sent, to whom, and what is not.",
+    "placeholders": {
+      "model": {
+        "type": "String",
+        "example": "Llama 4 Scout"
+      }
+    }
+  },
+  "aiConsentCancel": "Not now",
+  "@aiConsentCancel": {
+    "description": "Decline the consent dialog"
+  },
+  "aiAnsweredBy": "Answered by {model}, through Cloudflare.",
+  "@aiAnsweredBy": {
+    "description": "Signs an answer the AI gave.",
+    "placeholders": {
+      "model": {
+        "type": "String",
+        "example": "Llama 4 Scout"
+      }
+    }
+  },
+  "aiAnswersHere": "{model} answers here, through Cloudflare.",
+  "@aiAnswersHere": {
+    "description": "Says which model answers in the assistant.",
+    "placeholders": {
+      "model": {
+        "type": "String",
+        "example": "Llama 4 Scout"
+      }
+    }
+  },
+  "aiAnsweredByWords": "Matched from your words. No AI is involved.",
+  "@aiAnsweredByWords": {
+    "description": "Who answered: the word list"
+  },
+  "assistantTitle": "Ask Trust Hire",
+  "@assistantTitle": {
+    "description": "The assistant's title and its button"
+  },
+  "assistantWelcome": "What are you looking for?",
+  "@assistantWelcome": {
+    "description": "Assistant welcome heading"
+  },
+  "assistantIntro": "Ask for work, or for somebody to do it, in English, Urdu or Roman Urdu. Answers come from what the app already shows you.",
+  "@assistantIntro": {
+    "description": "Assistant welcome text"
+  },
+  "assistantTry": "Try",
+  "@assistantTry": {
+    "description": "Above the example questions"
+  },
+  "assistantExampleJobs": "Painting jobs near me",
+  "@assistantExampleJobs": {
+    "description": "Example question"
+  },
+  "assistantExampleWiring": "Who can fix wiring?",
+  "@assistantExampleWiring": {
+    "description": "Example question"
+  },
+  "assistantExampleCity": "Electrician in Lahore",
+  "@assistantExampleCity": {
+    "description": "Example question"
+  },
+  "assistantExampleRoman": "plumber chahiye",
+  "@assistantExampleRoman": {
+    "description": "Example question, in Roman Urdu in the English UI"
+  },
+  "assistantHint": "Ask about jobs or workers",
+  "@assistantHint": {
+    "description": "Assistant input hint"
+  },
+  "assistantSend": "Ask",
+  "@assistantSend": {
+    "description": "Send button tooltip"
+  },
+  "assistantThinking": "Looking",
+  "@assistantThinking": {
+    "description": "While the assistant works"
+  },
+  "assistantAiOffNote": "Matching your words. The AI assistant can also read ways of asking the word list does not know.",
+  "@assistantAiOffNote": {
+    "description": "Assistant status when the AI is off"
+  },
+  "assistantAiFailedNote": "The AI could not answer, so this was matched from your words.",
+  "@assistantAiFailedNote": {
+    "description": "Assistant status after an AI failure"
+  },
+  "assistantAiSetAsideNote": "The AI's answer did not fit your words, so this was matched from them instead.",
+  "assistantAiSlowNote": "The AI took too long, so this was matched from your words.",
+  "@assistantAiSlowNote": {
+    "description": "Assistant status when the AI ran out of time"
+  },
+  "aiStartFailedNote": "The AI could not answer just now, so your words are matched instead.",
+  "@aiStartFailedNote": {
+    "description": "Shown when the AI failed and the word list answered instead."
+  },
+  "aiLastProblem": "What went wrong last time: {problem}",
+  "@aiLastProblem": {
+    "description": "The last AI failure, technical, for reporting it",
+    "placeholders": {
+      "problem": {
+        "type": "String"
+      }
+    }
+  },
+  "@assistantAiSetAsideNote": {
+    "description": "Assistant status when the AI answered without searching, or searched for something the words do not say"
+  },
+  "assistantHelp": "I can find open jobs, and people in the directory. Try “painting jobs near me” or “who can fix wiring?”",
+  "@assistantHelp": {
+    "description": "When a request is not about jobs or workers"
+  },
+  "assistantFoundJobs": "{count, plural, =1{1 open job for {what}.} other{{count} open jobs for {what}.}}",
+  "@assistantFoundJobs": {
+    "description": "Assistant result count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "assistantFoundJobsAny": "{count, plural, =1{1 open job.} other{{count} open jobs.}}",
+  "@assistantFoundJobsAny": {
+    "description": "Assistant result count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "assistantNoJobs": "No open jobs for {what} reach you right now.",
+  "@assistantNoJobs": {
+    "description": "No results",
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "assistantNoJobsAny": "No open jobs match that right now.",
+  "@assistantNoJobsAny": {
+    "description": "No results"
+  },
+  "assistantFoundVoiceJobs": "{count, plural, =1{1 open job with a voice note.} other{{count} open jobs with a voice note.}}",
+  "@assistantFoundVoiceJobs": {
+    "description": "Assistant summary when asked for jobs described with a voice note",
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "assistantNoVoiceJobs": "No open jobs with a voice note reach you right now.",
+  "@assistantNoVoiceJobs": {
+    "description": "Assistant summary: asked for jobs with a voice note, none found"
+  },
+  "assistantFoundMyJobs": "{count, plural, =1{1 open job you posted.} other{{count} open jobs you posted.}}",
+  "@assistantFoundMyJobs": {
+    "description": "Assistant summary when asked for the person's own posts",
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "assistantNoMyJobs": "None of your jobs are open right now. Every job you posted is under Your jobs.",
+  "@assistantNoMyJobs": {
+    "description": "Assistant summary: asked for own posts, none open. 'Your jobs' is the tab on Jobs"
+  },
+  "assistantFoundWorkers": "{count, plural, =1{1 person for {what}, best record first.} other{{count} people for {what}, best record first.}}",
+  "@assistantFoundWorkers": {
+    "description": "Assistant result count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "assistantFoundWorkersAny": "{count, plural, =1{1 person in the directory, best record first.} other{{count} people in the directory, best record first.}}",
+  "@assistantFoundWorkersAny": {
+    "description": "Assistant result count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "assistantNoWorkers": "Nobody in the directory does {what} near you yet.",
+  "@assistantNoWorkers": {
+    "description": "No results",
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "assistantNoWorkersAny": "Nobody in the directory matches that yet.",
+  "@assistantNoWorkersAny": {
+    "description": "No results"
+  },
+  "assistantAddTrade": "Jobs for {trades} only reach you if it is one of your trades. Add it in Profile, under My trades.",
+  "@assistantAddTrade": {
+    "description": "Why a worker found no jobs for a trade they do not have",
+    "placeholders": {
+      "trades": {
+        "type": "String"
+      }
+    }
+  },
+  "fareAdviceByAi": "Explained by {model}, through Cloudflare.",
+  "@fareAdviceByAi": {
+    "description": "Who answers the fare question",
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "fareAdviceTurnOnAi": "Explain it with the AI assistant",
+  "@fareAdviceTurnOnAi": {
+    "description": "Link to switch the AI on, from the fare panel"
+  },
+  "fareAdviceAsking": "Asking {model}. This takes a few seconds.",
+  "@fareAdviceAsking": {
+    "description": "While the AI works out a fare",
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "fareAdviceReasoningBy": "Why, according to {model}:",
+  "@fareAdviceReasoningBy": {
+    "description": "Above the AI's explanation",
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "fareAdviceClamped": "The AI's figure was far from what similar work went for, so it has been brought back within range.",
+  "@fareAdviceClamped": {
+    "description": "The guard moved the AI's figure"
+  },
+  "fareAiFellBack": "The AI could not answer, so this was worked out from similar jobs instead.",
+  "@fareAiFellBack": {
+    "description": "The AI failed; the arithmetic answered"
+  },
+  "fareAiFellBackSlow": "The AI took too long, so this was worked out from similar jobs instead.",
+  "@fareAiFellBackSlow": {
+    "description": "The AI timed out; the arithmetic answered"
+  },
+  "fareAiSetAside": "The AI's figure was not based on similar jobs, so this one was worked out from them instead.",
+  "@fareAiSetAside": {
+    "description": "The AI answered without looking at the evidence, or far outside it; the arithmetic answered"
+  },
+  "workNearYou": "Work near you",
+  "@workNearYou": {
+    "description": "Heading over the trade board on Jobs."
+  },
+  "boardTrade": "Trade",
+  "@boardTrade": {
+    "description": "Column heading on the trade board: the kind of work."
+  },
+  "boardJobs": "Jobs",
+  "@boardJobs": {
+    "description": "Column heading on the trade board: how many open jobs near you."
+  },
+  "boardFares": "Fares",
+  "@boardFares": {
+    "description": "Column heading on the trade board: the range of fares."
+  },
+  "nearestAt": "Nearest {distance}",
+  "@nearestAt": {
+    "description": "Under a trade on the board: how far the closest job is.",
+    "placeholders": {
+      "distance": {
+        "type": "String",
+        "example": "1.2 km"
+      }
+    }
+  },
+  "boardHint": "Tap a trade to see only its jobs.",
+  "@boardHint": {
+    "description": "Under the board heading when no trade is chosen."
+  },
+  "boardShowing": "Showing {trade} only. Tap it again for every trade.",
+  "@boardShowing": {
+    "description": "Under the board heading when one trade is chosen.",
+    "placeholders": {
+      "trade": {
+        "type": "String"
+      }
+    }
+  },
+  "fareRange": "{low}–{high}",
+  "@fareRange": {
+    "description": "A range of fares, the second without the currency.",
+    "placeholders": {
+      "low": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      }
+    }
+  },
+  "boardShowAll": "Show all {count} trades",
+  "@boardShowAll": {
+    "description": "Last row of the trade board when it shows only the busiest trades.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "boardShowFewer": "Show fewer",
+  "@boardShowFewer": {
+    "description": "Collapses the trade board back to the busiest trades."
+  },
+  "boardHiddenJobs": "{count, plural, =1{1 more job near you needs a trade} other{{count} more jobs near you need a trade}}",
+  "@boardHiddenJobs": {
+    "description": "Under 'Add a trade' at the foot of the trade board: jobs the worker's trades leave out",
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "jobsNearYouTab": "Near you",
+  "@jobsNearYouTab": {
+    "description": "Tab on Jobs: work near you (the trade board and the map)."
+  },
+  "settingsSummary": "Appearance, language, the AI assistant, the demo",
+  "@settingsSummary": {
+    "description": "Under the Settings row on the profile: what is in there."
+  },
+  "detailFromYou": "From you",
+  "@detailFromYou": {
+    "description": "Label under the distance in a job's ticket: how far it is from you."
+  }
+}

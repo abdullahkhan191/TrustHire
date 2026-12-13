@@ -1,0 +1,121 @@
+name: trust_hire
+description: "Trust Hire — nearby work, made simple. Location-first job platform (POC)."
+publish_to: 'none'
+
+# Source of truth for the app version. Mirrored in lib/core/app_version.dart,
+# which test/version_test.dart checks against this line. Bump both on every
+# push that changes the app.
+version: 0.37.0+62
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State management — kept deliberately simple for the POC.
+  provider: ^6.1.2
+
+  # Local persistence. The sprint plan treats the choice as unimportant;
+  # shared_preferences stores the JSON document store on every platform
+  # (including web) with no native setup, and sits behind a repository
+  # interface so it can be swapped for Isar or SQLite later.
+  shared_preferences: ^2.3.3
+
+  # Formatting for dates, times and distances.
+  intl: ^0.20.2
+
+  # Identifiers for locally created jobs.
+  uuid: ^4.5.1
+
+  # The map. flutter_map renders OpenStreetMap tiles, which need no API key —
+  # important for a POC that should run on a fresh checkout with no setup.
+  flutter_map: ^8.3.1
+  latlong2: ^0.10.1
+
+  # Current location, with graceful handling when permission is refused.
+  geolocator: ^14.0.3
+
+  # Voice-note playback. Voice is a first-class content type in this product,
+  # so it needs to work on every target including web.
+  audioplayers: ^6.8.1
+  image_picker: ^1.2.3
+  record: ^7.1.1
+  url_launcher: ^6.3.2
+
+  # The AI: `RemoteModel` posts to Trust Hire's Cloudflare Worker when a build
+  # is given its address (`--dart-define=AI_ENDPOINT=…`). Already in the tree
+  # through flutter_map; listed because the app uses it directly. Nothing
+  # calls out unless that is set and the person has switched the AI on.
+  http: ^1.5.0
+
+  # Tidies the address bar after a return from Stripe on the web build. Also
+  # already in the tree; listed because the app now imports it, behind a
+  # conditional import so nothing native ever loads it.
+  web: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Generates AppLocalizations from lib/l10n/*.arb on `flutter pub get`.
+  generate: true
+
+  assets:
+    # The catalogues ship as assets so a test can check the two languages
+    # cover the same keys.
+    - lib/l10n/app_en.arb
+    - lib/l10n/app_ur.arb
+    - assets/seed/
+    - assets/images/
+    - assets/images/jobs/
+    - assets/audio/
+
+  # Atkinson Hyperlegible Next (SIL Open Font License, beside the files),
+  # since 0.24: drawn for readers with low vision, so I, l and 1 differ, and
+  # 0 and O. Static weights cut from Google Fonts' variable file with
+  # fontTools; it keeps its tabular figures for fares. Bundled rather than
+  # fetched so the app keeps its typography with no internet connection.
+  fonts:
+    - family: Atkinson Hyperlegible Next
+      fonts:
+        - asset: assets/fonts/AtkinsonHyperlegibleNext-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/AtkinsonHyperlegibleNext-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/AtkinsonHyperlegibleNext-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/AtkinsonHyperlegibleNext-Bold.ttf
+          weight: 700
+
+    # Section 10 asks for Noto Nastaliq Urdu for expressive Urdu, and warns
+    # that Nastaliq should not be set small — it suggests testing Noto Sans
+    # Arabic for dense UI labels. So Noto Sans Arabic carries the interface at
+    # every size, and Nastaliq is reserved for the display style.
+    - family: Noto Sans Arabic
+      fonts:
+        - asset: assets/fonts/NotoSansArabic-400.ttf
+          weight: 400
+        - asset: assets/fonts/NotoSansArabic-500.ttf
+          weight: 500
+        - asset: assets/fonts/NotoSansArabic-600.ttf
+          weight: 600
+        - asset: assets/fonts/NotoSansArabic-700.ttf
+          weight: 700
+
+    - family: Noto Nastaliq Urdu
+      fonts:
+        - asset: assets/fonts/NotoNastaliqUrdu-400.ttf
+          weight: 400
+        - asset: assets/fonts/NotoNastaliqUrdu-700.ttf
+          weight: 700

@@ -1,0 +1,3437 @@
+[
+  {
+    "id": "bid-0013",
+    "jobId": "seed-175",
+    "workerId": "user-006",
+    "fare": 2500,
+    "hoursAgo": 88.7,
+    "status": "passedOver",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 69.7
+  },
+  {
+    "id": "bid-0260",
+    "jobId": "seed-057",
+    "workerId": "user-054",
+    "fare": 9000,
+    "hoursAgo": 87.4,
+    "status": "passedOver",
+    "decidedHoursAgo": 12.0
+  },
+  {
+    "id": "bid-0014",
+    "jobId": "seed-175",
+    "workerId": "user-040",
+    "fare": 3000,
+    "hoursAgo": 86.3,
+    "status": "passedOver",
+    "decidedHoursAgo": 69.7
+  },
+  {
+    "id": "bid-0101",
+    "jobId": "seed-136",
+    "workerId": "user-006",
+    "fare": 2500,
+    "hoursAgo": 82.6,
+    "status": "passedOver",
+    "decidedHoursAgo": 46.0
+  },
+  {
+    "id": "bid-0271",
+    "jobId": "seed-112",
+    "workerId": "user-031",
+    "fare": 17000,
+    "hoursAgo": 81.6,
+    "status": "passedOver",
+    "decidedHoursAgo": 34.6
+  },
+  {
+    "id": "bid-0085",
+    "jobId": "seed-123",
+    "workerId": "user-043",
+    "fare": 8000,
+    "hoursAgo": 81.0,
+    "status": "accepted",
+    "decidedHoursAgo": 65.2
+  },
+  {
+    "id": "bid-0102",
+    "jobId": "seed-136",
+    "workerId": "user-030",
+    "fare": 4500,
+    "hoursAgo": 78.5,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 46.0
+  },
+  {
+    "id": "bid-0012",
+    "jobId": "seed-175",
+    "workerId": "user-009",
+    "fare": 2500,
+    "hoursAgo": 77.9,
+    "status": "accepted",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 69.7
+  },
+  {
+    "id": "bid-0270",
+    "jobId": "seed-112",
+    "workerId": "user-013",
+    "fare": 25000,
+    "hoursAgo": 77.4,
+    "status": "passedOver",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 34.6
+  },
+  {
+    "id": "bid-0001",
+    "jobId": "seed-080",
+    "workerId": "user-009",
+    "fare": 2000,
+    "hoursAgo": 77.2,
+    "status": "accepted",
+    "message": "Done this many times.",
+    "decidedHoursAgo": 51.1
+  },
+  {
+    "id": "bid-0053",
+    "jobId": "seed-071",
+    "workerId": "user-017",
+    "fare": 11000,
+    "hoursAgo": 77.0,
+    "status": "passedOver",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0100",
+    "jobId": "seed-136",
+    "workerId": "user-024",
+    "fare": 3500,
+    "hoursAgo": 76.6,
+    "status": "passedOver",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 46.0
+  },
+  {
+    "id": "bid-0123",
+    "jobId": "seed-060",
+    "workerId": "user-020",
+    "fare": 1500,
+    "hoursAgo": 76.1,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0363",
+    "jobId": "seed-031",
+    "workerId": "user-014",
+    "fare": 8000,
+    "hoursAgo": 75.4,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0368",
+    "jobId": "seed-157",
+    "workerId": "user-023",
+    "fare": 4000,
+    "hoursAgo": 75.4,
+    "status": "accepted",
+    "decidedHoursAgo": 48.4
+  },
+  {
+    "id": "bid-0357",
+    "jobId": "seed-052",
+    "workerId": "user-044",
+    "fare": 30000,
+    "hoursAgo": 73.8,
+    "status": "offered",
+    "message": "Live nearby, can be there in 20 minutes."
+  },
+  {
+    "id": "bid-0269",
+    "jobId": "seed-112",
+    "workerId": "user-015",
+    "fare": 25000,
+    "hoursAgo": 73.3,
+    "status": "accepted",
+    "message": "Can come today.",
+    "decidedHoursAgo": 34.6
+  },
+  {
+    "id": "bid-0320",
+    "jobId": "seed-090",
+    "workerId": "user-032",
+    "fare": 25000,
+    "hoursAgo": 73.0,
+    "status": "accepted",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 36.4
+  },
+  {
+    "id": "bid-0365",
+    "jobId": "seed-154",
+    "workerId": "user-043",
+    "fare": 8000,
+    "hoursAgo": 71.9,
+    "status": "offered",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0366",
+    "jobId": "seed-154",
+    "workerId": "user-055",
+    "fare": 6000,
+    "hoursAgo": 70.5,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0024",
+    "jobId": "seed-053",
+    "workerId": "user-049",
+    "fare": 4500,
+    "hoursAgo": 69.8,
+    "status": "accepted",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 46.2
+  },
+  {
+    "id": "bid-0318",
+    "jobId": "seed-007",
+    "workerId": "user-047",
+    "fare": 8000,
+    "hoursAgo": 69.3,
+    "status": "passedOver",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 36.5
+  },
+  {
+    "id": "bid-0319",
+    "jobId": "seed-007",
+    "workerId": "user-014",
+    "fare": 7000,
+    "hoursAgo": 68.5,
+    "status": "passedOver",
+    "message": "Live nearby, can be there in 20 minutes.",
+    "decidedHoursAgo": 36.5
+  },
+  {
+    "id": "bid-0254",
+    "jobId": "seed-096",
+    "workerId": "user-006",
+    "fare": 25000,
+    "hoursAgo": 68.2,
+    "status": "accepted",
+    "decidedHoursAgo": 34.4
+  },
+  {
+    "id": "bid-0002",
+    "jobId": "seed-080",
+    "workerId": "user-024",
+    "fare": 2500,
+    "hoursAgo": 67.8,
+    "status": "passedOver",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 51.1
+  },
+  {
+    "id": "bid-0302",
+    "jobId": "seed-147",
+    "workerId": "user-004",
+    "fare": 2500,
+    "hoursAgo": 67.6,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0256",
+    "jobId": "seed-096",
+    "workerId": "user-024",
+    "fare": 20000,
+    "hoursAgo": 66.8,
+    "status": "passedOver",
+    "message": "Live nearby, can be there in 20 minutes.",
+    "decidedHoursAgo": 34.4
+  },
+  {
+    "id": "bid-0321",
+    "jobId": "seed-090",
+    "workerId": "user-023",
+    "fare": 40000,
+    "hoursAgo": 66.5,
+    "status": "passedOver",
+    "message": "Free after 2pm.",
+    "decidedHoursAgo": 36.4
+  },
+  {
+    "id": "bid-0034",
+    "jobId": "seed-081",
+    "workerId": "user-032",
+    "fare": 75000,
+    "hoursAgo": 66.1,
+    "status": "passedOver",
+    "decidedHoursAgo": 46.5
+  },
+  {
+    "id": "bid-0165",
+    "jobId": "seed-171",
+    "workerId": "user-058",
+    "fare": 8000,
+    "hoursAgo": 66.1,
+    "status": "offered",
+    "message": "Live nearby, can be there in 20 minutes."
+  },
+  {
+    "id": "bid-0331",
+    "jobId": "seed-143",
+    "workerId": "user-060",
+    "fare": 3000,
+    "hoursAgo": 65.8,
+    "status": "offered",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0371",
+    "jobId": "seed-157",
+    "workerId": "user-052",
+    "fare": 4000,
+    "hoursAgo": 65.3,
+    "status": "passedOver",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 48.4
+  },
+  {
+    "id": "bid-0239",
+    "jobId": "seed-135",
+    "workerId": "user-028",
+    "fare": 30000,
+    "hoursAgo": 64.9,
+    "status": "offered",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0304",
+    "jobId": "seed-147",
+    "workerId": "user-020",
+    "fare": 2500,
+    "hoursAgo": 62.8,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0088",
+    "jobId": "seed-069",
+    "workerId": "user-012",
+    "fare": 2000,
+    "hoursAgo": 62.7,
+    "status": "accepted",
+    "message": "Free after 2pm.",
+    "decidedHoursAgo": 31.5
+  },
+  {
+    "id": "bid-0020",
+    "jobId": "seed-164",
+    "workerId": "user-059",
+    "fare": 1500,
+    "hoursAgo": 62.4,
+    "status": "passedOver",
+    "decidedHoursAgo": 50.3
+  },
+  {
+    "id": "bid-0047",
+    "jobId": "seed-070",
+    "workerId": "user-016",
+    "fare": 110000,
+    "hoursAgo": 62.4,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0274",
+    "jobId": "seed-068",
+    "workerId": "user-053",
+    "fare": 30000,
+    "hoursAgo": 61.4,
+    "status": "offered",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0051",
+    "jobId": "seed-071",
+    "workerId": "user-025",
+    "fare": 14000,
+    "hoursAgo": 60.9,
+    "status": "accepted",
+    "message": "Done this many times.",
+    "decidedHoursAgo": 21.1
+  },
+  {
+    "id": "bid-0025",
+    "jobId": "seed-053",
+    "workerId": "user-002",
+    "fare": 5000,
+    "hoursAgo": 60.5,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 46.2
+  },
+  {
+    "id": "bid-0033",
+    "jobId": "seed-081",
+    "workerId": "user-016",
+    "fare": 60000,
+    "hoursAgo": 60.1,
+    "status": "accepted",
+    "message": "Live nearby, can be there in 20 minutes.",
+    "decidedHoursAgo": 46.5
+  },
+  {
+    "id": "bid-0323",
+    "jobId": "seed-090",
+    "workerId": "user-054",
+    "fare": 30000,
+    "hoursAgo": 59.8,
+    "status": "passedOver",
+    "decidedHoursAgo": 36.4
+  },
+  {
+    "id": "bid-0217",
+    "jobId": "seed-089",
+    "workerId": "user-008",
+    "fare": 5000,
+    "hoursAgo": 59.5,
+    "status": "accepted",
+    "decidedHoursAgo": 43.4
+  },
+  {
+    "id": "bid-0281",
+    "jobId": "seed-059",
+    "workerId": "user-024",
+    "fare": 12000,
+    "hoursAgo": 59.1,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0008",
+    "jobId": "seed-113",
+    "workerId": "user-009",
+    "fare": 7000,
+    "hoursAgo": 58.8,
+    "status": "accepted",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 20.4
+  },
+  {
+    "id": "bid-0150",
+    "jobId": "seed-133",
+    "workerId": "user-054",
+    "fare": 13000,
+    "hoursAgo": 58.3,
+    "status": "accepted",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 50.4
+  },
+  {
+    "id": "bid-0221",
+    "jobId": "seed-013",
+    "workerId": "user-025",
+    "fare": 8000,
+    "hoursAgo": 58.2,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 39.3
+  },
+  {
+    "id": "bid-0171",
+    "jobId": "seed-027",
+    "workerId": "user-008",
+    "fare": 3000,
+    "hoursAgo": 57.8,
+    "status": "offered",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0370",
+    "jobId": "seed-157",
+    "workerId": "user-014",
+    "fare": 5000,
+    "hoursAgo": 56.6,
+    "status": "passedOver",
+    "message": "Free after 2pm.",
+    "decidedHoursAgo": 48.4
+  },
+  {
+    "id": "bid-0027",
+    "jobId": "seed-053",
+    "workerId": "user-041",
+    "fare": 4000,
+    "hoursAgo": 55.9,
+    "status": "passedOver",
+    "decidedHoursAgo": 46.2
+  },
+  {
+    "id": "bid-0017",
+    "jobId": "seed-054",
+    "workerId": "user-038",
+    "fare": 3000,
+    "hoursAgo": 55.3,
+    "status": "passedOver",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 22.1
+  },
+  {
+    "id": "bid-0035",
+    "jobId": "seed-056",
+    "workerId": "user-016",
+    "fare": 50000,
+    "hoursAgo": 54.8,
+    "status": "accepted",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 46.4
+  },
+  {
+    "id": "bid-0026",
+    "jobId": "seed-053",
+    "workerId": "user-013",
+    "fare": 5000,
+    "hoursAgo": 54.7,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 46.2
+  },
+  {
+    "id": "bid-0049",
+    "jobId": "seed-045",
+    "workerId": "user-021",
+    "fare": 10000,
+    "hoursAgo": 54.7,
+    "status": "passedOver",
+    "decidedHoursAgo": 32.3
+  },
+  {
+    "id": "bid-0220",
+    "jobId": "seed-013",
+    "workerId": "user-004",
+    "fare": 3500,
+    "hoursAgo": 54.5,
+    "status": "accepted",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 39.3
+  },
+  {
+    "id": "bid-0148",
+    "jobId": "seed-072",
+    "workerId": "user-020",
+    "fare": 4000,
+    "hoursAgo": 54.4,
+    "status": "passedOver",
+    "message": "Done this many times.",
+    "decidedHoursAgo": 22.5
+  },
+  {
+    "id": "bid-0283",
+    "jobId": "seed-140",
+    "workerId": "user-022",
+    "fare": 7000,
+    "hoursAgo": 53.4,
+    "status": "offered",
+    "message": "Live nearby, can be there in 20 minutes."
+  },
+  {
+    "id": "bid-0223",
+    "jobId": "seed-013",
+    "workerId": "user-060",
+    "fare": 3000,
+    "hoursAgo": 53.2,
+    "status": "passedOver",
+    "message": "Live nearby, can be there in 20 minutes.",
+    "decidedHoursAgo": 39.3
+  },
+  {
+    "id": "bid-0240",
+    "jobId": "seed-135",
+    "workerId": "user-048",
+    "fare": 25000,
+    "hoursAgo": 53.1,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0348",
+    "jobId": "seed-006",
+    "workerId": "user-055",
+    "fare": 25000,
+    "hoursAgo": 53.0,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 6.0
+  },
+  {
+    "id": "bid-0259",
+    "jobId": "seed-057",
+    "workerId": "user-044",
+    "fare": 11000,
+    "hoursAgo": 52.9,
+    "status": "passedOver",
+    "message": "Can come today.",
+    "decidedHoursAgo": 12.0
+  },
+  {
+    "id": "bid-0031",
+    "jobId": "seed-107",
+    "workerId": "user-050",
+    "fare": 3000,
+    "hoursAgo": 52.7,
+    "status": "offered",
+    "message": "Live nearby, can be there in 20 minutes."
+  },
+  {
+    "id": "bid-0112",
+    "jobId": "seed-061",
+    "workerId": "user-016",
+    "fare": 2000,
+    "hoursAgo": 52.5,
+    "status": "accepted",
+    "message": "Live nearby, can be there in 20 minutes.",
+    "decidedHoursAgo": 39.8
+  },
+  {
+    "id": "bid-0369",
+    "jobId": "seed-157",
+    "workerId": "user-007",
+    "fare": 4000,
+    "hoursAgo": 52.4,
+    "status": "passedOver",
+    "decidedHoursAgo": 48.4
+  },
+  {
+    "id": "bid-0019",
+    "jobId": "seed-164",
+    "workerId": "user-027",
+    "fare": 1000,
+    "hoursAgo": 52.0,
+    "status": "accepted",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 50.3
+  },
+  {
+    "id": "bid-0052",
+    "jobId": "seed-071",
+    "workerId": "user-023",
+    "fare": 11000,
+    "hoursAgo": 52.0,
+    "status": "passedOver",
+    "message": "Free after 2pm.",
+    "decidedHoursAgo": 21.1
+  },
+  {
+    "id": "bid-0146",
+    "jobId": "seed-072",
+    "workerId": "user-055",
+    "fare": 6000,
+    "hoursAgo": 51.7,
+    "status": "accepted",
+    "message": "Live nearby, can be there in 20 minutes.",
+    "decidedHoursAgo": 22.5
+  },
+  {
+    "id": "bid-0317",
+    "jobId": "seed-007",
+    "workerId": "user-005",
+    "fare": 10000,
+    "hoursAgo": 51.4,
+    "status": "accepted",
+    "message": "Can come today.",
+    "decidedHoursAgo": 36.5
+  },
+  {
+    "id": "bid-0230",
+    "jobId": "seed-002",
+    "workerId": "user-053",
+    "fare": 2500,
+    "hoursAgo": 51.1,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0347",
+    "jobId": "seed-006",
+    "workerId": "user-031",
+    "fare": 25000,
+    "hoursAgo": 51.1,
+    "status": "accepted",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 6.0
+  },
+  {
+    "id": "bid-0091",
+    "jobId": "seed-129",
+    "workerId": "user-016",
+    "fare": 3000,
+    "hoursAgo": 50.9,
+    "status": "accepted",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 45.7
+  },
+  {
+    "id": "bid-0298",
+    "jobId": "seed-049",
+    "workerId": "user-056",
+    "fare": 3500,
+    "hoursAgo": 50.9,
+    "status": "offered",
+    "message": "Price includes the parts."
+  },
+  {
+    "id": "bid-0050",
+    "jobId": "seed-045",
+    "workerId": "user-051",
+    "fare": 6000,
+    "hoursAgo": 50.7,
+    "status": "passedOver",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 32.3
+  },
+  {
+    "id": "bid-0362",
+    "jobId": "seed-011",
+    "workerId": "user-013",
+    "fare": 20000,
+    "hoursAgo": 50.5,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0015",
+    "jobId": "seed-054",
+    "workerId": "user-030",
+    "fare": 3500,
+    "hoursAgo": 50.1,
+    "status": "accepted",
+    "message": "Can come today.",
+    "decidedHoursAgo": 22.1
+  },
+  {
+    "id": "bid-0113",
+    "jobId": "seed-061",
+    "workerId": "user-041",
+    "fare": 2000,
+    "hoursAgo": 49.5,
+    "status": "passedOver",
+    "decidedHoursAgo": 39.8
+  },
+  {
+    "id": "bid-0090",
+    "jobId": "seed-069",
+    "workerId": "user-042",
+    "fare": 2500,
+    "hoursAgo": 49.0,
+    "status": "passedOver",
+    "message": "Can come today.",
+    "decidedHoursAgo": 31.5
+  },
+  {
+    "id": "bid-0099",
+    "jobId": "seed-136",
+    "workerId": "user-001",
+    "fare": 3500,
+    "hoursAgo": 48.6,
+    "status": "accepted",
+    "message": "Live nearby, can be there in 20 minutes.",
+    "decidedHoursAgo": 46.0
+  },
+  {
+    "id": "bid-0262",
+    "jobId": "seed-160",
+    "workerId": "user-057",
+    "fare": 20000,
+    "hoursAgo": 48.5,
+    "status": "passedOver",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 11.1
+  },
+  {
+    "id": "bid-0297",
+    "jobId": "seed-049",
+    "workerId": "user-036",
+    "fare": 4000,
+    "hoursAgo": 48.5,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0172",
+    "jobId": "seed-027",
+    "workerId": "user-048",
+    "fare": 4000,
+    "hoursAgo": 48.1,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0163",
+    "jobId": "seed-163",
+    "workerId": "user-004",
+    "fare": 3500,
+    "hoursAgo": 48.0,
+    "status": "passedOver",
+    "decidedHoursAgo": 17.8
+  },
+  {
+    "id": "bid-0141",
+    "jobId": "seed-074",
+    "workerId": "user-002",
+    "fare": 2500,
+    "hoursAgo": 47.9,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0018",
+    "jobId": "seed-054",
+    "workerId": "user-009",
+    "fare": 4500,
+    "hoursAgo": 47.6,
+    "status": "passedOver",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0353",
+    "jobId": "seed-083",
+    "workerId": "user-019",
+    "fare": 20000,
+    "hoursAgo": 47.2,
+    "status": "offered",
+    "message": "Free after 2pm."
+  },
+  {
+    "id": "bid-0222",
+    "jobId": "seed-013",
+    "workerId": "user-025",
+    "fare": 1500,
+    "hoursAgo": 47.1,
+    "status": "passedOver",
+    "decidedHoursAgo": 39.3
+  },
+  {
+    "id": "bid-0364",
+    "jobId": "seed-031",
+    "workerId": "user-046",
+    "fare": 7000,
+    "hoursAgo": 47.1,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0061",
+    "jobId": "seed-065",
+    "workerId": "user-001",
+    "fare": 6000,
+    "hoursAgo": 45.9,
+    "status": "accepted",
+    "decidedHoursAgo": 30.8
+  },
+  {
+    "id": "bid-0219",
+    "jobId": "seed-148",
+    "workerId": "user-006",
+    "fare": 6000,
+    "hoursAgo": 45.8,
+    "status": "accepted",
+    "message": "Done this many times.",
+    "decidedHoursAgo": 44.9
+  },
+  {
+    "id": "bid-0067",
+    "jobId": "seed-100",
+    "workerId": "user-001",
+    "fare": 6000,
+    "hoursAgo": 45.6,
+    "status": "accepted",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 9.0
+  },
+  {
+    "id": "bid-0257",
+    "jobId": "seed-096",
+    "workerId": "user-042",
+    "fare": 25000,
+    "hoursAgo": 45.6,
+    "status": "passedOver",
+    "decidedHoursAgo": 34.4
+  },
+  {
+    "id": "bid-0082",
+    "jobId": "seed-063",
+    "workerId": "user-012",
+    "fare": 3500,
+    "hoursAgo": 45.0,
+    "status": "passedOver",
+    "message": "Done this many times.",
+    "decidedHoursAgo": 26.3
+  },
+  {
+    "id": "bid-0010",
+    "jobId": "seed-113",
+    "workerId": "user-058",
+    "fare": 5000,
+    "hoursAgo": 44.4,
+    "status": "passedOver",
+    "message": "Done this many times.",
+    "decidedHoursAgo": 20.4
+  },
+  {
+    "id": "bid-0011",
+    "jobId": "seed-113",
+    "workerId": "user-010",
+    "fare": 7000,
+    "hoursAgo": 44.0,
+    "status": "passedOver",
+    "decidedHoursAgo": 20.4
+  },
+  {
+    "id": "bid-0332",
+    "jobId": "seed-143",
+    "workerId": "user-014",
+    "fare": 3000,
+    "hoursAgo": 43.3,
+    "status": "offered",
+    "message": "Tomorrow morning suits me better."
+  },
+  {
+    "id": "bid-0073",
+    "jobId": "seed-024",
+    "workerId": "user-048",
+    "fare": 17000,
+    "hoursAgo": 43.0,
+    "status": "accepted",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 23.9
+  },
+  {
+    "id": "bid-0140",
+    "jobId": "seed-074",
+    "workerId": "user-018",
+    "fare": 2500,
+    "hoursAgo": 42.8,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0139",
+    "jobId": "seed-156",
+    "workerId": "user-057",
+    "fare": 8000,
+    "hoursAgo": 42.6,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0324",
+    "jobId": "seed-108",
+    "workerId": "user-042",
+    "fare": 3000,
+    "hoursAgo": 42.4,
+    "status": "accepted",
+    "message": "Can come today.",
+    "decidedHoursAgo": 1.6
+  },
+  {
+    "id": "bid-0303",
+    "jobId": "seed-147",
+    "workerId": "user-029",
+    "fare": 2000,
+    "hoursAgo": 42.2,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0183",
+    "jobId": "seed-146",
+    "workerId": "user-048",
+    "fare": 5000,
+    "hoursAgo": 42.1,
+    "status": "offered",
+    "message": "Free after 2pm."
+  },
+  {
+    "id": "bid-0322",
+    "jobId": "seed-090",
+    "workerId": "user-056",
+    "fare": 35000,
+    "hoursAgo": 41.3,
+    "status": "passedOver",
+    "message": "Done this many times.",
+    "decidedHoursAgo": 36.4
+  },
+  {
+    "id": "bid-0089",
+    "jobId": "seed-069",
+    "workerId": "user-013",
+    "fare": 2500,
+    "hoursAgo": 41.2,
+    "status": "passedOver",
+    "decidedHoursAgo": 31.5
+  },
+  {
+    "id": "bid-0125",
+    "jobId": "seed-060",
+    "workerId": "user-057",
+    "fare": 1000,
+    "hoursAgo": 40.9,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0301",
+    "jobId": "seed-147",
+    "workerId": "user-025",
+    "fare": 3000,
+    "hoursAgo": 40.9,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0280",
+    "jobId": "seed-059",
+    "workerId": "user-055",
+    "fare": 13000,
+    "hoursAgo": 40.8,
+    "status": "offered",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0225",
+    "jobId": "seed-168",
+    "workerId": "user-016",
+    "fare": 30000,
+    "hoursAgo": 39.7,
+    "status": "passedOver",
+    "decidedHoursAgo": 10.8
+  },
+  {
+    "id": "bid-0272",
+    "jobId": "seed-112",
+    "workerId": "user-021",
+    "fare": 20000,
+    "hoursAgo": 39.5,
+    "status": "passedOver",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 34.6
+  },
+  {
+    "id": "bid-0228",
+    "jobId": "seed-085",
+    "workerId": "user-053",
+    "fare": 8000,
+    "hoursAgo": 39.2,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0197",
+    "jobId": "seed-039",
+    "workerId": "user-010",
+    "fare": 4500,
+    "hoursAgo": 39.0,
+    "status": "offered",
+    "message": "Live nearby, can be there in 20 minutes."
+  },
+  {
+    "id": "bid-0107",
+    "jobId": "seed-077",
+    "workerId": "user-013",
+    "fare": 3000,
+    "hoursAgo": 38.9,
+    "status": "passedOver",
+    "message": "Free after 2pm.",
+    "decidedHoursAgo": 20.7
+  },
+  {
+    "id": "bid-0048",
+    "jobId": "seed-045",
+    "workerId": "user-017",
+    "fare": 6000,
+    "hoursAgo": 38.6,
+    "status": "accepted",
+    "message": "Done this many times.",
+    "decidedHoursAgo": 32.3
+  },
+  {
+    "id": "bid-0038",
+    "jobId": "seed-023",
+    "workerId": "user-049",
+    "fare": 2000,
+    "hoursAgo": 37.3,
+    "status": "passedOver",
+    "decidedHoursAgo": 8.6
+  },
+  {
+    "id": "bid-0108",
+    "jobId": "seed-137",
+    "workerId": "user-009",
+    "fare": 6000,
+    "hoursAgo": 37.3,
+    "status": "accepted",
+    "message": "Free after 2pm.",
+    "decidedHoursAgo": 32.8
+  },
+  {
+    "id": "bid-0255",
+    "jobId": "seed-096",
+    "workerId": "user-028",
+    "fare": 25000,
+    "hoursAgo": 37.2,
+    "status": "passedOver",
+    "decidedHoursAgo": 34.4
+  },
+  {
+    "id": "bid-0158",
+    "jobId": "seed-182",
+    "workerId": "user-052",
+    "fare": 9000,
+    "hoursAgo": 36.9,
+    "status": "passedOver",
+    "message": "Can come today.",
+    "decidedHoursAgo": 12.0
+  },
+  {
+    "id": "bid-0247",
+    "jobId": "seed-030",
+    "workerId": "user-024",
+    "fare": 5000,
+    "hoursAgo": 36.9,
+    "status": "passedOver",
+    "decidedHoursAgo": 18.1
+  },
+  {
+    "id": "bid-0359",
+    "jobId": "seed-052",
+    "workerId": "user-042",
+    "fare": 30000,
+    "hoursAgo": 36.7,
+    "status": "offered",
+    "message": "Can bring my own material."
+  },
+  {
+    "id": "bid-0062",
+    "jobId": "seed-065",
+    "workerId": "user-047",
+    "fare": 9000,
+    "hoursAgo": 36.5,
+    "status": "passedOver",
+    "message": "Done this many times.",
+    "decidedHoursAgo": 30.8
+  },
+  {
+    "id": "bid-0041",
+    "jobId": "seed-159",
+    "workerId": "user-016",
+    "fare": 90000,
+    "hoursAgo": 36.2,
+    "status": "passedOver",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0086",
+    "jobId": "seed-009",
+    "workerId": "user-030",
+    "fare": 3000,
+    "hoursAgo": 36.0,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0241",
+    "jobId": "seed-135",
+    "workerId": "user-036",
+    "fare": 20000,
+    "hoursAgo": 35.8,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0291",
+    "jobId": "seed-073",
+    "workerId": "user-052",
+    "fare": 2500,
+    "hoursAgo": 35.8,
+    "status": "passedOver",
+    "message": "Free after 2pm.",
+    "decidedHoursAgo": 7.8
+  },
+  {
+    "id": "bid-0071",
+    "jobId": "seed-014",
+    "workerId": "user-005",
+    "fare": 2500,
+    "hoursAgo": 35.7,
+    "status": "accepted",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 33.5
+  },
+  {
+    "id": "bid-0070",
+    "jobId": "seed-118",
+    "workerId": "user-001",
+    "fare": 3500,
+    "hoursAgo": 35.6,
+    "status": "passedOver",
+    "message": "Live nearby, can be there in 20 minutes."
+  },
+  {
+    "id": "bid-0009",
+    "jobId": "seed-113",
+    "workerId": "user-026",
+    "fare": 7000,
+    "hoursAgo": 35.5,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 20.4
+  },
+  {
+    "id": "bid-0109",
+    "jobId": "seed-137",
+    "workerId": "user-041",
+    "fare": 5000,
+    "hoursAgo": 35.5,
+    "status": "passedOver",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 32.8
+  },
+  {
+    "id": "bid-0168",
+    "jobId": "seed-109",
+    "workerId": "user-016",
+    "fare": 2500,
+    "hoursAgo": 35.4,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0200",
+    "jobId": "seed-087",
+    "workerId": "user-048",
+    "fare": 3500,
+    "hoursAgo": 35.3,
+    "status": "passedOver",
+    "message": "Free after 2pm.",
+    "decidedHoursAgo": 22.5
+  },
+  {
+    "id": "bid-0292",
+    "jobId": "seed-073",
+    "workerId": "user-042",
+    "fare": 2500,
+    "hoursAgo": 35.1,
+    "status": "passedOver",
+    "decidedHoursAgo": 7.8
+  },
+  {
+    "id": "bid-0327",
+    "jobId": "seed-108",
+    "workerId": "user-044",
+    "fare": 2500,
+    "hoursAgo": 34.9,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 1.6
+  },
+  {
+    "id": "bid-0205",
+    "jobId": "seed-098",
+    "workerId": "user-032",
+    "fare": 4500,
+    "hoursAgo": 34.8,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0199",
+    "jobId": "seed-087",
+    "workerId": "user-053",
+    "fare": 3500,
+    "hoursAgo": 34.4,
+    "status": "passedOver",
+    "decidedHoursAgo": 22.5
+  },
+  {
+    "id": "bid-0149",
+    "jobId": "seed-072",
+    "workerId": "user-040",
+    "fare": 3500,
+    "hoursAgo": 34.2,
+    "status": "passedOver",
+    "decidedHoursAgo": 22.5
+  },
+  {
+    "id": "bid-0164",
+    "jobId": "seed-171",
+    "workerId": "user-026",
+    "fare": 2000,
+    "hoursAgo": 34.2,
+    "status": "offered",
+    "message": "Free after 2pm."
+  },
+  {
+    "id": "bid-0232",
+    "jobId": "seed-174",
+    "workerId": "user-015",
+    "fare": 7000,
+    "hoursAgo": 34.2,
+    "status": "offered",
+    "message": "Tomorrow morning suits me better."
+  },
+  {
+    "id": "bid-0216",
+    "jobId": "seed-084",
+    "workerId": "user-048",
+    "fare": 4000,
+    "hoursAgo": 34.1,
+    "status": "offered",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0117",
+    "jobId": "seed-079",
+    "workerId": "user-044",
+    "fare": 1000,
+    "hoursAgo": 33.9,
+    "status": "offered",
+    "message": "Price includes the parts."
+  },
+  {
+    "id": "bid-0167",
+    "jobId": "seed-109",
+    "workerId": "user-019",
+    "fare": 3000,
+    "hoursAgo": 33.7,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0207",
+    "jobId": "seed-098",
+    "workerId": "user-019",
+    "fare": 7000,
+    "hoursAgo": 33.5,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0154",
+    "jobId": "seed-067",
+    "workerId": "user-034",
+    "fare": 14000,
+    "hoursAgo": 33.0,
+    "status": "passedOver",
+    "message": "Done this many times.",
+    "decidedHoursAgo": 10.7
+  },
+  {
+    "id": "bid-0346",
+    "jobId": "seed-101",
+    "workerId": "user-018",
+    "fare": 14000,
+    "hoursAgo": 33.0,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0309",
+    "jobId": "seed-099",
+    "workerId": "user-028",
+    "fare": 8000,
+    "hoursAgo": 32.9,
+    "status": "passedOver",
+    "message": "Can come today.",
+    "decidedHoursAgo": 8.1
+  },
+  {
+    "id": "bid-0227",
+    "jobId": "seed-168",
+    "workerId": "user-033",
+    "fare": 25000,
+    "hoursAgo": 32.8,
+    "status": "passedOver",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 10.8
+  },
+  {
+    "id": "bid-0068",
+    "jobId": "seed-100",
+    "workerId": "user-042",
+    "fare": 4000,
+    "hoursAgo": 32.7,
+    "status": "passedOver",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 9.0
+  },
+  {
+    "id": "bid-0356",
+    "jobId": "seed-179",
+    "workerId": "user-056",
+    "fare": 5000,
+    "hoursAgo": 32.6,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0069",
+    "jobId": "seed-118",
+    "workerId": "user-004",
+    "fare": 2500,
+    "hoursAgo": 32.4,
+    "status": "accepted",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 25.5
+  },
+  {
+    "id": "bid-0242",
+    "jobId": "seed-111",
+    "workerId": "user-053",
+    "fare": 7000,
+    "hoursAgo": 32.3,
+    "status": "accepted",
+    "message": "Live nearby, can be there in 20 minutes.",
+    "decidedHoursAgo": 18.9
+  },
+  {
+    "id": "bid-0142",
+    "jobId": "seed-074",
+    "workerId": "user-030",
+    "fare": 2000,
+    "hoursAgo": 31.9,
+    "status": "offered",
+    "message": "Free after 2pm."
+  },
+  {
+    "id": "bid-0189",
+    "jobId": "seed-086",
+    "workerId": "user-027",
+    "fare": 1500,
+    "hoursAgo": 30.9,
+    "status": "offered",
+    "message": "Can bring my own material."
+  },
+  {
+    "id": "bid-0084",
+    "jobId": "seed-063",
+    "workerId": "user-010",
+    "fare": 3500,
+    "hoursAgo": 30.6,
+    "status": "passedOver",
+    "decidedHoursAgo": 26.3
+  },
+  {
+    "id": "bid-0124",
+    "jobId": "seed-060",
+    "workerId": "user-053",
+    "fare": 1500,
+    "hoursAgo": 30.4,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0160",
+    "jobId": "seed-095",
+    "workerId": "user-020",
+    "fare": 18000,
+    "hoursAgo": 30.4,
+    "status": "offered",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0162",
+    "jobId": "seed-163",
+    "workerId": "user-045",
+    "fare": 3500,
+    "hoursAgo": 30.0,
+    "status": "passedOver",
+    "decidedHoursAgo": 17.8
+  },
+  {
+    "id": "bid-0333",
+    "jobId": "seed-050",
+    "workerId": "user-051",
+    "fare": 30000,
+    "hoursAgo": 30.0,
+    "status": "offered",
+    "message": "Free after 2pm."
+  },
+  {
+    "id": "bid-0246",
+    "jobId": "seed-030",
+    "workerId": "user-045",
+    "fare": 3500,
+    "hoursAgo": 29.9,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 18.1
+  },
+  {
+    "id": "bid-0136",
+    "jobId": "seed-167",
+    "workerId": "user-015",
+    "fare": 12000,
+    "hoursAgo": 29.4,
+    "status": "offered",
+    "message": "Free after 2pm."
+  },
+  {
+    "id": "bid-0087",
+    "jobId": "seed-009",
+    "workerId": "user-011",
+    "fare": 3000,
+    "hoursAgo": 29.3,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0127",
+    "jobId": "seed-046",
+    "workerId": "user-020",
+    "fare": 6000,
+    "hoursAgo": 29.3,
+    "status": "offered",
+    "message": "Can bring my own material."
+  },
+  {
+    "id": "bid-0275",
+    "jobId": "seed-068",
+    "workerId": "user-060",
+    "fare": 30000,
+    "hoursAgo": 29.1,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0081",
+    "jobId": "seed-063",
+    "workerId": "user-016",
+    "fare": 3500,
+    "hoursAgo": 28.7,
+    "status": "accepted",
+    "message": "Can come today.",
+    "decidedHoursAgo": 26.3
+  },
+  {
+    "id": "bid-0083",
+    "jobId": "seed-063",
+    "workerId": "user-053",
+    "fare": 3500,
+    "hoursAgo": 28.4,
+    "status": "passedOver",
+    "decidedHoursAgo": 26.3
+  },
+  {
+    "id": "bid-0137",
+    "jobId": "seed-167",
+    "workerId": "user-019",
+    "fare": 14000,
+    "hoursAgo": 28.2,
+    "status": "offered",
+    "message": "Live nearby, can be there in 20 minutes."
+  },
+  {
+    "id": "bid-0352",
+    "jobId": "seed-083",
+    "workerId": "user-028",
+    "fare": 13000,
+    "hoursAgo": 28.0,
+    "status": "offered",
+    "message": "Price includes the parts."
+  },
+  {
+    "id": "bid-0138",
+    "jobId": "seed-156",
+    "workerId": "user-010",
+    "fare": 9000,
+    "hoursAgo": 27.7,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0215",
+    "jobId": "seed-084",
+    "workerId": "user-022",
+    "fare": 6000,
+    "hoursAgo": 26.9,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0226",
+    "jobId": "seed-168",
+    "workerId": "user-035",
+    "fare": 30000,
+    "hoursAgo": 26.5,
+    "status": "passedOver",
+    "message": "Free after 2pm.",
+    "decidedHoursAgo": 10.8
+  },
+  {
+    "id": "bid-0248",
+    "jobId": "seed-030",
+    "workerId": "user-043",
+    "fare": 5000,
+    "hoursAgo": 26.4,
+    "status": "passedOver",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 18.1
+  },
+  {
+    "id": "bid-0231",
+    "jobId": "seed-138",
+    "workerId": "user-023",
+    "fare": 4000,
+    "hoursAgo": 26.2,
+    "status": "offered",
+    "message": "Price includes the parts."
+  },
+  {
+    "id": "bid-0358",
+    "jobId": "seed-052",
+    "workerId": "user-050",
+    "fare": 20000,
+    "hoursAgo": 26.2,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0016",
+    "jobId": "seed-054",
+    "workerId": "user-045",
+    "fare": 3500,
+    "hoursAgo": 26.1,
+    "status": "passedOver",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 22.1
+  },
+  {
+    "id": "bid-0266",
+    "jobId": "seed-144",
+    "workerId": "user-029",
+    "fare": 1500,
+    "hoursAgo": 25.9,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0287",
+    "jobId": "seed-078",
+    "workerId": "user-044",
+    "fare": 5000,
+    "hoursAgo": 25.6,
+    "status": "offered",
+    "message": "Tomorrow morning suits me better."
+  },
+  {
+    "id": "bid-0096",
+    "jobId": "seed-076",
+    "workerId": "user-009",
+    "fare": 2500,
+    "hoursAgo": 25.4,
+    "status": "accepted",
+    "decidedHoursAgo": 22.9
+  },
+  {
+    "id": "bid-0075",
+    "jobId": "seed-141",
+    "workerId": "user-001",
+    "fare": 5000,
+    "hoursAgo": 25.2,
+    "status": "offered",
+    "message": "Free after 2pm."
+  },
+  {
+    "id": "bid-0244",
+    "jobId": "seed-111",
+    "workerId": "user-002",
+    "fare": 7000,
+    "hoursAgo": 25.2,
+    "status": "passedOver",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 18.9
+  },
+  {
+    "id": "bid-0064",
+    "jobId": "seed-166",
+    "workerId": "user-056",
+    "fare": 7000,
+    "hoursAgo": 24.8,
+    "status": "passedOver",
+    "decidedHoursAgo": 8.8
+  },
+  {
+    "id": "bid-0328",
+    "jobId": "seed-180",
+    "workerId": "user-013",
+    "fare": 4500,
+    "hoursAgo": 24.7,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0065",
+    "jobId": "seed-166",
+    "workerId": "user-052",
+    "fare": 12000,
+    "hoursAgo": 24.6,
+    "status": "passedOver",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 8.8
+  },
+  {
+    "id": "bid-0118",
+    "jobId": "seed-079",
+    "workerId": "user-037",
+    "fare": 1000,
+    "hoursAgo": 24.6,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0055",
+    "jobId": "seed-170",
+    "workerId": "user-027",
+    "fare": 8000,
+    "hoursAgo": 24.3,
+    "status": "passedOver",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 13.8
+  },
+  {
+    "id": "bid-0181",
+    "jobId": "seed-146",
+    "workerId": "user-044",
+    "fare": 6000,
+    "hoursAgo": 24.2,
+    "status": "offered",
+    "message": "Can bring my own material."
+  },
+  {
+    "id": "bid-0229",
+    "jobId": "seed-097",
+    "workerId": "user-019",
+    "fare": 15000,
+    "hoursAgo": 24.1,
+    "status": "accepted",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 23.5
+  },
+  {
+    "id": "bid-0098",
+    "jobId": "seed-076",
+    "workerId": "user-056",
+    "fare": 2500,
+    "hoursAgo": 23.5,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 22.9
+  },
+  {
+    "id": "bid-0147",
+    "jobId": "seed-072",
+    "workerId": "user-044",
+    "fare": 6000,
+    "hoursAgo": 23.4,
+    "status": "passedOver",
+    "decidedHoursAgo": 22.5
+  },
+  {
+    "id": "bid-0157",
+    "jobId": "seed-182",
+    "workerId": "user-055",
+    "fare": 9000,
+    "hoursAgo": 23.4,
+    "status": "passedOver",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 12.0
+  },
+  {
+    "id": "bid-0194",
+    "jobId": "seed-115",
+    "workerId": "user-054",
+    "fare": 8000,
+    "hoursAgo": 23.4,
+    "status": "offered",
+    "message": "Tomorrow morning suits me better."
+  },
+  {
+    "id": "bid-0282",
+    "jobId": "seed-140",
+    "workerId": "user-013",
+    "fare": 7000,
+    "hoursAgo": 23.4,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0313",
+    "jobId": "seed-038",
+    "workerId": "user-057",
+    "fare": 2000,
+    "hoursAgo": 23.4,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0198",
+    "jobId": "seed-087",
+    "workerId": "user-051",
+    "fare": 2500,
+    "hoursAgo": 23.3,
+    "status": "accepted",
+    "message": "Live nearby, can be there in 20 minutes.",
+    "decidedHoursAgo": 22.5
+  },
+  {
+    "id": "bid-0097",
+    "jobId": "seed-076",
+    "workerId": "user-021",
+    "fare": 10000,
+    "hoursAgo": 22.9,
+    "status": "passedOver",
+    "message": "Done this many times.",
+    "decidedHoursAgo": 22.9
+  },
+  {
+    "id": "bid-0284",
+    "jobId": "seed-140",
+    "workerId": "user-043",
+    "fare": 11000,
+    "hoursAgo": 22.9,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0190",
+    "jobId": "seed-010",
+    "workerId": "user-032",
+    "fare": 25000,
+    "hoursAgo": 22.7,
+    "status": "offered",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0074",
+    "jobId": "seed-024",
+    "workerId": "user-001",
+    "fare": 25000,
+    "hoursAgo": 22.4,
+    "status": "passedOver"
+  },
+  {
+    "id": "bid-0354",
+    "jobId": "seed-179",
+    "workerId": "user-031",
+    "fare": 2500,
+    "hoursAgo": 22.3,
+    "status": "offered",
+    "message": "Tomorrow morning suits me better."
+  },
+  {
+    "id": "bid-0173",
+    "jobId": "seed-027",
+    "workerId": "user-040",
+    "fare": 3500,
+    "hoursAgo": 22.2,
+    "status": "offered",
+    "message": "Free after 2pm."
+  },
+  {
+    "id": "bid-0330",
+    "jobId": "seed-143",
+    "workerId": "user-054",
+    "fare": 3000,
+    "hoursAgo": 22.1,
+    "status": "offered",
+    "message": "Can bring my own material."
+  },
+  {
+    "id": "bid-0077",
+    "jobId": "seed-134",
+    "workerId": "user-001",
+    "fare": 1000,
+    "hoursAgo": 22.0,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0192",
+    "jobId": "seed-172",
+    "workerId": "user-032",
+    "fare": 20000,
+    "hoursAgo": 22.0,
+    "status": "accepted",
+    "message": "Free after 2pm.",
+    "decidedHoursAgo": 4.4
+  },
+  {
+    "id": "bid-0265",
+    "jobId": "seed-152",
+    "workerId": "user-012",
+    "fare": 17000,
+    "hoursAgo": 21.9,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 11.2
+  },
+  {
+    "id": "bid-0169",
+    "jobId": "seed-131",
+    "workerId": "user-038",
+    "fare": 2500,
+    "hoursAgo": 21.8,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0310",
+    "jobId": "seed-032",
+    "workerId": "user-010",
+    "fare": 8000,
+    "hoursAgo": 21.8,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0311",
+    "jobId": "seed-038",
+    "workerId": "user-014",
+    "fare": 1000,
+    "hoursAgo": 21.8,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0155",
+    "jobId": "seed-182",
+    "workerId": "user-026",
+    "fare": 8000,
+    "hoursAgo": 21.7,
+    "status": "accepted",
+    "decidedHoursAgo": 12.0
+  },
+  {
+    "id": "bid-0334",
+    "jobId": "seed-026",
+    "workerId": "user-047",
+    "fare": 9000,
+    "hoursAgo": 21.6,
+    "status": "offered",
+    "message": "Tomorrow morning suits me better."
+  },
+  {
+    "id": "bid-0007",
+    "jobId": "seed-176",
+    "workerId": "user-009",
+    "fare": 1500,
+    "hoursAgo": 21.5,
+    "status": "accepted",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 16.0
+  },
+  {
+    "id": "bid-0161",
+    "jobId": "seed-163",
+    "workerId": "user-030",
+    "fare": 2500,
+    "hoursAgo": 21.5,
+    "status": "accepted",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 17.8
+  },
+  {
+    "id": "bid-0211",
+    "jobId": "seed-173",
+    "workerId": "user-014",
+    "fare": 16000,
+    "hoursAgo": 21.5,
+    "status": "passedOver",
+    "decidedHoursAgo": 13.2
+  },
+  {
+    "id": "bid-0213",
+    "jobId": "seed-173",
+    "workerId": "user-010",
+    "fare": 14000,
+    "hoursAgo": 21.3,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 13.2
+  },
+  {
+    "id": "bid-0106",
+    "jobId": "seed-077",
+    "workerId": "user-016",
+    "fare": 3500,
+    "hoursAgo": 21.1,
+    "status": "accepted",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 20.7
+  },
+  {
+    "id": "bid-0133",
+    "jobId": "seed-055",
+    "workerId": "user-008",
+    "fare": 4500,
+    "hoursAgo": 20.9,
+    "status": "passedOver",
+    "message": "Free after 2pm.",
+    "decidedHoursAgo": 13.2
+  },
+  {
+    "id": "bid-0076",
+    "jobId": "seed-141",
+    "workerId": "user-004",
+    "fare": 7000,
+    "hoursAgo": 20.7,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0066",
+    "jobId": "seed-047",
+    "workerId": "user-001",
+    "fare": 3000,
+    "hoursAgo": 20.5,
+    "status": "accepted",
+    "decidedHoursAgo": 10.9
+  },
+  {
+    "id": "bid-0316",
+    "jobId": "seed-139",
+    "workerId": "user-058",
+    "fare": 5000,
+    "hoursAgo": 20.5,
+    "status": "offered",
+    "message": "Free after 2pm."
+  },
+  {
+    "id": "bid-0056",
+    "jobId": "seed-170",
+    "workerId": "user-018",
+    "fare": 7000,
+    "hoursAgo": 20.2,
+    "status": "passedOver",
+    "message": "Can come today.",
+    "decidedHoursAgo": 13.8
+  },
+  {
+    "id": "bid-0245",
+    "jobId": "seed-030",
+    "workerId": "user-038",
+    "fare": 4000,
+    "hoursAgo": 20.2,
+    "status": "accepted",
+    "message": "Can come today.",
+    "decidedHoursAgo": 18.1
+  },
+  {
+    "id": "bid-0243",
+    "jobId": "seed-111",
+    "workerId": "user-038",
+    "fare": 6000,
+    "hoursAgo": 19.9,
+    "status": "passedOver",
+    "decidedHoursAgo": 18.9
+  },
+  {
+    "id": "bid-0021",
+    "jobId": "seed-164",
+    "workerId": "user-009",
+    "fare": 2000,
+    "hoursAgo": 19.7,
+    "status": "passedOver",
+    "message": "Can bring my own material."
+  },
+  {
+    "id": "bid-0134",
+    "jobId": "seed-055",
+    "workerId": "user-053",
+    "fare": 4500,
+    "hoursAgo": 19.3,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 13.2
+  },
+  {
+    "id": "bid-0152",
+    "jobId": "seed-067",
+    "workerId": "user-026",
+    "fare": 11000,
+    "hoursAgo": 19.3,
+    "status": "passedOver",
+    "message": "Can come today.",
+    "decidedHoursAgo": 10.7
+  },
+  {
+    "id": "bid-0300",
+    "jobId": "seed-049",
+    "workerId": "user-004",
+    "fare": 3500,
+    "hoursAgo": 18.8,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0361",
+    "jobId": "seed-011",
+    "workerId": "user-024",
+    "fare": 30000,
+    "hoursAgo": 18.7,
+    "status": "offered",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0151",
+    "jobId": "seed-067",
+    "workerId": "user-051",
+    "fare": 16000,
+    "hoursAgo": 18.4,
+    "status": "accepted",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 10.7
+  },
+  {
+    "id": "bid-0040",
+    "jobId": "seed-159",
+    "workerId": "user-059",
+    "fare": 95000,
+    "hoursAgo": 18.2,
+    "status": "accepted",
+    "decidedHoursAgo": 17.8
+  },
+  {
+    "id": "bid-0196",
+    "jobId": "seed-115",
+    "workerId": "user-024",
+    "fare": 9000,
+    "hoursAgo": 18.2,
+    "status": "offered",
+    "message": "Price includes the parts."
+  },
+  {
+    "id": "bid-0312",
+    "jobId": "seed-038",
+    "workerId": "user-014",
+    "fare": 2000,
+    "hoursAgo": 17.9,
+    "status": "offered",
+    "message": "Free after 2pm."
+  },
+  {
+    "id": "bid-0261",
+    "jobId": "seed-160",
+    "workerId": "user-038",
+    "fare": 20000,
+    "hoursAgo": 17.8,
+    "status": "accepted",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 11.1
+  },
+  {
+    "id": "bid-0144",
+    "jobId": "seed-025",
+    "workerId": "user-053",
+    "fare": 25000,
+    "hoursAgo": 17.4,
+    "status": "offered",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0293",
+    "jobId": "seed-028",
+    "workerId": "user-002",
+    "fare": 8000,
+    "hoursAgo": 17.3,
+    "status": "offered",
+    "message": "Price includes the parts."
+  },
+  {
+    "id": "bid-0182",
+    "jobId": "seed-146",
+    "workerId": "user-058",
+    "fare": 4000,
+    "hoursAgo": 17.2,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0054",
+    "jobId": "seed-170",
+    "workerId": "user-039",
+    "fare": 6000,
+    "hoursAgo": 17.1,
+    "status": "accepted",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 13.8
+  },
+  {
+    "id": "bid-0170",
+    "jobId": "seed-027",
+    "workerId": "user-050",
+    "fare": 3500,
+    "hoursAgo": 17.0,
+    "status": "offered",
+    "message": "Tomorrow morning suits me better."
+  },
+  {
+    "id": "bid-0238",
+    "jobId": "seed-122",
+    "workerId": "user-033",
+    "fare": 6000,
+    "hoursAgo": 16.7,
+    "status": "accepted",
+    "message": "Free after 2pm.",
+    "decidedHoursAgo": 15.7
+  },
+  {
+    "id": "bid-0156",
+    "jobId": "seed-182",
+    "workerId": "user-006",
+    "fare": 12000,
+    "hoursAgo": 16.4,
+    "status": "passedOver",
+    "message": "Can come today.",
+    "decidedHoursAgo": 12.0
+  },
+  {
+    "id": "bid-0193",
+    "jobId": "seed-115",
+    "workerId": "user-022",
+    "fare": 10000,
+    "hoursAgo": 16.3,
+    "status": "offered",
+    "message": "Price includes the parts."
+  },
+  {
+    "id": "bid-0315",
+    "jobId": "seed-139",
+    "workerId": "user-043",
+    "fare": 6000,
+    "hoursAgo": 16.3,
+    "status": "offered",
+    "message": "Tomorrow morning suits me better."
+  },
+  {
+    "id": "bid-0299",
+    "jobId": "seed-049",
+    "workerId": "user-041",
+    "fare": 3000,
+    "hoursAgo": 16.0,
+    "status": "offered",
+    "message": "Price includes the parts."
+  },
+  {
+    "id": "bid-0028",
+    "jobId": "seed-053",
+    "workerId": "user-009",
+    "fare": 5000,
+    "hoursAgo": 15.9,
+    "status": "passedOver"
+  },
+  {
+    "id": "bid-0105",
+    "jobId": "seed-017",
+    "workerId": "user-018",
+    "fare": 2000,
+    "hoursAgo": 15.3,
+    "status": "offered",
+    "message": "Tomorrow morning suits me better."
+  },
+  {
+    "id": "bid-0210",
+    "jobId": "seed-173",
+    "workerId": "user-025",
+    "fare": 13000,
+    "hoursAgo": 15.1,
+    "status": "accepted",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 13.2
+  },
+  {
+    "id": "bid-0339",
+    "jobId": "seed-088",
+    "workerId": "user-060",
+    "fare": 18000,
+    "hoursAgo": 15.0,
+    "status": "passedOver",
+    "decidedHoursAgo": 10.2
+  },
+  {
+    "id": "bid-0341",
+    "jobId": "seed-178",
+    "workerId": "user-002",
+    "fare": 6000,
+    "hoursAgo": 15.0,
+    "status": "offered",
+    "message": "Tomorrow morning suits me better."
+  },
+  {
+    "id": "bid-0191",
+    "jobId": "seed-010",
+    "workerId": "user-037",
+    "fare": 35000,
+    "hoursAgo": 14.8,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0057",
+    "jobId": "seed-170",
+    "workerId": "user-017",
+    "fare": 8000,
+    "hoursAgo": 14.7,
+    "status": "passedOver"
+  },
+  {
+    "id": "bid-0180",
+    "jobId": "seed-082",
+    "workerId": "user-060",
+    "fare": 8000,
+    "hoursAgo": 14.7,
+    "status": "offered",
+    "message": "Live nearby, can be there in 20 minutes."
+  },
+  {
+    "id": "bid-0342",
+    "jobId": "seed-178",
+    "workerId": "user-023",
+    "fare": 4000,
+    "hoursAgo": 14.6,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0208",
+    "jobId": "seed-150",
+    "workerId": "user-051",
+    "fare": 4000,
+    "hoursAgo": 14.5,
+    "status": "offered",
+    "message": "Tomorrow morning suits me better."
+  },
+  {
+    "id": "bid-0367",
+    "jobId": "seed-154",
+    "workerId": "user-032",
+    "fare": 7000,
+    "hoursAgo": 14.5,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0153",
+    "jobId": "seed-067",
+    "workerId": "user-060",
+    "fare": 12000,
+    "hoursAgo": 14.4,
+    "status": "passedOver",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 10.7
+  },
+  {
+    "id": "bid-0263",
+    "jobId": "seed-152",
+    "workerId": "user-020",
+    "fare": 18000,
+    "hoursAgo": 14.4,
+    "status": "accepted",
+    "decidedHoursAgo": 11.2
+  },
+  {
+    "id": "bid-0258",
+    "jobId": "seed-057",
+    "workerId": "user-041",
+    "fare": 14000,
+    "hoursAgo": 14.3,
+    "status": "accepted",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 12.0
+  },
+  {
+    "id": "bid-0360",
+    "jobId": "seed-125",
+    "workerId": "user-025",
+    "fare": 10000,
+    "hoursAgo": 14.3,
+    "status": "offered",
+    "message": "Free after 2pm."
+  },
+  {
+    "id": "bid-0336",
+    "jobId": "seed-088",
+    "workerId": "user-014",
+    "fare": 20000,
+    "hoursAgo": 14.2,
+    "status": "accepted",
+    "decidedHoursAgo": 10.2
+  },
+  {
+    "id": "bid-0349",
+    "jobId": "seed-012",
+    "workerId": "user-030",
+    "fare": 60000,
+    "hoursAgo": 14.1,
+    "status": "accepted",
+    "message": "Free after 2pm.",
+    "decidedHoursAgo": 7.0
+  },
+  {
+    "id": "bid-0296",
+    "jobId": "seed-028",
+    "workerId": "user-027",
+    "fare": 7000,
+    "hoursAgo": 13.7,
+    "status": "offered",
+    "message": "Tomorrow morning suits me better."
+  },
+  {
+    "id": "bid-0345",
+    "jobId": "seed-062",
+    "workerId": "user-008",
+    "fare": 4500,
+    "hoursAgo": 13.7,
+    "status": "passedOver",
+    "decidedHoursAgo": 5.5
+  },
+  {
+    "id": "bid-0132",
+    "jobId": "seed-055",
+    "workerId": "user-027",
+    "fare": 4000,
+    "hoursAgo": 13.5,
+    "status": "accepted",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 13.2
+  },
+  {
+    "id": "bid-0355",
+    "jobId": "seed-179",
+    "workerId": "user-018",
+    "fare": 3500,
+    "hoursAgo": 13.4,
+    "status": "offered",
+    "message": "Can bring my own material."
+  },
+  {
+    "id": "bid-0212",
+    "jobId": "seed-173",
+    "workerId": "user-018",
+    "fare": 17000,
+    "hoursAgo": 13.2,
+    "status": "passedOver",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 13.2
+  },
+  {
+    "id": "bid-0235",
+    "jobId": "seed-120",
+    "workerId": "user-017",
+    "fare": 2500,
+    "hoursAgo": 13.2,
+    "status": "accepted",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 7.0
+  },
+  {
+    "id": "bid-0288",
+    "jobId": "seed-078",
+    "workerId": "user-020",
+    "fare": 6000,
+    "hoursAgo": 13.1,
+    "status": "offered",
+    "message": "Price includes the parts."
+  },
+  {
+    "id": "bid-0264",
+    "jobId": "seed-152",
+    "workerId": "user-038",
+    "fare": 17000,
+    "hoursAgo": 12.9,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 11.2
+  },
+  {
+    "id": "bid-0236",
+    "jobId": "seed-120",
+    "workerId": "user-023",
+    "fare": 4000,
+    "hoursAgo": 12.8,
+    "status": "passedOver",
+    "message": "Can come today.",
+    "decidedHoursAgo": 7.0
+  },
+  {
+    "id": "bid-0308",
+    "jobId": "seed-099",
+    "workerId": "user-012",
+    "fare": 7000,
+    "hoursAgo": 12.5,
+    "status": "accepted",
+    "message": "Live nearby, can be there in 20 minutes.",
+    "decidedHoursAgo": 8.1
+  },
+  {
+    "id": "bid-0338",
+    "jobId": "seed-088",
+    "workerId": "user-056",
+    "fare": 20000,
+    "hoursAgo": 12.5,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 10.2
+  },
+  {
+    "id": "bid-0290",
+    "jobId": "seed-073",
+    "workerId": "user-031",
+    "fare": 3000,
+    "hoursAgo": 12.3,
+    "status": "accepted",
+    "decidedHoursAgo": 7.8
+  },
+  {
+    "id": "bid-0344",
+    "jobId": "seed-062",
+    "workerId": "user-010",
+    "fare": 4500,
+    "hoursAgo": 11.9,
+    "status": "passedOver",
+    "decidedHoursAgo": 5.5
+  },
+  {
+    "id": "bid-0337",
+    "jobId": "seed-088",
+    "workerId": "user-037",
+    "fare": 17000,
+    "hoursAgo": 11.7,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 10.2
+  },
+  {
+    "id": "bid-0350",
+    "jobId": "seed-012",
+    "workerId": "user-044",
+    "fare": 60000,
+    "hoursAgo": 11.7,
+    "status": "passedOver",
+    "decidedHoursAgo": 7.0
+  },
+  {
+    "id": "bid-0036",
+    "jobId": "seed-105",
+    "workerId": "user-016",
+    "fare": 2500,
+    "hoursAgo": 11.5,
+    "status": "accepted",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 11.1
+  },
+  {
+    "id": "bid-0093",
+    "jobId": "seed-016",
+    "workerId": "user-018",
+    "fare": 9000,
+    "hoursAgo": 11.3,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0126",
+    "jobId": "seed-044",
+    "workerId": "user-049",
+    "fare": 2500,
+    "hoursAgo": 11.2,
+    "status": "accepted",
+    "message": "Live nearby, can be there in 20 minutes.",
+    "decidedHoursAgo": 5.9
+  },
+  {
+    "id": "bid-0224",
+    "jobId": "seed-168",
+    "workerId": "user-007",
+    "fare": 30000,
+    "hoursAgo": 11.1,
+    "status": "accepted",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 10.8
+  },
+  {
+    "id": "bid-0234",
+    "jobId": "seed-041",
+    "workerId": "user-053",
+    "fare": 3000,
+    "hoursAgo": 11.0,
+    "status": "offered",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0037",
+    "jobId": "seed-023",
+    "workerId": "user-011",
+    "fare": 2000,
+    "hoursAgo": 10.9,
+    "status": "accepted",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 8.6
+  },
+  {
+    "id": "bid-0119",
+    "jobId": "seed-079",
+    "workerId": "user-005",
+    "fare": 1000,
+    "hoursAgo": 10.9,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0178",
+    "jobId": "seed-082",
+    "workerId": "user-020",
+    "fare": 7000,
+    "hoursAgo": 10.7,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0237",
+    "jobId": "seed-120",
+    "workerId": "user-010",
+    "fare": 2500,
+    "hoursAgo": 10.5,
+    "status": "passedOver",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 7.0
+  },
+  {
+    "id": "bid-0294",
+    "jobId": "seed-028",
+    "workerId": "user-044",
+    "fare": 8000,
+    "hoursAgo": 10.5,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0325",
+    "jobId": "seed-108",
+    "workerId": "user-025",
+    "fare": 4500,
+    "hoursAgo": 10.5,
+    "status": "passedOver",
+    "decidedHoursAgo": 1.6
+  },
+  {
+    "id": "bid-0351",
+    "jobId": "seed-064",
+    "workerId": "user-031",
+    "fare": 3500,
+    "hoursAgo": 10.5,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0273",
+    "jobId": "seed-110",
+    "workerId": "user-022",
+    "fare": 25000,
+    "hoursAgo": 10.4,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0058",
+    "jobId": "seed-092",
+    "workerId": "user-017",
+    "fare": 6000,
+    "hoursAgo": 10.1,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0111",
+    "jobId": "seed-001",
+    "workerId": "user-057",
+    "fare": 4500,
+    "hoursAgo": 10.1,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0095",
+    "jobId": "seed-016",
+    "workerId": "user-035",
+    "fare": 11000,
+    "hoursAgo": 9.8,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0130",
+    "jobId": "seed-128",
+    "workerId": "user-046",
+    "fare": 11000,
+    "hoursAgo": 9.8,
+    "status": "passedOver",
+    "message": "Can come today.",
+    "decidedHoursAgo": 4.9
+  },
+  {
+    "id": "bid-0329",
+    "jobId": "seed-143",
+    "workerId": "user-051",
+    "fare": 2500,
+    "hoursAgo": 9.7,
+    "status": "offered",
+    "message": "Can bring my own material."
+  },
+  {
+    "id": "bid-0063",
+    "jobId": "seed-166",
+    "workerId": "user-001",
+    "fare": 8000,
+    "hoursAgo": 9.6,
+    "status": "accepted",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 8.8
+  },
+  {
+    "id": "bid-0005",
+    "jobId": "seed-040",
+    "workerId": "user-038",
+    "fare": 2000,
+    "hoursAgo": 9.5,
+    "status": "passedOver",
+    "decidedHoursAgo": 5.5
+  },
+  {
+    "id": "bid-0326",
+    "jobId": "seed-108",
+    "workerId": "user-007",
+    "fare": 3000,
+    "hoursAgo": 9.5,
+    "status": "passedOver",
+    "message": "Can come today.",
+    "decidedHoursAgo": 1.6
+  },
+  {
+    "id": "bid-0129",
+    "jobId": "seed-128",
+    "workerId": "user-052",
+    "fare": 11000,
+    "hoursAgo": 9.3,
+    "status": "passedOver",
+    "message": "Live nearby, can be there in 20 minutes.",
+    "decidedHoursAgo": 4.9
+  },
+  {
+    "id": "bid-0145",
+    "jobId": "seed-025",
+    "workerId": "user-042",
+    "fare": 15000,
+    "hoursAgo": 9.3,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0110",
+    "jobId": "seed-001",
+    "workerId": "user-044",
+    "fare": 4500,
+    "hoursAgo": 9.1,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0188",
+    "jobId": "seed-043",
+    "workerId": "user-027",
+    "fare": 9000,
+    "hoursAgo": 9.1,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0185",
+    "jobId": "seed-048",
+    "workerId": "user-039",
+    "fare": 2000,
+    "hoursAgo": 8.9,
+    "status": "offered",
+    "message": "Live nearby, can be there in 20 minutes."
+  },
+  {
+    "id": "bid-0072",
+    "jobId": "seed-014",
+    "workerId": "user-001",
+    "fare": 3500,
+    "hoursAgo": 8.7,
+    "status": "passedOver",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0295",
+    "jobId": "seed-028",
+    "workerId": "user-015",
+    "fare": 10000,
+    "hoursAgo": 8.6,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0029",
+    "jobId": "seed-005",
+    "workerId": "user-009",
+    "fare": 4000,
+    "hoursAgo": 8.5,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0267",
+    "jobId": "seed-144",
+    "workerId": "user-006",
+    "fare": 1000,
+    "hoursAgo": 8.5,
+    "status": "offered",
+    "message": "Free after 2pm."
+  },
+  {
+    "id": "bid-0003",
+    "jobId": "seed-040",
+    "workerId": "user-009",
+    "fare": 2500,
+    "hoursAgo": 8.4,
+    "status": "accepted",
+    "message": "Free after 2pm.",
+    "decidedHoursAgo": 5.5
+  },
+  {
+    "id": "bid-0006",
+    "jobId": "seed-040",
+    "workerId": "user-021",
+    "fare": 2000,
+    "hoursAgo": 8.4,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 5.5
+  },
+  {
+    "id": "bid-0253",
+    "jobId": "seed-158",
+    "workerId": "user-033",
+    "fare": 4500,
+    "hoursAgo": 8.3,
+    "status": "accepted",
+    "message": "Done this many times.",
+    "decidedHoursAgo": 7.5
+  },
+  {
+    "id": "bid-0268",
+    "jobId": "seed-144",
+    "workerId": "user-041",
+    "fare": 1000,
+    "hoursAgo": 8.2,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0080",
+    "jobId": "seed-003",
+    "workerId": "user-005",
+    "fare": 2500,
+    "hoursAgo": 7.8,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0195",
+    "jobId": "seed-115",
+    "workerId": "user-058",
+    "fare": 7000,
+    "hoursAgo": 7.8,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0252",
+    "jobId": "seed-132",
+    "workerId": "user-046",
+    "fare": 7000,
+    "hoursAgo": 7.8,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 3.9
+  },
+  {
+    "id": "bid-0079",
+    "jobId": "seed-003",
+    "workerId": "user-048",
+    "fare": 4500,
+    "hoursAgo": 7.7,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0286",
+    "jobId": "seed-078",
+    "workerId": "user-022",
+    "fare": 9000,
+    "hoursAgo": 7.7,
+    "status": "offered",
+    "message": "Live nearby, can be there in 20 minutes."
+  },
+  {
+    "id": "bid-0174",
+    "jobId": "seed-103",
+    "workerId": "user-059",
+    "fare": 4500,
+    "hoursAgo": 7.5,
+    "status": "offered",
+    "message": "Live nearby, can be there in 20 minutes."
+  },
+  {
+    "id": "bid-0250",
+    "jobId": "seed-132",
+    "workerId": "user-023",
+    "fare": 3000,
+    "hoursAgo": 7.5,
+    "status": "passedOver",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 3.9
+  },
+  {
+    "id": "bid-0306",
+    "jobId": "seed-029",
+    "workerId": "user-010",
+    "fare": 1000,
+    "hoursAgo": 7.3,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0135",
+    "jobId": "seed-167",
+    "workerId": "user-051",
+    "fare": 15000,
+    "hoursAgo": 7.2,
+    "status": "offered",
+    "message": "Tomorrow morning suits me better."
+  },
+  {
+    "id": "bid-0233",
+    "jobId": "seed-041",
+    "workerId": "user-012",
+    "fare": 3000,
+    "hoursAgo": 7.2,
+    "status": "offered",
+    "message": "Live nearby, can be there in 20 minutes."
+  },
+  {
+    "id": "bid-0307",
+    "jobId": "seed-029",
+    "workerId": "user-047",
+    "fare": 3500,
+    "hoursAgo": 7.2,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0131",
+    "jobId": "seed-128",
+    "workerId": "user-020",
+    "fare": 10000,
+    "hoursAgo": 7.1,
+    "status": "passedOver",
+    "decidedHoursAgo": 4.9
+  },
+  {
+    "id": "bid-0343",
+    "jobId": "seed-062",
+    "workerId": "user-047",
+    "fare": 3500,
+    "hoursAgo": 6.9,
+    "status": "accepted",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 5.5
+  },
+  {
+    "id": "bid-0209",
+    "jobId": "seed-150",
+    "workerId": "user-037",
+    "fare": 4500,
+    "hoursAgo": 6.8,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0249",
+    "jobId": "seed-132",
+    "workerId": "user-039",
+    "fare": 1500,
+    "hoursAgo": 6.8,
+    "status": "accepted",
+    "decidedHoursAgo": 3.9
+  },
+  {
+    "id": "bid-0004",
+    "jobId": "seed-040",
+    "workerId": "user-037",
+    "fare": 2500,
+    "hoursAgo": 6.6,
+    "status": "passedOver",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 5.5
+  },
+  {
+    "id": "bid-0187",
+    "jobId": "seed-048",
+    "workerId": "user-013",
+    "fare": 5000,
+    "hoursAgo": 6.6,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0203",
+    "jobId": "seed-034",
+    "workerId": "user-051",
+    "fare": 35000,
+    "hoursAgo": 6.5,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0314",
+    "jobId": "seed-139",
+    "workerId": "user-060",
+    "fare": 5000,
+    "hoursAgo": 6.5,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0032",
+    "jobId": "seed-107",
+    "workerId": "user-055",
+    "fare": 2000,
+    "hoursAgo": 6.4,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0218",
+    "jobId": "seed-162",
+    "workerId": "user-052",
+    "fare": 9000,
+    "hoursAgo": 6.3,
+    "status": "accepted",
+    "message": "I have the tools with me.",
+    "decidedHoursAgo": 5.3
+  },
+  {
+    "id": "bid-0128",
+    "jobId": "seed-128",
+    "workerId": "user-032",
+    "fare": 8000,
+    "hoursAgo": 6.2,
+    "status": "accepted",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 4.9
+  },
+  {
+    "id": "bid-0184",
+    "jobId": "seed-048",
+    "workerId": "user-024",
+    "fare": 2000,
+    "hoursAgo": 5.9,
+    "status": "offered",
+    "message": "Free after 2pm."
+  },
+  {
+    "id": "bid-0060",
+    "jobId": "seed-092",
+    "workerId": "user-047",
+    "fare": 7000,
+    "hoursAgo": 5.6,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0023",
+    "jobId": "seed-015",
+    "workerId": "user-009",
+    "fare": 4000,
+    "hoursAgo": 5.4,
+    "status": "passedOver",
+    "message": "Price includes the parts."
+  },
+  {
+    "id": "bid-0276",
+    "jobId": "seed-066",
+    "workerId": "user-039",
+    "fare": 35000,
+    "hoursAgo": 5.3,
+    "status": "accepted",
+    "decidedHoursAgo": 3.5
+  },
+  {
+    "id": "bid-0039",
+    "jobId": "seed-023",
+    "workerId": "user-016",
+    "fare": 1500,
+    "hoursAgo": 5.2,
+    "status": "passedOver",
+    "message": "Can bring my own material."
+  },
+  {
+    "id": "bid-0166",
+    "jobId": "seed-114",
+    "workerId": "user-010",
+    "fare": 4500,
+    "hoursAgo": 5.2,
+    "status": "accepted",
+    "decidedHoursAgo": 4.4
+  },
+  {
+    "id": "bid-0278",
+    "jobId": "seed-066",
+    "workerId": "user-038",
+    "fare": 30000,
+    "hoursAgo": 5.2,
+    "status": "passedOver",
+    "decidedHoursAgo": 3.5
+  },
+  {
+    "id": "bid-0279",
+    "jobId": "seed-066",
+    "workerId": "user-037",
+    "fare": 45000,
+    "hoursAgo": 5.2,
+    "status": "passedOver",
+    "decidedHoursAgo": 3.5
+  },
+  {
+    "id": "bid-0092",
+    "jobId": "seed-016",
+    "workerId": "user-032",
+    "fare": 7000,
+    "hoursAgo": 5.1,
+    "status": "offered",
+    "message": "Tomorrow morning suits me better."
+  },
+  {
+    "id": "bid-0175",
+    "jobId": "seed-020",
+    "workerId": "user-019",
+    "fare": 3000,
+    "hoursAgo": 5.1,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0335",
+    "jobId": "seed-026",
+    "workerId": "user-028",
+    "fare": 8000,
+    "hoursAgo": 5.0,
+    "status": "offered",
+    "message": "Price includes the parts."
+  },
+  {
+    "id": "bid-0143",
+    "jobId": "seed-074",
+    "workerId": "user-049",
+    "fare": 3000,
+    "hoursAgo": 4.8,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0022",
+    "jobId": "seed-015",
+    "workerId": "user-039",
+    "fare": 3000,
+    "hoursAgo": 4.7,
+    "status": "accepted",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 3.8
+  },
+  {
+    "id": "bid-0214",
+    "jobId": "seed-084",
+    "workerId": "user-040",
+    "fare": 6000,
+    "hoursAgo": 4.3,
+    "status": "offered",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0251",
+    "jobId": "seed-132",
+    "workerId": "user-007",
+    "fare": 9000,
+    "hoursAgo": 4.0,
+    "status": "passedOver",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 3.9
+  },
+  {
+    "id": "bid-0030",
+    "jobId": "seed-107",
+    "workerId": "user-009",
+    "fare": 2000,
+    "hoursAgo": 3.8,
+    "status": "offered",
+    "message": "Done this many times."
+  },
+  {
+    "id": "bid-0176",
+    "jobId": "seed-145",
+    "workerId": "user-059",
+    "fare": 2500,
+    "hoursAgo": 3.8,
+    "status": "accepted",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 2.8
+  },
+  {
+    "id": "bid-0177",
+    "jobId": "seed-145",
+    "workerId": "user-002",
+    "fare": 3500,
+    "hoursAgo": 3.6,
+    "status": "passedOver",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 2.8
+  },
+  {
+    "id": "bid-0044",
+    "jobId": "seed-165",
+    "workerId": "user-058",
+    "fare": 2000,
+    "hoursAgo": 3.5,
+    "status": "passedOver",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 1.9
+  },
+  {
+    "id": "bid-0277",
+    "jobId": "seed-066",
+    "workerId": "user-036",
+    "fare": 40000,
+    "hoursAgo": 3.5,
+    "status": "passedOver",
+    "decidedHoursAgo": 3.5
+  },
+  {
+    "id": "bid-0204",
+    "jobId": "seed-034",
+    "workerId": "user-015",
+    "fare": 35000,
+    "hoursAgo": 3.3,
+    "status": "offered",
+    "message": "Can bring my own material."
+  },
+  {
+    "id": "bid-0045",
+    "jobId": "seed-165",
+    "workerId": "user-042",
+    "fare": 2000,
+    "hoursAgo": 3.2,
+    "status": "passedOver",
+    "message": "Done this many times.",
+    "decidedHoursAgo": 1.9
+  },
+  {
+    "id": "bid-0059",
+    "jobId": "seed-092",
+    "workerId": "user-025",
+    "fare": 8000,
+    "hoursAgo": 3.2,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0289",
+    "jobId": "seed-078",
+    "workerId": "user-039",
+    "fare": 8000,
+    "hoursAgo": 3.1,
+    "status": "offered",
+    "message": "Live nearby, can be there in 20 minutes."
+  },
+  {
+    "id": "bid-0078",
+    "jobId": "seed-134",
+    "workerId": "user-048",
+    "fare": 1000,
+    "hoursAgo": 2.7,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0103",
+    "jobId": "seed-017",
+    "workerId": "user-039",
+    "fare": 1500,
+    "hoursAgo": 2.7,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0201",
+    "jobId": "seed-034",
+    "workerId": "user-031",
+    "fare": 35000,
+    "hoursAgo": 2.7,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0094",
+    "jobId": "seed-016",
+    "workerId": "user-051",
+    "fare": 7000,
+    "hoursAgo": 2.5,
+    "status": "offered",
+    "message": "I have the tools with me."
+  },
+  {
+    "id": "bid-0122",
+    "jobId": "seed-149",
+    "workerId": "user-015",
+    "fare": 14000,
+    "hoursAgo": 2.5,
+    "status": "passedOver",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 1.9
+  },
+  {
+    "id": "bid-0046",
+    "jobId": "seed-165",
+    "workerId": "user-016",
+    "fare": 2500,
+    "hoursAgo": 2.4,
+    "status": "passedOver",
+    "message": "Can bring my own material."
+  },
+  {
+    "id": "bid-0121",
+    "jobId": "seed-149",
+    "workerId": "user-044",
+    "fare": 10000,
+    "hoursAgo": 2.2,
+    "status": "passedOver",
+    "message": "Can come today.",
+    "decidedHoursAgo": 1.9
+  },
+  {
+    "id": "bid-0179",
+    "jobId": "seed-082",
+    "workerId": "user-048",
+    "fare": 7000,
+    "hoursAgo": 2.2,
+    "status": "offered",
+    "message": "Can bring my own material."
+  },
+  {
+    "id": "bid-0043",
+    "jobId": "seed-165",
+    "workerId": "user-039",
+    "fare": 1500,
+    "hoursAgo": 2.1,
+    "status": "passedOver",
+    "message": "Can bring my own material.",
+    "decidedHoursAgo": 1.9
+  },
+  {
+    "id": "bid-0202",
+    "jobId": "seed-034",
+    "workerId": "user-058",
+    "fare": 30000,
+    "hoursAgo": 2.1,
+    "status": "offered",
+    "message": "Live nearby, can be there in 20 minutes."
+  },
+  {
+    "id": "bid-0042",
+    "jobId": "seed-165",
+    "workerId": "user-013",
+    "fare": 1500,
+    "hoursAgo": 1.9,
+    "status": "accepted",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 1.9
+  },
+  {
+    "id": "bid-0120",
+    "jobId": "seed-149",
+    "workerId": "user-046",
+    "fare": 10000,
+    "hoursAgo": 1.9,
+    "status": "accepted",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 1.9
+  },
+  {
+    "id": "bid-0285",
+    "jobId": "seed-140",
+    "workerId": "user-018",
+    "fare": 6000,
+    "hoursAgo": 1.8,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0116",
+    "jobId": "seed-121",
+    "workerId": "user-027",
+    "fare": 6000,
+    "hoursAgo": 1.7,
+    "status": "passedOver",
+    "decidedHoursAgo": 0.9
+  },
+  {
+    "id": "bid-0114",
+    "jobId": "seed-121",
+    "workerId": "user-017",
+    "fare": 8000,
+    "hoursAgo": 1.6,
+    "status": "accepted",
+    "message": "Price includes the parts.",
+    "decidedHoursAgo": 0.9
+  },
+  {
+    "id": "bid-0159",
+    "jobId": "seed-095",
+    "workerId": "user-039",
+    "fare": 14000,
+    "hoursAgo": 1.5,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0104",
+    "jobId": "seed-017",
+    "workerId": "user-029",
+    "fare": 5000,
+    "hoursAgo": 1.4,
+    "status": "offered",
+    "message": "Can come today."
+  },
+  {
+    "id": "bid-0340",
+    "jobId": "seed-142",
+    "workerId": "user-015",
+    "fare": 6000,
+    "hoursAgo": 1.4,
+    "status": "offered",
+    "message": "Can bring my own material."
+  },
+  {
+    "id": "bid-0186",
+    "jobId": "seed-048",
+    "workerId": "user-026",
+    "fare": 5000,
+    "hoursAgo": 1.0,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0115",
+    "jobId": "seed-121",
+    "workerId": "user-047",
+    "fare": 6000,
+    "hoursAgo": 0.9,
+    "status": "passedOver",
+    "message": "Tomorrow morning suits me better.",
+    "decidedHoursAgo": 0.9
+  },
+  {
+    "id": "bid-0305",
+    "jobId": "seed-029",
+    "workerId": "user-030",
+    "fare": 2000,
+    "hoursAgo": 0.7,
+    "status": "offered"
+  },
+  {
+    "id": "bid-0206",
+    "jobId": "seed-098",
+    "workerId": "user-032",
+    "fare": 4000,
+    "hoursAgo": 0.3,
+    "status": "offered",
+    "message": "Live nearby, can be there in 20 minutes."
+  }
+]

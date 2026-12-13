@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    Replaced by the `--base-href` argument to `flutter build`. Project Pages
+    sites are served from /<repo>/ rather than the domain root, so this cannot
+    be hard-coded to "/".
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+
+  <title>Trust Hire — nearby work, made simple</title>
+  <meta name="description" content="Trust Hire shows work happening near you, on a map. Post a job with a voice note, a photo, or a few words — no account, nothing to fill in.">
+
+  <!--
+    The address bar takes its colour from here: the page's own ground, so the
+    browser's chrome and the app read as one surface (brand v0.2, 0.24). The
+    Flutter default was a blue that appears nowhere in the product.
+  -->
+  <meta name="theme-color" content="#F3F5F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E141A" media="(prefers-color-scheme: dark)">
+
+  <!--
+    The page follows the device's light or dark setting, so say so: without
+    it a browser draws its own scrollbars and form controls light on the
+    dark boot screen.
+  -->
+  <meta name="color-scheme" content="light dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Trust Hire">
+  <meta property="og:title" content="Trust Hire — nearby work, made simple">
+  <meta property="og:description" content="Work happening near you, on a map. Post a job with a voice note, a photo, or a few words.">
+  <meta property="og:image" content="icons/Icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Trust Hire — nearby work, made simple">
+  <meta name="twitter:description" content="Work happening near you, on a map. Post a job with a voice note, a photo, or a few words.">
+
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Trust Hire">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- The SVG is sharp at any size; the PNG is for browsers that do not
+       take SVG favicons. Both drawn by tool/generate_app_icons.py. -->
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png"/>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    /*
+      A branded first paint. A Flutter web app shows nothing until the engine
+      has loaded, and on a slow connection that is several seconds of blank
+      white — indistinguishable from a broken deploy. This is the only styling
+      in the page; everything after the first frame comes from the app's theme.
+    */
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: #F3F5F7; /* Lime-wash */
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html, body { background: #0E141A; }
+    }
+
+    #boot {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 24px;
+      box-sizing: border-box;
+      text-align: center;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: #16202A;
+      /* Fades out once Flutter paints, rather than cutting to the app. */
+      transition: opacity 240ms ease-out;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      #boot { color: #EEF2F5; }
+    }
+
+    #boot.ready { opacity: 0; pointer-events: none; }
+
+    #boot img { width: 72px; height: 72px; }
+
+    #boot p {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+    }
+
+    #boot .track {
+      width: 160px;
+      height: 3px;
+      border-radius: 2px;
+      background: rgba(22, 32, 42, 0.18);
+      overflow: hidden;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      #boot .track { background: rgba(238, 242, 245, 0.2); }
+    }
+
+    /*
+      Indeterminate: the engine reports readiness, not progress, and a bar
+      claiming a percentage it does not know is a lie the user can see the
+      moment it stalls at 90%.
+    */
+    #boot .track span {
+      display: block;
+      width: 40%;
+      height: 100%;
+      border-radius: 2px;
+      background: currentColor;
+      animation: slide 1.4s ease-in-out infinite;
+    }
+
+    @keyframes slide {
+      0%   { transform: translateX(-100%); }
+      100% { transform: translateX(350%); }
+    }
+
+    /*
+      Section 30 of the brand guidelines: motion is never the only cue, and it
+      stops entirely for anyone who has asked it to.
+    */
+    @media (prefers-reduced-motion: reduce) {
+      #boot .track span { animation: none; width: 100%; }
+      #boot { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <!--
+    Real text, not just a spinner. A crawler that does not run JavaScript sees
+    the app shell and nothing else, so this is the only description of the
+    product in the served HTML.
+  -->
+  <div id="boot">
+    <img src="icons/Icon-192.png" alt="" width="72" height="72">
+    <p>Trust Hire — nearby work, made simple</p>
+    <div class="track" role="progressbar" aria-label="Loading Trust Hire"><span></span></div>
+    <noscript>
+      <p>Trust Hire needs JavaScript to show the map. Please enable it and reload.</p>
+    </noscript>
+  </div>
+
+  <script>
+    // Hide the boot screen once Flutter has painted its first frame, rather
+    // than on a timer — a timer either uncovers a blank canvas early or holds
+    // a loading screen over an app that is already usable.
+    window.addEventListener('flutter-first-frame', function () {
+      var boot = document.getElementById('boot');
+      if (!boot) return;
+      boot.classList.add('ready');
+      setTimeout(function () { boot.remove(); }, 300);
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

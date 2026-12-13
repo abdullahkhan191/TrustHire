@@ -1,0 +1,140 @@
+[
+  {
+    "userId": "user-001",
+    "maskedNumber": "*****-*****13-9",
+    "nameOnCard": "Sadia Iqbal",
+    "submittedDaysAgo": 64
+  },
+  {
+    "userId": "user-002",
+    "maskedNumber": "*****-*****72-5",
+    "nameOnCard": "Bilal Abbasi",
+    "submittedDaysAgo": 54
+  },
+  {
+    "userId": "user-003",
+    "maskedNumber": "*****-*****29-9",
+    "nameOnCard": "Hina Butt",
+    "submittedDaysAgo": 49
+  },
+  {
+    "userId": "user-005",
+    "maskedNumber": "*****-*****46-5",
+    "nameOnCard": "Asif Ansari",
+    "submittedDaysAgo": 302
+  },
+  {
+    "userId": "user-006",
+    "maskedNumber": "*****-*****58-8",
+    "nameOnCard": "Ayesha Noor",
+    "submittedDaysAgo": 37
+  },
+  {
+    "userId": "user-007",
+    "maskedNumber": "*****-*****67-9",
+    "nameOnCard": "Tariq Ahmed",
+    "submittedDaysAgo": 308
+  },
+  {
+    "userId": "user-008",
+    "maskedNumber": "*****-*****58-7",
+    "nameOnCard": "Maryam Ahmed",
+    "submittedDaysAgo": 266
+  },
+  {
+    "userId": "user-009",
+    "maskedNumber": "*****-*****12-7",
+    "nameOnCard": "Usman Raza",
+    "submittedDaysAgo": 267
+  },
+  {
+    "userId": "user-010",
+    "maskedNumber": "*****-*****37-7",
+    "nameOnCard": "Mehwish Butt",
+    "submittedDaysAgo": 295
+  },
+  {
+    "userId": "user-011",
+    "maskedNumber": "*****-*****28-1",
+    "nameOnCard": "Adnan Farooq",
+    "submittedDaysAgo": 56
+  },
+  {
+    "userId": "user-012",
+    "maskedNumber": "*****-*****84-7",
+    "nameOnCard": "Sana Raza",
+    "submittedDaysAgo": 302
+  },
+  {
+    "userId": "user-013",
+    "maskedNumber": "*****-*****66-8",
+    "nameOnCard": "Tariq Iqbal",
+    "submittedDaysAgo": 30
+  },
+  {
+    "userId": "user-014",
+    "maskedNumber": "*****-*****65-3",
+    "nameOnCard": "Hina Iqbal",
+    "submittedDaysAgo": 138
+  },
+  {
+    "userId": "user-015",
+    "maskedNumber": "*****-*****94-7",
+    "nameOnCard": "Mehwish Qureshi",
+    "submittedDaysAgo": 164
+  },
+  {
+    "userId": "user-016",
+    "maskedNumber": "*****-*****87-2",
+    "nameOnCard": "Bilal Awan",
+    "submittedDaysAgo": 331
+  },
+  {
+    "userId": "user-017",
+    "maskedNumber": "*****-*****95-2",
+    "nameOnCard": "Shahid Siddiqui",
+    "submittedDaysAgo": 247
+  },
+  {
+    "userId": "user-018",
+    "maskedNumber": "*****-*****53-1",
+    "nameOnCard": "Zubair Butt",
+    "submittedDaysAgo": 270
+  },
+  {
+    "userId": "user-019",
+    "maskedNumber": "*****-*****17-9",
+    "nameOnCard": "Salman Iqbal",
+    "submittedDaysAgo": 41
+  },
+  {
+    "userId": "user-020",
+    "maskedNumber": "*****-*****43-6",
+    "nameOnCard": "Imran Noor",
+    "submittedDaysAgo": 40
+  },
+  {
+    "userId": "user-021",
+    "maskedNumber": "*****-*****25-5",
+    "nameOnCard": "Maryam Malik",
+    "submittedDaysAgo": 347
+  },
+  {
+    "userId": "user-022",
+    "maskedNumber": "*****-*****14-2",
+    "nameOnCard": "Adnan Shah",
+    "submittedDaysAgo": 136
+  },
+  {
+    "userId": "user-023",
+    "maskedNumber": "*****-*****39-8",
+    "nameOnCard": "Usman Siddiqui",
+    "submittedDaysAgo": 310
+  },
+  {
+    "userId": "user-028",
+    "maskedNumber": "*****-*****55-1",
+    "nameOnCard": "Zubair Malik",
+    "submittedDaysAgo": 53
+  }
+]

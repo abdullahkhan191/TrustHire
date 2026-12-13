@@ -1,0 +1,454 @@
+[
+  {
+    "id": "rating-0008",
+    "jobId": "seed-175",
+    "side": "worker",
+    "stars": 4,
+    "hoursAgo": 36.6,
+    "note": "Polite and quick."
+  },
+  {
+    "id": "rating-0043",
+    "jobId": "seed-148",
+    "side": "worker",
+    "stars": 2,
+    "hoursAgo": 33.7
+  },
+  {
+    "id": "rating-0009",
+    "jobId": "seed-175",
+    "side": "hirer",
+    "stars": 5,
+    "hoursAgo": 32.0,
+    "note": "Arrived on time."
+  },
+  {
+    "id": "rating-0010",
+    "jobId": "seed-081",
+    "side": "worker",
+    "stars": 2,
+    "hoursAgo": 31.2
+  },
+  {
+    "id": "rating-0001",
+    "jobId": "seed-080",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 30.4,
+    "note": "Arrived on time."
+  },
+  {
+    "id": "rating-0044",
+    "jobId": "seed-013",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 27.4,
+    "note": "Polite and quick."
+  },
+  {
+    "id": "rating-0051",
+    "jobId": "seed-096",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 26.5
+  },
+  {
+    "id": "rating-0014",
+    "jobId": "seed-045",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 24.7,
+    "note": "Had to be called twice."
+  },
+  {
+    "id": "rating-0057",
+    "jobId": "seed-007",
+    "side": "worker",
+    "stars": 4,
+    "hoursAgo": 24.4
+  },
+  {
+    "id": "rating-0030",
+    "jobId": "seed-061",
+    "side": "worker",
+    "stars": 3,
+    "hoursAgo": 23.1,
+    "note": "Had to be called twice."
+  },
+  {
+    "id": "rating-0024",
+    "jobId": "seed-069",
+    "side": "worker",
+    "stars": 3,
+    "hoursAgo": 22.7,
+    "note": "Good work, cleaned up after."
+  },
+  {
+    "id": "rating-0015",
+    "jobId": "seed-045",
+    "side": "hirer",
+    "stars": 5,
+    "hoursAgo": 21.6
+  },
+  {
+    "id": "rating-0031",
+    "jobId": "seed-061",
+    "side": "hirer",
+    "stars": 4,
+    "hoursAgo": 20.2,
+    "note": "Polite and quick."
+  },
+  {
+    "id": "rating-0025",
+    "jobId": "seed-069",
+    "side": "hirer",
+    "stars": 5,
+    "hoursAgo": 19.9,
+    "note": "Arrived on time."
+  },
+  {
+    "id": "rating-0016",
+    "jobId": "seed-065",
+    "side": "worker",
+    "stars": 3,
+    "hoursAgo": 19.7,
+    "note": "Had to be called twice."
+  },
+  {
+    "id": "rating-0022",
+    "jobId": "seed-063",
+    "side": "worker",
+    "stars": 3,
+    "hoursAgo": 18.8,
+    "note": "Took longer than agreed."
+  },
+  {
+    "id": "rating-0011",
+    "jobId": "seed-056",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 18.6,
+    "note": "Took longer than agreed."
+  },
+  {
+    "id": "rating-0026",
+    "jobId": "seed-076",
+    "side": "worker",
+    "stars": 3,
+    "hoursAgo": 18.2
+  },
+  {
+    "id": "rating-0035",
+    "jobId": "seed-072",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 17.4
+  },
+  {
+    "id": "rating-0047",
+    "jobId": "seed-097",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 17.3
+  },
+  {
+    "id": "rating-0023",
+    "jobId": "seed-063",
+    "side": "hirer",
+    "stars": 5,
+    "hoursAgo": 16.4
+  },
+  {
+    "id": "rating-0006",
+    "jobId": "seed-113",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 16.2,
+    "note": "Had to be called twice."
+  },
+  {
+    "id": "rating-0028",
+    "jobId": "seed-077",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 16.2
+  },
+  {
+    "id": "rating-0027",
+    "jobId": "seed-076",
+    "side": "hirer",
+    "stars": 5,
+    "hoursAgo": 15.9,
+    "note": "Polite and quick."
+  },
+  {
+    "id": "rating-0007",
+    "jobId": "seed-113",
+    "side": "hirer",
+    "stars": 5,
+    "hoursAgo": 14.1,
+    "note": "Took longer than agreed."
+  },
+  {
+    "id": "rating-0029",
+    "jobId": "seed-077",
+    "side": "hirer",
+    "stars": 5,
+    "hoursAgo": 14.1
+  },
+  {
+    "id": "rating-0049",
+    "jobId": "seed-030",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 12.7,
+    "note": "Good work, cleaned up after."
+  },
+  {
+    "id": "rating-0004",
+    "jobId": "seed-176",
+    "side": "worker",
+    "stars": 2,
+    "hoursAgo": 12.5
+  },
+  {
+    "id": "rating-0005",
+    "jobId": "seed-176",
+    "side": "hirer",
+    "stars": 4,
+    "hoursAgo": 11.0
+  },
+  {
+    "id": "rating-0034",
+    "jobId": "seed-055",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 10.2,
+    "note": "Polite and quick."
+  },
+  {
+    "id": "rating-0040",
+    "jobId": "seed-173",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 10.1,
+    "note": "Good work, cleaned up after."
+  },
+  {
+    "id": "rating-0052",
+    "jobId": "seed-057",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 9.6,
+    "note": "Took longer than agreed."
+  },
+  {
+    "id": "rating-0041",
+    "jobId": "seed-089",
+    "side": "worker",
+    "stars": 2,
+    "hoursAgo": 9.1,
+    "note": "Had to be called twice."
+  },
+  {
+    "id": "rating-0059",
+    "jobId": "seed-157",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 8.9,
+    "note": "Arrived on time."
+  },
+  {
+    "id": "rating-0053",
+    "jobId": "seed-057",
+    "side": "hirer",
+    "stars": 1,
+    "hoursAgo": 8.4,
+    "note": "Took longer than agreed."
+  },
+  {
+    "id": "rating-0019",
+    "jobId": "seed-047",
+    "side": "worker",
+    "stars": 4,
+    "hoursAgo": 8.1,
+    "note": "Polite and quick."
+  },
+  {
+    "id": "rating-0036",
+    "jobId": "seed-067",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 8.1,
+    "note": "Had to be called twice."
+  },
+  {
+    "id": "rating-0042",
+    "jobId": "seed-089",
+    "side": "hirer",
+    "stars": 5,
+    "hoursAgo": 8.0
+  },
+  {
+    "id": "rating-0020",
+    "jobId": "seed-047",
+    "side": "hirer",
+    "stars": 4,
+    "hoursAgo": 7.1
+  },
+  {
+    "id": "rating-0045",
+    "jobId": "seed-168",
+    "side": "worker",
+    "stars": 4,
+    "hoursAgo": 7.0,
+    "note": "Had to be called twice."
+  },
+  {
+    "id": "rating-0012",
+    "jobId": "seed-105",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 6.2,
+    "note": "Had to be called twice."
+  },
+  {
+    "id": "rating-0017",
+    "jobId": "seed-166",
+    "side": "worker",
+    "stars": 4,
+    "hoursAgo": 6.2,
+    "note": "Had to be called twice."
+  },
+  {
+    "id": "rating-0046",
+    "jobId": "seed-168",
+    "side": "hirer",
+    "stars": 5,
+    "hoursAgo": 6.2,
+    "note": "Polite and quick."
+  },
+  {
+    "id": "rating-0037",
+    "jobId": "seed-182",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 6.1
+  },
+  {
+    "id": "rating-0013",
+    "jobId": "seed-105",
+    "side": "hirer",
+    "stars": 5,
+    "hoursAgo": 5.4
+  },
+  {
+    "id": "rating-0018",
+    "jobId": "seed-166",
+    "side": "hirer",
+    "stars": 5,
+    "hoursAgo": 5.4,
+    "note": "Had to be called twice."
+  },
+  {
+    "id": "rating-0055",
+    "jobId": "seed-073",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 5.4,
+    "note": "Good work, cleaned up after."
+  },
+  {
+    "id": "rating-0056",
+    "jobId": "seed-073",
+    "side": "hirer",
+    "stars": 5,
+    "hoursAgo": 4.8
+  },
+  {
+    "id": "rating-0021",
+    "jobId": "seed-100",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 4.7,
+    "note": "Arrived on time."
+  },
+  {
+    "id": "rating-0002",
+    "jobId": "seed-040",
+    "side": "worker",
+    "stars": 3,
+    "hoursAgo": 4.4,
+    "note": "Took longer than agreed."
+  },
+  {
+    "id": "rating-0003",
+    "jobId": "seed-040",
+    "side": "hirer",
+    "stars": 3,
+    "hoursAgo": 3.9,
+    "note": "Good work, cleaned up after."
+  },
+  {
+    "id": "rating-0048",
+    "jobId": "seed-120",
+    "side": "worker",
+    "stars": 3,
+    "hoursAgo": 3.6
+  },
+  {
+    "id": "rating-0038",
+    "jobId": "seed-114",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 3.2,
+    "note": "Took longer than agreed."
+  },
+  {
+    "id": "rating-0033",
+    "jobId": "seed-044",
+    "side": "hirer",
+    "stars": 5,
+    "hoursAgo": 2.3,
+    "note": "Had to be called twice."
+  },
+  {
+    "id": "rating-0054",
+    "jobId": "seed-066",
+    "side": "hirer",
+    "stars": 3,
+    "hoursAgo": 2.1,
+    "note": "Arrived on time."
+  },
+  {
+    "id": "rating-0032",
+    "jobId": "seed-149",
+    "side": "worker",
+    "stars": 5,
+    "hoursAgo": 1.5,
+    "note": "Had to be called twice."
+  },
+  {
+    "id": "rating-0050",
+    "jobId": "seed-158",
+    "side": "hirer",
+    "stars": 5,
+    "hoursAgo": 1.0,
+    "note": "Polite and quick."
+  },
+  {
+    "id": "rating-0058",
+    "jobId": "seed-108",
+    "side": "worker",
+    "stars": 4,
+    "hoursAgo": 0.9
+  },
+  {
+    "id": "rating-0039",
+    "jobId": "seed-172",
+    "side": "worker",
+    "stars": 3,
+    "hoursAgo": 0.8,
+    "note": "Took longer than agreed."
+  }
+]

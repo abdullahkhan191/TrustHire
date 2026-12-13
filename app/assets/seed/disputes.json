@@ -1,0 +1,18 @@
+[
+  {
+    "id": "dispute-01",
+    "jobId": "seed-157",
+    "aboutUserId": "user-023",
+    "raisedByUserId": "user-037",
+    "raisedHoursAgo": 3.5,
+    "reason": "Worker did not turn up on the agreed day and stopped answering."
+  },
+  {
+    "id": "dispute-02",
+    "jobId": "seed-148",
+    "aboutUserId": "user-028",
+    "raisedByUserId": "user-006",
+    "raisedHoursAgo": 46.0,
+    "reason": "Hirer refused to pay the agreed fare after the work was finished."
+  }
+]

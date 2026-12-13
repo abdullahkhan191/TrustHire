@@ -1,0 +1,150 @@
+name: Deploy to GitHub Pages
+
+# Run by hand from the Actions tab once GitHub Pages is switched on.
+on:
+  workflow_dispatch:
+
+# Required by actions/deploy-pages.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; a newer push supersedes an in-flight one.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  FLUTTER_VERSION: '3.50.3'
+
+jobs:
+  build:
+    name: Build site
+    # A named release rather than ubuntu-latest, so the image changing under
+    # the build is a commit here and not a surprise.
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        working-directory: app
+        run: flutter pub get
+
+      - name: Analyze
+        working-directory: app
+        run: flutter analyze --no-fatal-infos
+
+      - name: Test
+        working-directory: app
+        run: flutter test
+
+      - name: Build web
+        working-directory: app
+        # --no-web-resources-cdn bundles CanvasKit locally instead of pulling it
+        # from gstatic, so the app loads without third-party network access —
+        # the POC is meant to work offline.
+        # base-href matches the repository name, since project Pages sites are
+        # served from /<repo>/ rather than the domain root.
+        # AI_ENDPOINT is the Cloudflare Worker's address, ending /v1. Not a
+        # secret: the site calls it from every visitor's browser. A repository
+        # variable of that name (Settings → Secrets and variables → Actions →
+        # Variables) overrides the Worker deployed in 0.35.
+        run: |
+          flutter build web \
+            --release \
+            --no-web-resources-cdn \
+            --base-href "/${{ github.event.repository.name }}/" \
+            --dart-define=AI_ENDPOINT="${{ vars.AI_ENDPOINT || 'https://trust-hire-ai.aurangzebabdullah320.workers.dev/v1' }}"
+
+      # The suite tests widgets; nothing above has loaded the site in a
+      # browser. This does, the way a visitor would: it waits for the first
+      # frame, visits every destination and opens a job, and fails on a page
+      # error, a console error, a failed request for one of the site's own
+      # files, or a control it cannot find.
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install the browser
+        working-directory: app
+        run: |
+          npm install --no-save --no-package-lock playwright@1.63.0
+          npx playwright install --with-deps chromium
+
+      - name: Smoke test the built site
+        working-directory: app
+        env:
+          REPO: ${{ github.event.repository.name }}
+        run: |
+          mkdir -p /tmp/serve
+          cp -R build/web "/tmp/serve/$REPO"
+          python3 -m http.server 8099 --directory /tmp/serve &
+          for i in $(seq 1 20); do
+            curl -sf "http://localhost:8099/$REPO/" > /dev/null && break
+            sleep 1
+          done
+          node tool/look_web.js --smoke \
+            --url "http://localhost:8099/$REPO/" \
+            --out smoke
+
+      - name: Keep the smoke test's screenshots
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-screenshots
+          path: app/smoke
+
+      - name: Stage the built app
+        run: cp -R app/build/web _site
+
+      # The canonical URL is only knowable here: the app is built from a repo
+      # that could be forked or renamed, and a canonical pointing at the wrong
+      # origin is worse than none at all.
+      - name: Add the canonical URL
+        env:
+          PAGE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: |
+          python3 - "$PAGE_URL" <<'EOF'
+          import pathlib, sys
+
+          url = sys.argv[1].lower()
+          page = pathlib.Path('_site/index.html')
+          html = page.read_text()
+          tag = f'  <link rel="canonical" href="{url}">\n'
+
+          page.write_text(html.replace('</head>', tag + '</head>', 1))
+          print(f'canonical: {url}')
+          EOF
+
+      - name: Disable Jekyll processing
+        run: touch _site/.nojekyll
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
