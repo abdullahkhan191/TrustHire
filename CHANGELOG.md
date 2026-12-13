@@ -24,6 +24,7 @@
   hirer. It now comes from the worker's tokens (FR-139).
 - A direct booking lost its worker and listed price when the job list was read
   back, and turned into an ordinary open job.
+- The chosen worker was told the job had been given to someone.
 - Two tests that failed on Windows because they compared file paths with `/`.
 
 ### Added

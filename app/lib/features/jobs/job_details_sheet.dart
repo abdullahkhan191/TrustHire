@@ -333,9 +333,11 @@ class _Bidding extends StatelessWidget {
   Widget build(BuildContext context) {
     // The viewer posted it, so they are its hirer and get the offers rather
     // than the way to make one.
-    if (job.isPostedBy(context.watch<AccountController>().activeId)) {
-      return OfferList(job: job);
-    }
+    final me = context.watch<AccountController>().activeId;
+    if (job.isPostedBy(me)) return OfferList(job: job);
+
+    // The chosen worker is not told the job went to "someone".
+    if (job.acceptedWorkerId == me) return const SizedBox.shrink();
 
     // When an offer can be made, its button is pinned under the sheet
     // ([_OfferBar]); here is only the reason when one cannot.

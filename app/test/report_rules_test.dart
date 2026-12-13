@@ -144,6 +144,7 @@ void main() {
         await openDetails(tester, worker);
 
         expect(find.text(strings.openMessages), findsOneWidget);
+        expect(find.text(strings.cannotBidAccepted), findsNothing);
         expect(find.textContaining('4471902'), findsNothing);
       },
     );
