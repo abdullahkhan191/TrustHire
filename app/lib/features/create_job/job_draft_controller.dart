@@ -58,7 +58,6 @@ class JobDraftController extends ChangeNotifier {
        _title = editing?.title ?? '',
        _tags = {...?editing?.tags},
        _description = editing?.shortDescription ?? '',
-       _contactNumber = editing?.contactNumber ?? '',
        _startingFare = editing?.startingFare?.toString() ?? '',
        _scheduledTime = editing?.scheduledTime,
        _voiceReference = editing?.voiceNotePath,
@@ -82,7 +81,6 @@ class JobDraftController extends ChangeNotifier {
   String _title;
   final Set<JobTag> _tags;
   String _description;
-  String _contactNumber;
   String _startingFare;
   DateTime? _scheduledTime;
 
@@ -108,7 +106,6 @@ class JobDraftController extends ChangeNotifier {
   String get title => _title;
   Set<JobTag> get tags => Set.unmodifiable(_tags);
   String get description => _description;
-  String get contactNumber => _contactNumber;
   String get startingFare => _startingFare;
 
   /// The fare as a number, or null when the field is empty or unparseable.
@@ -205,11 +202,6 @@ class JobDraftController extends ChangeNotifier {
 
   void setDescription(String value) {
     _description = value;
-    notifyListeners();
-  }
-
-  void setContactNumber(String value) {
-    _contactNumber = value;
     notifyListeners();
   }
 
@@ -325,7 +317,6 @@ class JobDraftController extends ChangeNotifier {
 
       final trimmedTitle = _title.trim();
       final trimmedDescription = _description.trim();
-      final trimmedContact = _contactNumber.trim();
 
       return Job(
         id: _editing?.id ?? _uuid.v4(),
@@ -346,7 +337,6 @@ class JobDraftController extends ChangeNotifier {
         shortDescription: trimmedDescription.isEmpty
             ? null
             : trimmedDescription,
-        contactNumber: trimmedContact.isEmpty ? null : trimmedContact,
         postedBy: _editing?.postedBy ?? _postedBy,
         // Anything written here lives on this device only.
         isLocal: true,

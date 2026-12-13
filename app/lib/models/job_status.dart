@@ -3,7 +3,8 @@ import '../l10n/app_localizations.dart';
 /// Where a job is in its life.
 ///
 /// Section 7 of the Phase 1 spec. The order matters: a job moves forward
-/// through [open], [accepted], [inProgress], [completed], and can drop out to
+/// through [open], [accepted], [inProgress], [submitted],
+/// [completed], and can drop out to
 /// [cancelled] or [expired] on the way. Nothing goes backwards — a completed
 /// job cannot become open again, and a cancelled one is finished rather than
 /// reopened, because the fare was locked against a worker who is no longer
@@ -17,6 +18,10 @@ enum JobStatus {
 
   /// The worker has arrived and the hirer has said so.
   inProgress,
+
+  /// The worker says the work is done; the hirer has not finished it yet
+  /// (BR-17).
+  submitted,
 
   /// Done.
   completed,
@@ -36,7 +41,8 @@ enum JobStatus {
   bool get isLive =>
       this == JobStatus.open ||
       this == JobStatus.accepted ||
-      this == JobStatus.inProgress;
+      this == JobStatus.inProgress ||
+      this == JobStatus.submitted;
 
   /// Whether a worker has been committed to it.
   ///
@@ -45,6 +51,7 @@ enum JobStatus {
   bool get hasWorker =>
       this == JobStatus.accepted ||
       this == JobStatus.inProgress ||
+      this == JobStatus.submitted ||
       this == JobStatus.completed;
 
   /// Whether the job is taking offers.
@@ -54,6 +61,7 @@ enum JobStatus {
     JobStatus.open => strings.statusOpen,
     JobStatus.accepted => strings.statusAccepted,
     JobStatus.inProgress => strings.statusInProgress,
+    JobStatus.submitted => strings.statusSubmitted,
     JobStatus.completed => strings.statusCompleted,
     JobStatus.cancelled => strings.statusCancelled,
     JobStatus.expired => strings.statusExpired,

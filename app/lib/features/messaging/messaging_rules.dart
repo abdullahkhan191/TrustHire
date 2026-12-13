@@ -55,16 +55,15 @@ class MessagingRules {
 
   /// Whether the thread still takes new messages.
   ///
-  /// A cancelled or expired job has nothing left to arrange, so its thread
-  /// goes read-only rather than disappearing — what was said still matters if
-  /// anybody disputes it later.
-  ///
-  /// A *completed* job stays writable. The work being finished is often when
-  /// the talking starts: where to leave the key, when payment lands, a
-  /// question about what was done.
+  /// Read-only once the job ends, however it ended (BR-55): the thread stays,
+  /// because what was said matters if anybody disputes it later, and a new job
+  /// opens a new chat.
   bool acceptsMessages(Job job) => switch (job.status) {
-    JobStatus.accepted || JobStatus.inProgress || JobStatus.completed => true,
-    JobStatus.open || JobStatus.cancelled || JobStatus.expired => false,
+    JobStatus.accepted || JobStatus.inProgress || JobStatus.submitted => true,
+    JobStatus.open ||
+    JobStatus.completed ||
+    JobStatus.cancelled ||
+    JobStatus.expired => false,
   };
 
   /// Longer than anybody types on a phone in a hurry, short enough that a
@@ -88,7 +87,11 @@ class MessagingRules {
   }
 
   /// Why [viewerId] cannot send [body] on [job], or null if they can.
-  MessageRefusal? refuse(Job job, {required String viewerId, required String body}) {
+  MessageRefusal? refuse(
+    Job job, {
+    required String viewerId,
+    required String body,
+  }) {
     if (!belongsTo(job, viewerId)) return MessageRefusal.notYours;
     if (!isOpen(job)) return MessageRefusal.notYetOpen;
     if (!acceptsMessages(job)) return MessageRefusal.threadClosed;

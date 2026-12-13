@@ -151,7 +151,6 @@ void main() {
         job.title != null,
         job.hasVoiceNote,
         job.hasPhotos,
-        job.hasContact,
         job.startingFare != null,
       ].join('|');
 
@@ -219,14 +218,7 @@ void main() {
     // saying there is nothing to read.
     expect(find.text(audioOnly.displayTitle(strings)), findsOneWidget);
     expect(find.byType(VoiceNotePlayer), findsOneWidget);
-    // The wording depends on whether there is anyone to ask — a job with no
-    // contact cannot suggest asking the poster.
-    expect(
-      audioOnly.hasContact
-          ? find.textContaining('no written description')
-          : find.text('Described by voice only'),
-      findsOneWidget,
-    );
+    expect(find.text('Described by voice only'), findsOneWidget);
 
     await scrollTo(tester, find.text('When'));
     expect(find.text('When'), findsOneWidget);

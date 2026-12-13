@@ -123,6 +123,8 @@ class JobRepository {
     for (final job in jobs) {
       inUse.addAll(job.photoPaths);
       if (job.voiceNotePath != null) inUse.add(job.voiceNotePath!);
+      final proof = job.submissionPhotoPath;
+      if (proof != null) inUse.add(proof);
     }
     await _mediaStore.pruneExcept(inUse);
   }

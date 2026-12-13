@@ -37,8 +37,6 @@ class WalletController extends ChangeNotifier {
     load();
   }
 
-  String get _key => StoreKeys.forAccount(StoreKeys.wallet, _workerId);
-
   Wallet _wallet = Wallet(userId: DemoAccounts.deviceId);
   Wallet get wallet => _wallet;
 
@@ -48,24 +46,32 @@ class WalletController extends ChangeNotifier {
   bool get isInDebt => _wallet.balance < 0;
 
   void load() {
-    final raw = _store.readString(_key);
-    if (raw != null && raw.isNotEmpty) {
-      try {
-        _wallet = Wallet.fromJson(jsonDecode(raw) as Map<String, dynamic>);
-      } on FormatException {
-        // A corrupt ledger is not recoverable by guessing. Starting empty is
-        // wrong in the worker's favour, which is the right direction to be
-        // wrong in when the alternative is inventing a debt.
-        _wallet = Wallet(userId: _workerId);
-      }
-    } else {
-      _wallet = Wallet(userId: _workerId);
-    }
-
+    _wallet = _read(_workerId);
     notifyListeners();
   }
 
+  /// One account's ledger as it is stored.
+  Wallet _read(String accountId) {
+    final raw = _store.readString(
+      StoreKeys.forAccount(StoreKeys.wallet, accountId),
+    );
+    if (raw == null || raw.isEmpty) return Wallet(userId: accountId);
+
+    try {
+      return Wallet.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+    } on FormatException {
+      // A corrupt ledger is not recoverable by guessing. Starting empty is
+      // wrong in the worker's favour, which is the right direction to be
+      // wrong in when the alternative is inventing a debt.
+      return Wallet(userId: accountId);
+    }
+  }
+
   /// The commission and any first-job credit for a finished job.
+  ///
+  /// [workerId] is who did the work, and so whose ledger is charged. It is
+  /// usually **not** the active account: the hirer is the one who finishes a
+  /// job (BR-17). Left out, it means the active account.
   ///
   /// [listedFare] is set only for a Mode B booking, where the commission is
   /// half the usual rate — the platform funds the hirer's discount out of its
@@ -77,36 +83,40 @@ class WalletController extends ChangeNotifier {
     required String jobId,
     required int agreedFare,
     int? listedFare,
+    String? workerId,
     DateTime? at,
   }) async {
-    if (_hasEntryFor(jobId, WalletEntryKind.commission)) return;
+    final payer = workerId ?? _workerId;
+    final wallet = payer == _workerId ? _wallet : _read(payer);
+    if (_has(wallet, jobId, WalletEntryKind.commission)) return;
 
     await _append(
       rules.onJobCompleted(
-        wallet: _wallet,
+        wallet: wallet,
         jobId: jobId,
         agreedFare: agreedFare,
         listedFare: listedFare,
         now: at ?? DateTime.now(),
       ),
+      accountId: payer,
     );
   }
 
-  /// The same, for a job you already have.
-  Future<void> recordCompletionOf(Job job, {DateTime? at}) =>
-      recordCompletion(
-        jobId: job.id,
-        agreedFare: job.agreedFare ?? 0,
-        listedFare: job.listedFare,
-        at: at,
-      );
+  /// The same, for a job you already have: its worker pays.
+  Future<void> recordCompletionOf(Job job, {DateTime? at}) => recordCompletion(
+    jobId: job.id,
+    agreedFare: job.agreedFare ?? 0,
+    listedFare: job.listedFare,
+    workerId: job.acceptedWorkerId,
+    at: at,
+  );
 
   /// The penalty for accepting a job and then walking away.
   Future<void> recordWorkerCancellation({
     required String jobId,
     DateTime? at,
   }) async {
-    if (_hasEntryFor(jobId, WalletEntryKind.cancellationPenalty)) return;
+    if (_has(_wallet, jobId, WalletEntryKind.cancellationPenalty)) return;
 
     await _append(
       rules.onWorkerCancelled(jobId: jobId, now: at ?? DateTime.now()),
@@ -203,15 +213,24 @@ class WalletController extends ChangeNotifier {
         : StripeReturnOutcome.alreadyCredited;
   }
 
-  bool _hasEntryFor(String jobId, WalletEntryKind kind) =>
-      _wallet.entries.any((e) => e.jobId == jobId && e.kind == kind);
+  bool _has(Wallet wallet, String jobId, WalletEntryKind kind) =>
+      wallet.entries.any((e) => e.jobId == jobId && e.kind == kind);
 
-  Future<void> _append(List<WalletEntry> entries) async {
+  Future<void> _append(List<WalletEntry> entries, {String? accountId}) async {
     if (entries.isEmpty) return;
 
-    _wallet = _wallet.withEntries(entries);
-    notifyListeners();
+    final id = accountId ?? _workerId;
+    final Wallet updated;
+    if (id == _workerId) {
+      updated = _wallet = _wallet.withEntries(entries);
+      notifyListeners();
+    } else {
+      updated = _read(id).withEntries(entries);
+    }
 
-    await _store.writeString(_key, jsonEncode(_wallet.toJson()));
+    await _store.writeString(
+      StoreKeys.forAccount(StoreKeys.wallet, id),
+      jsonEncode(updated.toJson()),
+    );
   }
 }

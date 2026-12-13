@@ -4,6 +4,7 @@ import 'package:uuid/uuid.dart';
 import '../features/lifecycle/job_lifecycle.dart';
 import '../features/ratings/rating_rules.dart';
 import '../models/job.dart';
+import '../models/job_status.dart';
 import '../models/rating.dart';
 import '../services/local_store.dart';
 
@@ -77,15 +78,26 @@ class RatingController extends ChangeNotifier {
     return rating;
   }
 
-  /// The three public numbers for the worker on this device.
+  /// What hirers see about a worker.
   ///
   /// [jobs] is every job the app knows about; the completed ones this worker
   /// was chosen for are picked out here.
-  WorkerStanding standingFor(String workerId, {required List<Job> jobs}) {
-    final theirJobs = jobs
-        .where((job) => job.isCompletedBy(workerId))
-        .toList(growable: false);
+  Standing standingFor(String workerId, {required List<Job> jobs}) => _standing(
+    RatedSide.worker,
+    jobs.where((job) => job.isCompletedBy(workerId)),
+  );
 
+  /// What workers see about the person who posted a job (FR-040).
+  Standing hirerStandingFor(String hirerId, {required List<Job> jobs}) =>
+      _standing(
+        RatedSide.hirer,
+        jobs.where(
+          (job) => job.status == JobStatus.completed && job.isPostedBy(hirerId),
+        ),
+      );
+
+  Standing _standing(RatedSide side, Iterable<Job> finished) {
+    final theirJobs = finished.toList(growable: false);
     final theirJobIds = theirJobs.map((job) => job.id).toSet();
 
     return rules.standingFor(
@@ -93,6 +105,8 @@ class RatingController extends ChangeNotifier {
           .where((r) => theirJobIds.contains(r.jobId))
           .toList(growable: false),
       completedJobs: theirJobs,
+      platformRatings: _ratings,
+      side: side,
     );
   }
 }

@@ -103,7 +103,6 @@ void main() {
       expect(jobs.where((j) => j.isAudioOnly), isNotEmpty);
       expect(jobs.where((j) => j.hasPhotos), isNotEmpty);
       expect(jobs.where((j) => j.startingFare == null), isNotEmpty);
-      expect(jobs.where((j) => !j.hasContact), isNotEmpty);
       expect(jobs.where((j) => j.openToAllLocations), isNotEmpty);
       expect(jobs.where((j) => j.scheduledTime == null), isNotEmpty);
     });

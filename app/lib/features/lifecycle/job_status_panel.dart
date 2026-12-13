@@ -9,18 +9,21 @@ import '../../core/tokens.dart';
 import '../../l10n/app_localizations.dart';
 import '../../models/job.dart';
 import '../../models/job_status.dart';
+import '../../services/media_store.dart';
 import '../../app/rating_controller.dart';
 import '../../widgets/state_views.dart';
 import '../../widgets/status_pill.dart';
+import '../jobs/photo_gallery.dart';
 import '../ratings/rating_sheet.dart';
 import 'job_lifecycle.dart';
+import 'submit_work_sheet.dart';
 
 /// Where a job stands, and what the person looking at it can do next.
 ///
-/// One panel for both sides. The actions differ — Section 7 gives arrival and
-/// completion to the hirer, because the hirer is the one who can see whether
-/// anybody turned up — but the *state* is the same fact for everybody, and
-/// showing it in two different places would let the two drift.
+/// One panel for both sides. The actions differ — the hirer confirms arrival
+/// and finishes the job, the worker submits the work — but the *state* is the
+/// same fact for everybody, and showing it in two different places would let
+/// the two drift.
 class JobStatusPanel extends StatelessWidget {
   const JobStatusPanel({
     super.key,
@@ -110,6 +113,31 @@ class JobStatusPanel extends StatelessWidget {
           NoticePanel(message: ending, icon: Icons.info_outline_rounded),
         ],
 
+        // What the worker sent, and whose move it is now.
+        if (job.status == JobStatus.submitted && role != JobRole.bystander) ...[
+          const SizedBox(height: BrandSizing.spaceSm),
+          NoticePanel(
+            icon: Icons.hourglass_top_rounded,
+            message: role == JobRole.hirer
+                ? strings.submittedForHirer
+                : strings.submittedForWorker,
+          ),
+        ],
+        if (job.status.hasWorker && role != JobRole.bystander) ...[
+          if (job.submissionNote != null) ...[
+            const SizedBox(height: BrandSizing.spaceSm),
+            Text(job.submissionNote!, style: theme.textTheme.bodyMedium),
+          ],
+          if (job.submissionPhotoPath != null) ...[
+            const SizedBox(height: BrandSizing.spaceSm),
+            PhotoGallery(
+              photos: [job.submissionPhotoPath!],
+              mediaStore: context.read<MediaStore>(),
+              height: 160,
+            ),
+          ],
+        ],
+
         // Only on a finished job, and only for the two people who were in it.
         // A cancelled job is deliberately not ratable — nobody did any work,
         // and a one-star for a job that never happened is a weapon rather
@@ -139,6 +167,7 @@ class JobStatusPanel extends StatelessWidget {
               onPressed: () => _run(context, action),
               child: Text(switch (action) {
                 JobAction.confirmArrival => strings.confirmArrival,
+                JobAction.submitWork => strings.submitWork,
                 JobAction.markComplete => strings.markComplete,
                 JobAction.cancel => strings.cancelJob,
                 JobAction.acceptBooking => strings.acceptBooking,
@@ -211,7 +240,8 @@ class JobStatusChip extends StatelessWidget {
     return switch (status) {
       JobStatus.open => StatusPill.muted(context, label),
       JobStatus.accepted ||
-      JobStatus.inProgress => StatusPill.emphasised(context, label),
+      JobStatus.inProgress ||
+      JobStatus.submitted => StatusPill.emphasised(context, label),
       // Not the error treatment for the last two: a job that was called off
       // or ran out of time is over, not wrong, and colouring it like a
       // failure would tell the person who cancelled it that they did
@@ -237,6 +267,7 @@ Future<void> runJobAction(
   final strings = AppStrings.of(context);
   final jobs = context.read<JobController>();
   final wallet = context.read<WalletController>();
+  final media = context.read<MediaStore>();
   final me = context.read<AccountController>().activeId;
   final role = lifecycle.roleFor(job, viewerId: me);
 
@@ -278,6 +309,22 @@ Future<void> runJobAction(
   // error, so nothing is said and nothing is written.
   final next = lifecycle.resultOf(action, job: job, role: role);
   if (next == null) return;
+
+  if (action == JobAction.submitWork) {
+    final sent = await SubmitWorkSheet.open(context);
+    if (sent == null) return;
+
+    final photo = sent.photo;
+    await jobs.saveJob(
+      job.withSubmission(
+        note: sent.note,
+        photoPath: photo == null
+            ? null
+            : await media.save(photo, extension: 'jpg'),
+      ),
+    );
+    return;
+  }
 
   // Accepting a booking also records *who* accepted it. Nothing else here
   // changes more than the status, which is why this is the one branch.

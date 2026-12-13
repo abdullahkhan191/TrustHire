@@ -31,10 +31,6 @@
       }
     }
   },
-  "contactYours": "This is your number. Everyone else sees it behind Show number.",
-  "@contactYours": {
-    "description": "On the poster's own job, in place of the Show Contact button"
-  },
   "showAsList": "Show as a list",
   "@showAsList": {
     "description": "Switches the Jobs destination from the map to a list of the same results"
@@ -342,20 +338,6 @@
       }
     }
   },
-  "contact": "Contact",
-  "contactShow": "Show number",
-  "contactHiddenNotice": "Contact details are shown only when you ask for them.",
-  "callNumber": "Call",
-  "whatsAppNumber": "WhatsApp",
-  "copyNumber": "Copy number",
-  "numberCopied": "Number copied.",
-  "couldNotOpenDialer": "Could not open the phone app. The number is above, so you can dial it yourself.",
-  "couldNotOpenWhatsApp": "Could not open WhatsApp. The number is above, so you can message it yourself.",
-  "noContactGiven": "This job has no contact details.",
-  "fieldContact": "Phone number",
-  "contactHint": "So people can reach you. You can add this later.",
-  "contactHelp": "Shown only to people who tap to see it.",
-  "whatsAppMessage": "Salaam, I saw your job on Trust Hire.",
   "saveThisJob": "Save this job",
   "removeFromSaved": "Remove from saved",
   "jobSaved": "Saved. Find it under Saved.",
@@ -464,10 +446,6 @@
   "audioOnlyJob": "Described by voice only",
   "@audioOnlyJob": {
     "description": "Label on a job whose only description is a voice note"
-  },
-  "audioOnlyJobHelp": "There is no written description of this work. Ask the poster if you cannot play the voice note.",
-  "@audioOnlyJobHelp": {
-    "description": "Explains an audio-only job to someone who cannot hear it"
   },
   "addWordsForVoiceNote": "Some people cannot play a voice note. A few words here help them find your job.",
   "@addWordsForVoiceNote": {
@@ -629,7 +607,7 @@
   "@confirmArrival": {
     "description": "Hirer confirms the worker turned up"
   },
-  "markComplete": "Work is finished",
+  "markComplete": "Finish job",
   "@markComplete": {
     "description": "Hirer marks the job done"
   },
@@ -756,10 +734,6 @@
   "rateHirer": "Rate the person who hired you",
   "@rateHirer": {
     "description": "Prompt for a worker"
-  },
-  "rateHirerPrivate": "This is not shown to them or to anyone else. It helps us spot people who cause trouble.",
-  "@rateHirerPrivate": {
-    "description": "Explains that the hirer's rating is internal"
   },
   "rateWorkerPublic": "This is shown on their profile.",
   "@rateWorkerPublic": {
@@ -994,8 +968,8 @@
   "messagesClosed": "This job is over, so the thread is read-only.",
   "messagesNotYours": "This conversation is between the hirer and the worker.",
   "messageTooLong": "That is too long to send. Try splitting it up.",
-  "openMessages": "Messages",
-  "openMessagesWithCount": "Messages · {count} new",
+  "openMessages": "Open chat",
+  "openMessagesWithCount": "Open chat · {count} new",
   "@openMessagesWithCount": {
     "placeholders": {
       "count": {
@@ -1931,5 +1905,20 @@
   "detailFromYou": "From you",
   "@detailFromYou": {
     "description": "Label under the distance in a job's ticket: how far it is from you."
-  }
+  },
+  "chatNotPhoneNote": "Chat opens once an offer is accepted, so that no phone number is shared upfront.",
+  "chatOpensOnAccept": "Chat opens when the hirer accepts your offer.",
+  "statusSubmitted": "Waiting for confirmation",
+  "submitWork": "Submit work",
+  "taskCompleted": "Task completed",
+  "submitNoteHint": "Notes about the completed work (optional)",
+  "submitPhotoHint": "Proof photo (optional)",
+  "submittedForHirer": "The worker says the work is done. Check it, then tap Finish job.",
+  "submittedForWorker": "Sent. Waiting for the hirer to confirm.",
+  "notifWorkSubmitted": "The work is submitted. Check it and finish the job.",
+  "messagesFinished": "This job is finished. Chat is read-only.",
+  "rateHirerPublic": "Workers see this rating when they look at your jobs.",
+  "reviewsCount": "{count, plural, =1{1 review} other{{count} reviews}}",
+  "@reviewsCount": {"placeholders": {"count": {"type": "int"}}},
+  "hirerRating": "Their rating"
 }

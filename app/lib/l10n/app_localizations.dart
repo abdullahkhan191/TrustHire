@@ -149,12 +149,6 @@ abstract class AppStrings {
   /// **'{shown} of {total} jobs'**
   String jobCountOf(int shown, int total);
 
-  /// On the poster's own job, in place of the Show Contact button
-  ///
-  /// In en, this message translates to:
-  /// **'This is your number. Everyone else sees it behind Show number.'**
-  String get contactYours;
-
   /// Switches the Jobs destination from the map to a list of the same results
   ///
   /// In en, this message translates to:
@@ -947,90 +941,6 @@ abstract class AppStrings {
   /// **'{count, plural, =1{1 day ago} other{{count} days ago}}'**
   String daysAgo(int count);
 
-  /// No description provided for @contact.
-  ///
-  /// In en, this message translates to:
-  /// **'Contact'**
-  String get contact;
-
-  /// No description provided for @contactShow.
-  ///
-  /// In en, this message translates to:
-  /// **'Show number'**
-  String get contactShow;
-
-  /// No description provided for @contactHiddenNotice.
-  ///
-  /// In en, this message translates to:
-  /// **'Contact details are shown only when you ask for them.'**
-  String get contactHiddenNotice;
-
-  /// No description provided for @callNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Call'**
-  String get callNumber;
-
-  /// No description provided for @whatsAppNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'WhatsApp'**
-  String get whatsAppNumber;
-
-  /// No description provided for @copyNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Copy number'**
-  String get copyNumber;
-
-  /// No description provided for @numberCopied.
-  ///
-  /// In en, this message translates to:
-  /// **'Number copied.'**
-  String get numberCopied;
-
-  /// No description provided for @couldNotOpenDialer.
-  ///
-  /// In en, this message translates to:
-  /// **'Could not open the phone app. The number is above, so you can dial it yourself.'**
-  String get couldNotOpenDialer;
-
-  /// No description provided for @couldNotOpenWhatsApp.
-  ///
-  /// In en, this message translates to:
-  /// **'Could not open WhatsApp. The number is above, so you can message it yourself.'**
-  String get couldNotOpenWhatsApp;
-
-  /// No description provided for @noContactGiven.
-  ///
-  /// In en, this message translates to:
-  /// **'This job has no contact details.'**
-  String get noContactGiven;
-
-  /// No description provided for @fieldContact.
-  ///
-  /// In en, this message translates to:
-  /// **'Phone number'**
-  String get fieldContact;
-
-  /// No description provided for @contactHint.
-  ///
-  /// In en, this message translates to:
-  /// **'So people can reach you. You can add this later.'**
-  String get contactHint;
-
-  /// No description provided for @contactHelp.
-  ///
-  /// In en, this message translates to:
-  /// **'Shown only to people who tap to see it.'**
-  String get contactHelp;
-
-  /// No description provided for @whatsAppMessage.
-  ///
-  /// In en, this message translates to:
-  /// **'Salaam, I saw your job on Trust Hire.'**
-  String get whatsAppMessage;
-
   /// No description provided for @saveThisJob.
   ///
   /// In en, this message translates to:
@@ -1403,12 +1313,6 @@ abstract class AppStrings {
   /// **'Described by voice only'**
   String get audioOnlyJob;
 
-  /// Explains an audio-only job to someone who cannot hear it
-  ///
-  /// In en, this message translates to:
-  /// **'There is no written description of this work. Ask the poster if you cannot play the voice note.'**
-  String get audioOnlyJobHelp;
-
   /// Prompt to add text alongside a voice note
   ///
   /// In en, this message translates to:
@@ -1622,7 +1526,7 @@ abstract class AppStrings {
   /// Hirer marks the job done
   ///
   /// In en, this message translates to:
-  /// **'Work is finished'**
+  /// **'Finish job'**
   String get markComplete;
 
   /// Cancels a job
@@ -1780,12 +1684,6 @@ abstract class AppStrings {
   /// In en, this message translates to:
   /// **'Rate the person who hired you'**
   String get rateHirer;
-
-  /// Explains that the hirer's rating is internal
-  ///
-  /// In en, this message translates to:
-  /// **'This is not shown to them or to anyone else. It helps us spot people who cause trouble.'**
-  String get rateHirerPrivate;
 
   /// Explains that the worker's rating is public
   ///
@@ -2240,13 +2138,13 @@ abstract class AppStrings {
   /// No description provided for @openMessages.
   ///
   /// In en, this message translates to:
-  /// **'Messages'**
+  /// **'Open chat'**
   String get openMessages;
 
   /// No description provided for @openMessagesWithCount.
   ///
   /// In en, this message translates to:
-  /// **'Messages · {count} new'**
+  /// **'Open chat · {count} new'**
   String openMessagesWithCount(int count);
 
   /// No description provided for @notifMessageReceived.
@@ -4048,6 +3946,90 @@ abstract class AppStrings {
   /// In en, this message translates to:
   /// **'From you'**
   String get detailFromYou;
+
+  /// No description provided for @chatNotPhoneNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Chat opens once an offer is accepted, so that no phone number is shared upfront.'**
+  String get chatNotPhoneNote;
+
+  /// No description provided for @chatOpensOnAccept.
+  ///
+  /// In en, this message translates to:
+  /// **'Chat opens when the hirer accepts your offer.'**
+  String get chatOpensOnAccept;
+
+  /// No description provided for @statusSubmitted.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for confirmation'**
+  String get statusSubmitted;
+
+  /// No description provided for @submitWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit work'**
+  String get submitWork;
+
+  /// No description provided for @taskCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Task completed'**
+  String get taskCompleted;
+
+  /// No description provided for @submitNoteHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Notes about the completed work (optional)'**
+  String get submitNoteHint;
+
+  /// No description provided for @submitPhotoHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Proof photo (optional)'**
+  String get submitPhotoHint;
+
+  /// No description provided for @submittedForHirer.
+  ///
+  /// In en, this message translates to:
+  /// **'The worker says the work is done. Check it, then tap Finish job.'**
+  String get submittedForHirer;
+
+  /// No description provided for @submittedForWorker.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent. Waiting for the hirer to confirm.'**
+  String get submittedForWorker;
+
+  /// No description provided for @notifWorkSubmitted.
+  ///
+  /// In en, this message translates to:
+  /// **'The work is submitted. Check it and finish the job.'**
+  String get notifWorkSubmitted;
+
+  /// No description provided for @messagesFinished.
+  ///
+  /// In en, this message translates to:
+  /// **'This job is finished. Chat is read-only.'**
+  String get messagesFinished;
+
+  /// No description provided for @rateHirerPublic.
+  ///
+  /// In en, this message translates to:
+  /// **'Workers see this rating when they look at your jobs.'**
+  String get rateHirerPublic;
+
+  /// No description provided for @reviewsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 review} other{{count} reviews}}'**
+  String reviewsCount(int count);
+
+  /// No description provided for @hirerRating.
+  ///
+  /// In en, this message translates to:
+  /// **'Their rating'**
+  String get hirerRating;
 }
 
 class _AppStringsDelegate extends LocalizationsDelegate<AppStrings> {

@@ -70,7 +70,7 @@ void main() {
   AssistantData data({
     List<Job> jobs = const [],
     List<DirectoryListing> listings = const [],
-    Map<String, WorkerStanding> standing = const {},
+    Map<String, Standing> standing = const {},
     bool isWorker = true,
     Set<JobTag> myTrades = const {JobTag.painting},
     JobLocation? at = here,
@@ -243,8 +243,8 @@ void main() {
             listing('ok', JobTag.electrical),
           ],
           standing: {
-            'good': const WorkerStanding(completedJobs: 9, averageStars: 4.8),
-            'ok': const WorkerStanding(completedJobs: 3, averageStars: 3.9),
+            'good': const Standing(completedJobs: 9, score: 4.8),
+            'ok': const Standing(completedJobs: 3, score: 3.9),
           },
         ),
         tags: {JobTag.electrical},

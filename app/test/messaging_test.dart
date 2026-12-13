@@ -138,22 +138,16 @@ void main() {
       );
     });
 
-    test('but a finished job can still be talked about', () {
-      // Where to leave the key, when payment lands, a question about what was
-      // done. Finishing the work is often when the talking starts.
-      expect(rules.acceptsMessages(job(status: JobStatus.completed)), isTrue);
+    test('and a finished job closes to new messages too', () {
+      final finished = job(status: JobStatus.completed);
+
+      expect(rules.acceptsMessages(finished), isFalse);
       expect(
-        rules.refuse(
-          job(status: JobStatus.completed),
-          viewerId: 'hina',
-          body: 'thank you',
-        ),
-        isNull,
+        rules.refuse(finished, viewerId: 'hina', body: 'thank you'),
+        MessageRefusal.threadClosed,
       );
     });
-  });
 
-  group('what can be sent', () {
     test('nothing blank', () {
       expect(
         rules.refuse(job(), viewerId: 'hina', body: '   \n  '),

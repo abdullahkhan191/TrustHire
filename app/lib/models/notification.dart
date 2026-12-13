@@ -27,6 +27,9 @@ enum NotificationKind {
   /// The worker has arrived and the job is under way.
   jobStarted,
 
+  /// The worker has submitted the work and the hirer has to finish the job.
+  workSubmitted,
+
   /// The job is finished — which is also when rating opens and commission is
   /// charged, so it is the busiest moment in the app.
   jobCompleted,
@@ -110,6 +113,7 @@ class AppNotification {
   /// the same wherever it is asked.
   bool get isHighPriority => switch (kind) {
     NotificationKind.offerAccepted ||
+    NotificationKind.workSubmitted ||
     NotificationKind.offerPassedOver ||
     NotificationKind.jobCancelled ||
     NotificationKind.walletLocked ||

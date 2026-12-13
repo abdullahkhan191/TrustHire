@@ -32,7 +32,7 @@ class AssistantData {
   final List<DirectoryListing> listings;
 
   final Map<String, String> names;
-  final Map<String, WorkerStanding> standing;
+  final Map<String, Standing> standing;
   final DateTime now;
   final bool isWorker;
 
@@ -237,8 +237,7 @@ class AssistantSearch {
 
     double score(DirectoryListing listing) {
       final standing = data.standing[listing.workerId];
-      return (standing?.averageStars ?? 0) * 100 +
-          (standing?.completedJobs ?? 0);
+      return (standing?.score ?? 0) * 100 + (standing?.completedJobs ?? 0);
     }
 
     rows.sort((a, b) => score(b).compareTo(score(a)));
@@ -251,7 +250,7 @@ class AssistantSearch {
           tags: listing.tags,
           headline: listing.headline,
           fromPrice: listing.fromPrice,
-          stars: data.standing[listing.workerId]?.averageStars,
+          stars: data.standing[listing.workerId]?.score,
           jobsDone: data.standing[listing.workerId]?.completedJobs ?? 0,
           km: kmTo(listing),
         ),

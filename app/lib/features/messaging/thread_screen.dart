@@ -9,6 +9,7 @@ import '../../core/layout.dart';
 import '../../core/tokens.dart';
 import '../../l10n/app_localizations.dart';
 import '../../models/job.dart';
+import '../../models/job_status.dart';
 import '../../models/message.dart';
 import '../../widgets/initials_avatar.dart';
 import '../../widgets/state_views.dart';
@@ -193,9 +194,11 @@ class _ThreadScreenState extends State<ThreadScreen> {
               Padding(
                 padding: const EdgeInsets.all(BrandSizing.spaceMd),
                 child: Text(
-                  rules.isOpen(job)
-                      ? strings.messagesClosed
-                      : strings.messagesNotYetOpen,
+                  !rules.isOpen(job)
+                      ? strings.messagesNotYetOpen
+                      : job.status == JobStatus.completed
+                      ? strings.messagesFinished
+                      : strings.messagesClosed,
                   style: theme.textTheme.bodyMedium?.copyWith(
                     color: theme.colorScheme.onSurfaceVariant,
                   ),

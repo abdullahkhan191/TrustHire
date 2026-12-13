@@ -17,6 +17,8 @@ import '../../models/rating.dart';
 /// which is what makes under-declaring a fare to dodge commission
 /// self-defeating: the worker lowers the very figure future hirers anchor on.
 ///
+/// The score is the weighted one of BR-58, shown with its review count.
+///
 /// An unrated worker shows no stars rather than a zero. New is not bad, and a
 /// zero out of five says the opposite of the truth about somebody who has
 /// simply not started yet.
@@ -37,6 +39,16 @@ class WorkerStandingView extends StatelessWidget {
 
   /// A single line, for a row that already has a fare and a name on it.
   final bool compact;
+
+  /// "4.2 (3 reviews) · 5 jobs finished", for a row with no room for more.
+  static String summaryOf(Standing standing, AppStrings strings) => [
+    if (standing.hasRating)
+      '${standing.score!.toStringAsFixed(1)} '
+          '(${strings.reviewsCount(standing.reviewCount)})'
+    else
+      strings.notRatedYet,
+    strings.jobsCompleted(standing.completedJobs),
+  ].join(' · ');
 
   @override
   Widget build(BuildContext context) {
@@ -67,7 +79,9 @@ class WorkerStandingView extends StatelessWidget {
           ],
           Flexible(
             child: Text(
-              _summary(standing, strings),
+              standing.hasHistory
+                  ? summaryOf(standing, strings)
+                  : strings.newToTrustHire,
               style: theme.textTheme.labelMedium,
             ),
           ),
@@ -79,7 +93,7 @@ class WorkerStandingView extends StatelessWidget {
     // one card, three cells, hairlines between. As three stacked sentences
     // they read as prose, and the number a hirer is comparing sat at the
     // end of a different line each time.
-    final rating = standing.averageStars;
+    final rating = standing.score;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -94,7 +108,9 @@ class WorkerStandingView extends StatelessWidget {
             children: [
               Expanded(
                 child: _Fact(
-                  label: strings.factRating,
+                  label: rating == null
+                      ? strings.factRating
+                      : strings.reviewsCount(standing.reviewCount),
                   // New is not bad: no stars, and the words say why.
                   value: rating == null
                       ? strings.notRatedYet
@@ -141,19 +157,6 @@ class WorkerStandingView extends StatelessWidget {
         ),
       ],
     );
-  }
-
-  /// The same three facts on one line, for an offer row.
-  String _summary(WorkerStanding standing, AppStrings strings) {
-    if (!standing.hasHistory) return strings.newToTrustHire;
-
-    return [
-      if (standing.hasRating)
-        standing.averageStars!.toStringAsFixed(1)
-      else
-        strings.notRatedYet,
-      strings.jobsCompleted(standing.completedJobs),
-    ].join(' · ');
   }
 }
 

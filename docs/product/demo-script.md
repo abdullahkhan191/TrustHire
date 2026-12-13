@@ -96,10 +96,8 @@ What to point at, in this order:
    because a list needs an order; there is no "recommended" badge and the top
    row gets no extra emphasis. Edit, *Call this off* and Delete are in the ⋯
    menu beside the title, out of the way of the choice.
-2. **Contact.** Her own number is not offered back to her. The line says
-   everyone else sees it behind *Show number*, a button rather than a number
-   printed on the card. Asking is the moment it is revealed: as Usman, open
-   the same job to see it.
+2. **No phone number.** Nothing on a job shows one. Once an offer is accepted
+   the two people get **Open chat**, and that is the way to reach each other.
 3. **The circle, and the line under it:** *"This is the general area. The exact
    spot is shared once a worker is chosen."* Phase 1 reveals exact locations
    after acceptance, and the copy was changed in the same sprint as the
@@ -259,8 +257,21 @@ carries a count.
   asked for, and the easiest way to take the deal off the platform.
 - **Send something.** It appears immediately and says "Sent"; it will say
   "Read" once the other side opens it. Switch to that person and it does.
-- **A cancelled job keeps its thread, read-only.** That is the case where
-  somebody most wants to look back at what was said.
+- **A finished or cancelled job keeps its thread, read-only.** That is the
+  case where somebody most wants to look back at what was said.
+
+---
+
+## Stop 5c2 — Finishing the work
+
+**Be Usman**, on a job that is under way.
+
+1. **Submit work.** A note and a photo are both optional. The job now says
+   *Waiting for confirmation*; it is not finished yet.
+2. **Switch to the hirer** and open the job: the note is there, with **Finish
+   job**. Tapping it takes the 5% from the **worker's** tokens.
+3. **Ratings are two-way.** A worker looking at any job sees the poster's
+   rating, review count and finished jobs.
 
 ---
 

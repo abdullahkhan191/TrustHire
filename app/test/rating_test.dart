@@ -142,7 +142,7 @@ void main() {
   });
 
   group("a worker's public record", () {
-    test('averages only the ratings of the worker', () {
+    test('scores only the ratings of the worker', () {
       // The hirer's ratings sit in the same list. If they leaked into this
       // average, a worker's public number would move when somebody scored the
       // person who hired them.
@@ -153,9 +153,11 @@ void main() {
           rating('r3', side: RatedSide.hirer, stars: 1),
         ],
         completedJobs: [job()],
+        // Everybody averages 4, as this worker does, so the score stays at 4.
+        platformRatings: [rating('p1', stars: 4)],
       );
 
-      expect(standing.averageStars, 4.0);
+      expect(standing.score, 4.0);
     });
 
     test('an unrated worker shows nothing rather than a zero', () {
@@ -164,9 +166,10 @@ void main() {
       final standing = rules.standingFor(
         ratings: const [],
         completedJobs: [job()],
+        platformRatings: const [],
       );
 
-      expect(standing.averageStars, isNull);
+      expect(standing.score, isNull);
       expect(standing.hasRating, isFalse);
       expect(standing.hasHistory, isTrue);
     });
@@ -183,6 +186,7 @@ void main() {
           // not a zero, so it must not drag the average down.
           job(id: 'c', agreedFare: null),
         ],
+        platformRatings: const [],
       );
 
       expect(standing.completedJobs, 3);
@@ -193,6 +197,7 @@ void main() {
       final standing = rules.standingFor(
         ratings: const [],
         completedJobs: const [],
+        platformRatings: const [],
       );
 
       expect(standing.averageFare, isNull);
@@ -200,33 +205,33 @@ void main() {
     });
   });
 
-  group('the hirer half is not public', () {
-    test('a hirer rating is marked as not public', () {
-      expect(RatedSide.hirer.isPublic, isFalse);
-      expect(RatedSide.worker.isPublic, isTrue);
-    });
-
-    test('reading them takes asking for them by name', () {
-      // There is deliberately no general "ratings for this user" accessor.
-      // The admin panel in P1-7 asks for internalHirerRatings; nothing else
-      // has a way to reach them, so leaking them cannot be a one-word slip.
-      final all = [rating('r1'), rating('r2', side: RatedSide.hirer)];
-
-      expect(rules.internalHirerRatings(all), hasLength(1));
-      expect(rules.internalHirerRatings(all).single.id, 'r2');
-    });
-
-    test('and the public average never contains one', () {
+  group("a hirer's record is its own", () {
+    test('a hirer rating never counts towards a worker score', () {
       final standing = rules.standingFor(
         ratings: [rating('r1', side: RatedSide.hirer, stars: 1)],
         completedJobs: [job()],
+        platformRatings: const [],
       );
 
       expect(
-        standing.averageStars,
+        standing.score,
         isNull,
         reason: 'a hirer rating alone must leave the worker unrated',
       );
+    });
+
+    test('and is scored when the hirer side is asked for', () {
+      final given = [rating('r1', side: RatedSide.hirer, stars: 2)];
+      final standing = rules.standingFor(
+        ratings: given,
+        completedJobs: [job()],
+        platformRatings: given,
+        side: RatedSide.hirer,
+      );
+
+      expect(standing.score, 2.0);
+      expect(standing.reviewCount, 1);
+      expect(standing.averageFare, isNull);
     });
   });
 
@@ -330,7 +335,8 @@ void main() {
       );
 
       expect(standing.completedJobs, 1);
-      expect(standing.averageStars, 5.0);
+      // One five-star review, with everybody averaging 3: (5 + 5 x 3) / 6.
+      expect(standing.score, closeTo(20 / 6, 0.001));
       expect(
         standing.averageFare,
         2000,
@@ -364,14 +370,17 @@ void main() {
     );
     await ratings.rate(finished, role: JobRole.worker, stars: 2);
 
-    // Usman's public standing carries Hina's five. Hina has no public
-    // standing at all — her two stars exist, and no screen can reach them.
-    expect(ratings.standingFor('user-009', jobs: [finished]).averageStars, 5.0);
+    // Each has their own record. The platform average of 5 and 2 is 3.5, so by
+    // BR-58 Usman is (5 + 5 x 3.5) / 6 and Hina, as a hirer, (2 + 5 x 3.5) / 6.
     expect(
-      ratings.standingFor('user-003', jobs: [finished]).averageStars,
-      isNull,
+      ratings.standingFor('user-009', jobs: [finished]).score,
+      closeTo(3.75, 0.001),
     );
-    expect(rules.internalHirerRatings(ratings.all), hasLength(1));
+    expect(ratings.standingFor('user-003', jobs: [finished]).score, isNull);
+    expect(
+      ratings.hirerStandingFor('user-003', jobs: [finished]).score,
+      closeTo(3.25, 0.001),
+    );
   });
 
   group('a worker\'s record on screen', () {

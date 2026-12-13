@@ -84,5 +84,5 @@ The database tests need `psql` and a bash shell:
 - Note notable changes in `CHANGELOG.md`.
 - The app version is in `app/pubspec.yaml` and `app/lib/core/app_version.dart`;
   the two must match.
-- Test names should carry the test case ID from the report (for example
-  `ATC-01`) as new tests are written.
+- Test names carry the test case ID from the report (for example `ATC-01`).
+  `app/test/report_rules_test.dart` holds `ATC-01` to `ATC-13`.

@@ -82,6 +82,8 @@ class Job {
     this.bookedWorkerId,
     this.listedFare,
     this.statusChangedAt,
+    this.submissionNote,
+    this.submissionPhotoPath,
   });
 
   final String id;
@@ -153,6 +155,21 @@ class Job {
     return _rebuild(acceptedWorkerId: worker, status: JobStatus.accepted);
   }
 
+  /// The worker's submission of finished work.
+  ///
+  /// Only from [JobStatus.inProgress], because completion may be submitted
+  /// only after arrival is confirmed (BR-15). It does not finish the job: the
+  /// hirer does that (BR-17).
+  Job withSubmission({String? note, String? photoPath}) {
+    if (status != JobStatus.inProgress) return this;
+
+    return _rebuild(
+      status: JobStatus.submitted,
+      submissionNote: note,
+      submissionPhotoPath: photoPath,
+    );
+  }
+
   /// This job at a new point in its life.
   ///
   /// Separate from [copyWith] on purpose: editing a job and moving it forward
@@ -189,6 +206,12 @@ class Job {
   /// When this job last changed in any way a person would notice.
   DateTime get lastActivityAt => statusChangedAt ?? createdAt;
 
+  /// The worker's note about the finished work, sent with the submission.
+  final String? submissionNote;
+
+  /// Their proof photo, kept as evidence for disputes (BR-16).
+  final String? submissionPhotoPath;
+
   /// Asset path (seeded jobs) or on-device file path (locally created ones).
   final String? voiceNotePath;
   final Duration? voiceNoteDuration;
@@ -196,8 +219,8 @@ class Job {
   final List<String> photoPaths;
   final String? shortDescription;
 
-  /// A phone number people can reach the poster on. Optional like everything
-  /// else, and never shown until someone asks to see it.
+  /// Kept only so that jobs stored by earlier versions still load. Nothing
+  /// shows it or asks for it: people reach each other in the app (BR-51).
   final String? contactNumber;
 
   /// Id of the account that posted it, if known. Seeded jobs carry a seed user
@@ -257,9 +280,6 @@ class Job {
       (shortDescription != null && shortDescription!.trim().isNotEmpty) ||
       voiceNotePath != null ||
       photoPaths.isNotEmpty;
-
-  bool get hasContact =>
-      contactNumber != null && contactNumber!.trim().isNotEmpty;
 
   bool get hasVoiceNote => voiceNotePath != null;
   bool get hasPhotos => photoPaths.isNotEmpty;
@@ -384,6 +404,8 @@ class Job {
     String? acceptedWorkerId,
     JobStatus? status,
     DateTime? at,
+    String? submissionNote,
+    String? submissionPhotoPath,
   }) {
     return Job(
       id: id,
@@ -414,6 +436,8 @@ class Job {
       statusChangedAt: status == null || status == this.status
           ? statusChangedAt
           : (at ?? DateTime.now()),
+      submissionNote: submissionNote ?? this.submissionNote,
+      submissionPhotoPath: submissionPhotoPath ?? this.submissionPhotoPath,
     );
   }
 
@@ -475,6 +499,8 @@ class Job {
       bookedWorkerId: bookedWorkerId,
       listedFare: listedFare,
       statusChangedAt: statusChangedAt,
+      submissionNote: submissionNote,
+      submissionPhotoPath: submissionPhotoPath,
     );
   }
 
@@ -524,6 +550,10 @@ class Job {
       contactNumber: json['contactNumber'] as String?,
       postedBy: json['postedBy'] as String?,
       isLocal: json['isLocal'] as bool? ?? false,
+      bookedWorkerId: json['bookedWorkerId'] as String?,
+      listedFare: (json['listedFare'] as num?)?.round(),
+      submissionNote: json['submissionNote'] as String?,
+      submissionPhotoPath: json['submissionPhotoPath'] as String?,
     );
   }
 
@@ -552,5 +582,7 @@ class Job {
     'isLocal': isLocal,
     'bookedWorkerId': bookedWorkerId,
     'listedFare': listedFare,
+    'submissionNote': submissionNote,
+    'submissionPhotoPath': submissionPhotoPath,
   };
 }

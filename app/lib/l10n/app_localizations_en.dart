@@ -40,10 +40,6 @@ class AppStringsEn extends AppStrings {
   }
 
   @override
-  String get contactYours =>
-      'This is your number. Everyone else sees it behind Show number.';
-
-  @override
   String get showAsList => 'Show as a list';
 
   @override
@@ -528,51 +524,6 @@ class AppStringsEn extends AppStrings {
   }
 
   @override
-  String get contact => 'Contact';
-
-  @override
-  String get contactShow => 'Show number';
-
-  @override
-  String get contactHiddenNotice =>
-      'Contact details are shown only when you ask for them.';
-
-  @override
-  String get callNumber => 'Call';
-
-  @override
-  String get whatsAppNumber => 'WhatsApp';
-
-  @override
-  String get copyNumber => 'Copy number';
-
-  @override
-  String get numberCopied => 'Number copied.';
-
-  @override
-  String get couldNotOpenDialer =>
-      'Could not open the phone app. The number is above, so you can dial it yourself.';
-
-  @override
-  String get couldNotOpenWhatsApp =>
-      'Could not open WhatsApp. The number is above, so you can message it yourself.';
-
-  @override
-  String get noContactGiven => 'This job has no contact details.';
-
-  @override
-  String get fieldContact => 'Phone number';
-
-  @override
-  String get contactHint => 'So people can reach you. You can add this later.';
-
-  @override
-  String get contactHelp => 'Shown only to people who tap to see it.';
-
-  @override
-  String get whatsAppMessage => 'Salaam, I saw your job on Trust Hire.';
-
-  @override
   String get saveThisJob => 'Save this job';
 
   @override
@@ -777,10 +728,6 @@ class AppStringsEn extends AppStrings {
   String get audioOnlyJob => 'Described by voice only';
 
   @override
-  String get audioOnlyJobHelp =>
-      'There is no written description of this work. Ask the poster if you cannot play the voice note.';
-
-  @override
   String get addWordsForVoiceNote =>
       'Some people cannot play a voice note. A few words here help them find your job.';
 
@@ -907,7 +854,7 @@ class AppStringsEn extends AppStrings {
   String get confirmArrival => 'They have arrived';
 
   @override
-  String get markComplete => 'Work is finished';
+  String get markComplete => 'Finish job';
 
   @override
   String get cancelJob => 'Call this off';
@@ -1002,10 +949,6 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get rateHirer => 'Rate the person who hired you';
-
-  @override
-  String get rateHirerPrivate =>
-      'This is not shown to them or to anyone else. It helps us spot people who cause trouble.';
 
   @override
   String get rateWorkerPublic => 'This is shown on their profile.';
@@ -1293,11 +1236,11 @@ class AppStringsEn extends AppStrings {
   String get messageTooLong => 'That is too long to send. Try splitting it up.';
 
   @override
-  String get openMessages => 'Messages';
+  String get openMessages => 'Open chat';
 
   @override
   String openMessagesWithCount(int count) {
-    return 'Messages · $count new';
+    return 'Open chat · $count new';
   }
 
   @override
@@ -2495,4 +2438,59 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get detailFromYou => 'From you';
+
+  @override
+  String get chatNotPhoneNote =>
+      'Chat opens once an offer is accepted, so that no phone number is shared upfront.';
+
+  @override
+  String get chatOpensOnAccept =>
+      'Chat opens when the hirer accepts your offer.';
+
+  @override
+  String get statusSubmitted => 'Waiting for confirmation';
+
+  @override
+  String get submitWork => 'Submit work';
+
+  @override
+  String get taskCompleted => 'Task completed';
+
+  @override
+  String get submitNoteHint => 'Notes about the completed work (optional)';
+
+  @override
+  String get submitPhotoHint => 'Proof photo (optional)';
+
+  @override
+  String get submittedForHirer =>
+      'The worker says the work is done. Check it, then tap Finish job.';
+
+  @override
+  String get submittedForWorker => 'Sent. Waiting for the hirer to confirm.';
+
+  @override
+  String get notifWorkSubmitted =>
+      'The work is submitted. Check it and finish the job.';
+
+  @override
+  String get messagesFinished => 'This job is finished. Chat is read-only.';
+
+  @override
+  String get rateHirerPublic =>
+      'Workers see this rating when they look at your jobs.';
+
+  @override
+  String reviewsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count reviews',
+      one: '1 review',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get hirerRating => 'Their rating';
 }

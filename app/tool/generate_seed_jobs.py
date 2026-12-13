@@ -1497,9 +1497,19 @@ def build_admin(people, jobs, rng=None):
     return reviews, cnics, disputes
 
 
+def submit_some(jobs) -> None:
+    """Every third job that is under way has been submitted by its worker and
+    is waiting for the hirer, so that state can be shown straight away."""
+    under_way = [job for job in jobs if job.get("status") == "inProgress"]
+    for job in under_way[::3]:
+        job["status"] = "submitted"
+        job["submissionNote"] = "Finished. Please have a look when you can."
+
+
 def main() -> None:
     jobs, people = build()
     bids, ratings, accounts = add_history(jobs, people)
+    submit_some(jobs)
     listings = build_directory(people)
     messages = build_messages(jobs, random.Random(20260805))
     reviews, cnics, disputes = build_admin(people, jobs)

@@ -1,19 +1,15 @@
 /// Which side of a job a rating is about.
 enum RatedSide {
-  /// The person who did the work. Shown publicly.
+  /// The person who did the work. Shown to hirers.
   worker,
 
-  /// The person who posted it. Collected, never displayed — Section 10 keeps
-  /// it for flagging problem hirers internally.
+  /// The person who posted it. Shown to workers (FR-040).
   hirer;
 
   String get id => name;
 
   static RatedSide fromId(String? id) =>
       RatedSide.values.firstWhere((s) => s.id == id, orElse: () => worker);
-
-  /// Whether anyone other than an admin ever sees this.
-  bool get isPublic => this == RatedSide.worker;
 }
 
 /// One person's score of the other, after a job.
@@ -62,29 +58,32 @@ class Rating {
   };
 }
 
-/// What a worker's public profile shows.
+/// What one person's public record shows.
 ///
-/// Deliberately three numbers and nothing else. Section 10 gives an average
-/// rating, a completed count and an **aggregated** fare average — never a
-/// per-job breakdown, because the aggregate is what makes under-reporting a
-/// fare self-defeating: a worker who declares less to dodge commission lowers
-/// the figure future hirers anchor on.
-class WorkerStanding {
-  const WorkerStanding({
+/// A score with its review count, a finished-job count, and for a worker an
+/// **aggregated** fare average — never a per-job breakdown, because the
+/// aggregate is what makes under-reporting a fare self-defeating: a worker who
+/// declares less to dodge commission lowers the figure future hirers anchor on.
+class Standing {
+  const Standing({
     required this.completedJobs,
-    this.averageStars,
+    this.reviewCount = 0,
+    this.score,
     this.averageFare,
   });
 
   final int completedJobs;
 
-  /// Null until somebody has rated them. An unrated worker is new, not bad,
-  /// and showing a zero would say the opposite.
-  final double? averageStars;
+  final int reviewCount;
+
+  /// The weighted reputation score of BR-58. Null until somebody has rated
+  /// them: an unrated person is new, not bad, and a zero would say the
+  /// opposite.
+  final double? score;
 
   /// Across completed jobs. Null until there is one.
   final int? averageFare;
 
-  bool get hasRating => averageStars != null;
+  bool get hasRating => score != null;
   bool get hasHistory => completedJobs > 0;
 }

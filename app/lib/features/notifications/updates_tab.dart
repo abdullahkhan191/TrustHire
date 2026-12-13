@@ -166,6 +166,10 @@ class _UpdateRow extends StatelessWidget {
         Icons.play_circle_outline_rounded,
         context.colours.text,
       ),
+      NotificationKind.workSubmitted => (
+        Icons.hourglass_top_rounded,
+        context.colours.text,
+      ),
       NotificationKind.jobCompleted => (
         Icons.task_alt_rounded,
         context.colours.good,
@@ -228,6 +232,7 @@ class _UpdateRow extends StatelessWidget {
       NotificationKind.offerAccepted => strings.notifOfferAccepted(money),
       NotificationKind.offerPassedOver => strings.notifOfferPassedOver,
       NotificationKind.jobStarted => strings.notifJobStarted,
+      NotificationKind.workSubmitted => strings.notifWorkSubmitted,
       // The fare is worth repeating on completion — it is the moment somebody
       // checks what they are owed — but a job with no agreed fare has none to
       // repeat, and "finished at Rs. 0" would be a lie.

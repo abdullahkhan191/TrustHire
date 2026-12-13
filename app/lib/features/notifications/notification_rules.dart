@@ -119,6 +119,17 @@ class NotificationRules {
           jobId: job.id,
           otherPartyId: other,
         );
+      case JobStatus.submitted:
+        // Only the hirer: the worker is the one who just sent it.
+        if (isHirer) {
+          yield AppNotification(
+            id: 'job-${job.id}-submitted',
+            kind: NotificationKind.workSubmitted,
+            at: at,
+            jobId: job.id,
+            otherPartyId: other,
+          );
+        }
       case JobStatus.completed:
         yield AppNotification(
           id: 'job-${job.id}-completed',

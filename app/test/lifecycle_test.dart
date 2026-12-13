@@ -145,24 +145,30 @@ void main() {
       );
       expect(
         lifecycle.actionsFor(
-          job(status: JobStatus.inProgress, isLocal: true),
+          job(status: JobStatus.submitted, isLocal: true),
           role: JobRole.hirer,
         ),
         contains(JobAction.markComplete),
       );
     });
 
-    test('the worker can only walk away', () {
+    test('the worker can submit or walk away, never finish', () {
       // Letting a worker mark a job complete would let them claim a fare the
       // hirer has not agreed was earned.
-      for (final status in [JobStatus.accepted, JobStatus.inProgress]) {
-        final actions = lifecycle.actionsFor(
-          job(status: status, workerId: 'me'),
+      expect(
+        lifecycle.actionsFor(
+          job(status: JobStatus.accepted, workerId: 'me'),
           role: JobRole.worker,
-        );
-
-        expect(actions, [JobAction.cancel], reason: status.id);
-      }
+        ),
+        [JobAction.cancel],
+      );
+      expect(
+        lifecycle.actionsFor(
+          job(status: JobStatus.inProgress, workerId: 'me'),
+          role: JobRole.worker,
+        ),
+        [JobAction.submitWork, JobAction.cancel],
+      );
     });
 
     test('a finished job offers nothing to anybody', () {
@@ -207,7 +213,7 @@ void main() {
   });
 
   group('the way through', () {
-    test('open to accepted to under way to finished', () {
+    test('open, accepted, under way, submitted, finished', () {
       var live = job(isLocal: true);
       expect(live.status, JobStatus.open);
 
@@ -222,6 +228,15 @@ void main() {
         )!,
       );
       expect(live.status, JobStatus.inProgress);
+
+      live = live.withStatus(
+        lifecycle.resultOf(
+          JobAction.submitWork,
+          job: live,
+          role: JobRole.worker,
+        )!,
+      );
+      expect(live.status, JobStatus.submitted);
 
       live = live.withStatus(
         lifecycle.resultOf(

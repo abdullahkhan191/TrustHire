@@ -340,6 +340,7 @@ class SeedLoader {
       status: JobStatus.fromId(json['status'] as String?),
       acceptedWorkerId: json['acceptedWorkerId'] as String?,
       agreedFare: (json['agreedFare'] as num?)?.round(),
+      submissionNote: json['submissionNote'] as String?,
       isLocal: false,
     );
   }

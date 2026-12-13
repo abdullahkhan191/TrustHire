@@ -40,10 +40,6 @@ class AppStringsUr extends AppStrings {
   }
 
   @override
-  String get contactYours =>
-      'یہ آپ کا نمبر ہے۔ باقی سب اسے \"نمبر دکھائیں\" کے پیچھے دیکھتے ہیں۔';
-
-  @override
   String get showAsList => 'فہرست میں دکھائیں';
 
   @override
@@ -536,53 +532,6 @@ class AppStringsUr extends AppStrings {
   }
 
   @override
-  String get contact => 'رابطہ';
-
-  @override
-  String get contactShow => 'نمبر دکھائیں';
-
-  @override
-  String get contactHiddenNotice =>
-      'رابطے کی تفصیل تبھی دکھائی جاتی ہے جب آپ خود مانگیں۔';
-
-  @override
-  String get callNumber => 'کال کریں';
-
-  @override
-  String get whatsAppNumber => 'واٹس ایپ';
-
-  @override
-  String get copyNumber => 'نمبر کاپی کریں';
-
-  @override
-  String get numberCopied => 'نمبر کاپی ہو گیا۔';
-
-  @override
-  String get couldNotOpenDialer =>
-      'فون ایپ نہیں کھل سکی۔ نمبر اوپر موجود ہے، آپ خود ملا سکتے ہیں۔';
-
-  @override
-  String get couldNotOpenWhatsApp =>
-      'واٹس ایپ نہیں کھل سکی۔ نمبر اوپر موجود ہے، آپ خود پیغام بھیج سکتے ہیں۔';
-
-  @override
-  String get noContactGiven => 'اس کام کے ساتھ رابطے کی کوئی تفصیل نہیں۔';
-
-  @override
-  String get fieldContact => 'فون نمبر';
-
-  @override
-  String get contactHint =>
-      'تاکہ لوگ آپ سے رابطہ کر سکیں۔ یہ بعد میں بھی ڈال سکتے ہیں۔';
-
-  @override
-  String get contactHelp => 'صرف انہیں دکھایا جائے گا جو دیکھنے کے لیے دبائیں۔';
-
-  @override
-  String get whatsAppMessage =>
-      'السلام علیکم، میں نے ٹرسٹ ہائر پر آپ کا کام دیکھا۔';
-
-  @override
   String get saveThisJob => 'یہ کام محفوظ کریں';
 
   @override
@@ -789,10 +738,6 @@ class AppStringsUr extends AppStrings {
   String get audioOnlyJob => 'صرف آواز میں بتایا گیا';
 
   @override
-  String get audioOnlyJobHelp =>
-      'اس کام کی کوئی تحریری تفصیل نہیں۔ اگر آپ آواز نہیں سن سکتے تو پوسٹ کرنے والے سے پوچھ لیں۔';
-
-  @override
   String get addWordsForVoiceNote =>
       'کچھ لوگ آواز کا پیغام نہیں سن سکتے۔ یہاں چند الفاظ لکھنے سے وہ آپ کا کام ڈھونڈ سکیں گے۔';
 
@@ -919,7 +864,7 @@ class AppStringsUr extends AppStrings {
   String get confirmArrival => 'وہ پہنچ گئے ہیں';
 
   @override
-  String get markComplete => 'کام مکمل ہو گیا';
+  String get markComplete => 'کام مکمل کریں';
 
   @override
   String get cancelJob => 'یہ کام منسوخ کریں';
@@ -1014,10 +959,6 @@ class AppStringsUr extends AppStrings {
 
   @override
   String get rateHirer => 'کام دینے والے کو درجہ دیں';
-
-  @override
-  String get rateHirerPrivate =>
-      'یہ نہ اُنہیں دکھایا جاتا ہے نہ کسی اور کو۔ اس سے ہمیں مسئلہ کرنے والوں کا پتا چلتا ہے۔';
 
   @override
   String get rateWorkerPublic => 'یہ اُن کے پروفائل پر دکھایا جاتا ہے۔';
@@ -1304,11 +1245,11 @@ class AppStringsUr extends AppStrings {
   String get messageTooLong => 'یہ بہت لمبا ہے۔ تھوڑا تھوڑا کر کے بھیجیں۔';
 
   @override
-  String get openMessages => 'پیغامات';
+  String get openMessages => 'گفتگو کھولیں';
 
   @override
   String openMessagesWithCount(int count) {
-    return 'پیغامات · $count نئے';
+    return 'گفتگو کھولیں · $count نئے';
   }
 
   @override
@@ -2506,4 +2447,60 @@ class AppStringsUr extends AppStrings {
 
   @override
   String get detailFromYou => 'آپ سے فاصلہ';
+
+  @override
+  String get chatNotPhoneNote =>
+      'پیشکش قبول ہونے پر گفتگو کھلتی ہے، اس لیے پہلے سے کوئی فون نمبر نہیں دینا پڑتا۔';
+
+  @override
+  String get chatOpensOnAccept =>
+      'کام دینے والا آپ کی پیشکش قبول کرے تو گفتگو کھل جائے گی۔';
+
+  @override
+  String get statusSubmitted => 'تصدیق کا انتظار';
+
+  @override
+  String get submitWork => 'کام جمع کروائیں';
+
+  @override
+  String get taskCompleted => 'کام ہو گیا';
+
+  @override
+  String get submitNoteHint => 'کیے گئے کام کے بارے میں کچھ لکھیں (ضروری نہیں)';
+
+  @override
+  String get submitPhotoHint => 'ثبوت کی تصویر (ضروری نہیں)';
+
+  @override
+  String get submittedForHirer =>
+      'کام کرنے والے کے مطابق کام ہو گیا ہے۔ دیکھ لیں، پھر \"کام مکمل کریں\" دبائیں۔';
+
+  @override
+  String get submittedForWorker =>
+      'بھیج دیا گیا۔ کام دینے والے کی تصدیق کا انتظار ہے۔';
+
+  @override
+  String get notifWorkSubmitted => 'کام جمع ہو گیا ہے۔ دیکھ کر مکمل کریں۔';
+
+  @override
+  String get messagesFinished =>
+      'یہ کام مکمل ہو چکا۔ گفتگو صرف پڑھی جا سکتی ہے۔';
+
+  @override
+  String get rateHirerPublic =>
+      'کام کرنے والے آپ کے کام دیکھتے وقت یہ ریٹنگ دیکھتے ہیں۔';
+
+  @override
+  String reviewsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count آراء',
+      one: '1 رائے',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get hirerRating => 'ان کی ریٹنگ';
 }

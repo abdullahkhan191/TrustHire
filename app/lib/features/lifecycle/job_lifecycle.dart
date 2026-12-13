@@ -14,7 +14,10 @@ enum JobAction {
   /// The hirer says the worker has arrived and work has begun.
   confirmArrival,
 
-  /// The hirer says the work is done.
+  /// The worker says the work is done and sends it to the hirer (FR-055).
+  submitWork,
+
+  /// The hirer finishes a submitted job, which charges the commission (BR-17).
   markComplete,
 
   /// Either side calls it off.
@@ -60,9 +63,9 @@ class JobLifecycle {
   /// What this person can do to this job, in the order it should be offered.
   ///
   /// Deliberately not "what is technically possible". A bystander can do
-  /// nothing at all, and the worker's only power is to withdraw — Section 7
-  /// gives arrival and completion to the hirer, because the hirer is the one
-  /// who can see whether anybody turned up.
+  /// nothing at all. Finishing takes both sides: the worker submits and the
+  /// hirer finishes (BR-15, BR-17), so neither can claim or deny a fare alone.
+  /// Once the work is submitted it can no longer be called off.
   List<JobAction> actionsFor(Job job, {required JobRole role}) {
     if (role == JobRole.bystander) return const [];
     if (!job.status.isLive) return const [];
@@ -81,13 +84,13 @@ class JobLifecycle {
         JobAction.confirmArrival,
         JobAction.cancel,
       ],
-      (JobRole.hirer, JobStatus.inProgress) => const [
-        JobAction.markComplete,
+      (JobRole.hirer, JobStatus.inProgress) => const [JobAction.cancel],
+      (JobRole.hirer, JobStatus.submitted) => const [JobAction.markComplete],
+      (JobRole.worker, JobStatus.inProgress) => const [
+        JobAction.submitWork,
         JobAction.cancel,
       ],
-      // The worker can walk away, and that is all. Letting them mark a job
-      // complete would let them claim a fare the hirer has not agreed was
-      // earned.
+      (JobRole.worker, JobStatus.submitted) => const [],
       (JobRole.worker, _) => const [JobAction.cancel],
       _ => const [],
     };
@@ -106,6 +109,7 @@ class JobLifecycle {
 
     return switch (action) {
       JobAction.confirmArrival => JobStatus.inProgress,
+      JobAction.submitWork => JobStatus.submitted,
       JobAction.markComplete => JobStatus.completed,
       JobAction.cancel => JobStatus.cancelled,
       JobAction.acceptBooking => JobStatus.accepted,

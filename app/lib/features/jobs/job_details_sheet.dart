@@ -8,6 +8,7 @@ import '../../app/bid_controller.dart';
 import '../../app/account_controller.dart';
 import '../../app/job_controller.dart';
 import '../../app/profile_controller.dart';
+import '../../app/rating_controller.dart';
 import '../../app/wallet_controller.dart';
 import '../../core/formatters.dart';
 import '../../core/map_theme.dart';
@@ -24,10 +25,10 @@ import '../bidding/bidding_rules.dart';
 import '../bidding/offer_list.dart';
 import '../lifecycle/job_lifecycle.dart';
 import '../map/job_marker.dart';
+import '../ratings/worker_standing_view.dart';
 import '../lifecycle/job_status_panel.dart';
 import '../bidding/offer_sheet.dart';
 import '../create_job/create_job_screen.dart';
-import 'contact_panel.dart';
 import 'saved_jobs_controller.dart';
 import 'photo_gallery.dart';
 import '../../app/message_controller.dart';
@@ -203,9 +204,7 @@ class _Body extends StatelessWidget {
               if (job.isAudioOnly) ...[
                 const SizedBox(height: BrandSizing.spaceSm),
                 NoticePanel(
-                  message: job.hasContact
-                      ? strings.audioOnlyJobHelp
-                      : strings.audioOnlyJob,
+                  message: strings.audioOnlyJob,
                   icon: Icons.hearing_disabled_rounded,
                 ),
               ],
@@ -251,10 +250,23 @@ class _Body extends StatelessWidget {
                           ? poster!.name
                           : '${poster!.name} · ${poster!.area}',
                     ),
+                  // FR-040: a worker sees how the poster has been as a hirer.
+                  if (poster != null && !mine)
+                    _DetailRow(
+                      icon: Icons.star_rounded,
+                      label: strings.hirerRating,
+                      value: WorkerStandingView.summaryOf(
+                        context.watch<RatingController>().hirerStandingFor(
+                          poster!.id,
+                          jobs: context.watch<JobController>().jobs,
+                        ),
+                        strings,
+                      ),
+                    ),
                 ],
               ),
               // **The area's map under the area, since 0.30.** It sat at the
-              // very end, below the phone number, so "where is this?" was
+              // very end, so "where is this?" was
               // answered a long scroll after the row that asked it.
               const SizedBox(height: BrandSizing.spaceSm + 4),
               _MapPreview(job: job),
@@ -284,30 +296,15 @@ class _Body extends StatelessWidget {
               // on their own posting, above the offers they came to choose.
               JobStatusPanel(job: job, showsCancel: false, showsStatus: false),
 
-              // Money, before the phone number: from P1-2 the way to take a job is
-              // to offer a fare, not to ring the poster.
+              // Money first: the way to take a job is to offer a fare.
               const SizedBox(height: BrandSizing.spaceMd),
               _Bidding(job: job, viewerLocation: viewerLocation),
 
               const SizedBox(height: BrandSizing.spaceLg),
-              Text(strings.contact, style: theme.textTheme.titleMedium),
-              const SizedBox(height: BrandSizing.spaceSm),
-
-              // **Above the phone number, deliberately.** A thread stays with the
-              // job, so what was agreed can be looked up by either side later — a
-              // phone call leaves nothing behind, and Section 5's whole argument for
-              // revealing contact details at acceptance is that the two people now
-              // need to arrange something.
+              // **The only way to reach the other person** (FR-147, BR-51): no
+              // phone number is shown anywhere, so what was agreed stays with
+              // the job where either side can look it up.
               _MessagesRow(job: job),
-
-              // Your own number is not offered back to you behind a button;
-              // the line says how everybody else gets it instead.
-              if (job.hasContact && mine)
-                Text(strings.contactYours, style: theme.textTheme.bodyMedium)
-              else if (job.hasContact)
-                ContactPanel(number: job.contactNumber!)
-              else
-                Text(strings.noContactGiven, style: theme.textTheme.bodyMedium),
             ],
           ),
         ),

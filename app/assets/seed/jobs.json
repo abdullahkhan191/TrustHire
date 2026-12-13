@@ -544,10 +544,11 @@
     "scheduledMinute": 0,
     "postedBy": "user-023",
     "createdHoursAgo": 56.8,
-    "status": "inProgress",
+    "status": "submitted",
     "acceptedWorkerId": "user-011",
     "agreedFare": 2000,
-    "statusChangedHoursAgo": 6.0
+    "statusChangedHoursAgo": 6.0,
+    "submissionNote": "Finished. Please have a look when you can."
   },
   {
     "id": "seed-024",
@@ -1702,10 +1703,11 @@
     "postedBy": "user-011",
     "createdHoursAgo": 81.2,
     "contact": "0321 4018461",
-    "status": "inProgress",
+    "status": "submitted",
     "acceptedWorkerId": "user-025",
     "agreedFare": 14000,
-    "statusChangedHoursAgo": 21.0
+    "statusChangedHoursAgo": 21.0,
+    "submissionNote": "Finished. Please have a look when you can."
   },
   {
     "id": "seed-072",
@@ -3651,10 +3653,11 @@
     "voiceNoteSeconds": 13.5,
     "postedBy": "user-032",
     "createdHoursAgo": 22.6,
-    "status": "inProgress",
+    "status": "submitted",
     "acceptedWorkerId": "user-020",
     "agreedFare": 18000,
-    "statusChangedHoursAgo": 5.3
+    "statusChangedHoursAgo": 5.3,
+    "submissionNote": "Finished. Please have a look when you can."
   },
   {
     "id": "seed-153",

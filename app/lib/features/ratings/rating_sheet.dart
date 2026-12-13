@@ -117,13 +117,10 @@ class _RatingSheetState extends State<RatingSheet> {
 
             const SizedBox(height: BrandSizing.spaceSm),
             Text(
-              // Which kind of rating this is, before it is given rather than
-              // after. Section 10 keeps a hirer's score internal, and somebody
-              // who thought they were writing a public review would have been
-              // told the wrong thing about their own words.
+              // Who will see it, said before it is given rather than after.
               _isRatingWorker
                   ? strings.rateWorkerPublic
-                  : strings.rateHirerPrivate,
+                  : strings.rateHirerPublic,
               style: theme.textTheme.labelSmall?.copyWith(
                 color: theme.colorScheme.onSurfaceVariant,
               ),
@@ -187,7 +184,9 @@ class _StarPicker extends StatelessWidget {
                 iconSize: 36,
                 tooltip: strings.starsChosen(value),
                 icon: Icon(
-                  value <= stars ? Icons.star_rounded : Icons.star_border_rounded,
+                  value <= stars
+                      ? Icons.star_rounded
+                      : Icons.star_border_rounded,
                   color: value <= stars
                       ? context.colours.rating
                       : theme.colorScheme.outline,

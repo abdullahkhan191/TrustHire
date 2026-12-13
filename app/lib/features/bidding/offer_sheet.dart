@@ -155,6 +155,10 @@ class _OfferSheetState extends State<OfferSheet> {
             decoration: InputDecoration(hintText: strings.offerMessageHint),
           ),
 
+          // FR-042: said where a worker might otherwise type a number.
+          const SizedBox(height: BrandSizing.spaceSm),
+          Text(strings.chatOpensOnAccept, style: theme.textTheme.labelSmall),
+
           const SizedBox(height: BrandSizing.spaceLg),
           ElevatedButton(
             onPressed: _isSaving ? null : _send,
