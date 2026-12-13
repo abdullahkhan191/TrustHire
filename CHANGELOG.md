@@ -7,6 +7,8 @@
 ### Added
 
 - An Android APK is built on GitHub (`.github/workflows/android.yml`).
+- Gradle 9.5.0, Android Gradle Plugin 9.3.1 and Kotlin 2.4.20, as Flutter
+  3.50.3 requires.
 
 ### Fixed
 
