@@ -2,6 +2,8 @@ import 'package:flutter/foundation.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:record/record.dart';
 
+import 'recording_path.dart';
+
 /// Captures photos and voice notes and hands back raw bytes.
 ///
 /// Bytes rather than file paths, deliberately: a recording or picked image on
@@ -63,7 +65,7 @@ class CaptureService {
       await _recorder.start(
         // AAC in an m4a container plays back on every target, including web.
         const RecordConfig(encoder: AudioEncoder.aacLc, bitRate: 64000),
-        path: '',
+        path: await recordingPath(),
       );
       return true;
     } catch (error) {

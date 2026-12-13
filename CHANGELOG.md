@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+## [0.39.1] - 2026-12-13
+
+### Added
+
+- An Android APK is built on GitHub (`.github/workflows/android.yml`).
+
+### Fixed
+
+- On Android the app had no permission to read the location or use the
+  microphone, and voice notes had nowhere to be recorded to.
+
 ## [0.39.0] - 2026-12-13
 
 ### Added

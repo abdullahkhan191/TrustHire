@@ -5,7 +5,7 @@ publish_to: 'none'
 # Source of truth for the app version. Mirrored in lib/core/app_version.dart,
 # which test/version_test.dart checks against this line. Bump both on every
 # push that changes the app.
-version: 0.39.0+64
+version: 0.39.1+65
 
 environment:
   sdk: ^3.12.2
@@ -45,6 +45,7 @@ dependencies:
   # so it needs to work on every target including web.
   audioplayers: ^6.8.1
   image_picker: ^1.2.3
+  path_provider: ^2.1.6
   record: ^7.1.1
   url_launcher: ^6.3.2
 

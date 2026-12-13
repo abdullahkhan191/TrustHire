@@ -17,11 +17,11 @@ class AppVersion {
 
   /// Must match the `version:` line in `pubspec.yaml`, without the build
   /// number after the `+`.
-  static const name = '0.39.0';
+  static const name = '0.39.1';
 
   /// The build number — the part after the `+` in `pubspec.yaml`. Increments
   /// on every push, and never resets.
-  static const build = 64;
+  static const build = 65;
 
   /// What the app shows: `v0.18.0 (29)`.
   static String get label => 'v$name ($build)';

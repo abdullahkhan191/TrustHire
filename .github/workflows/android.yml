@@ -1,0 +1,39 @@
+name: Android APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - '.github/workflows/android.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.3'
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      # Signed with a debug key made on the runner: fine for testing, not for a
+      # store, and a new build cannot be installed over an older one.
+      - run: flutter build apk --release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: trusthire-apk
+          path: app/build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error

@@ -3,6 +3,11 @@
          in debug and profile builds, so a release APK drew every map as a
          blank background. -->
     <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Finding work nearby, and recording a voice note. Both are asked for
+         when first used. -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
     <application
         android:label="trust_hire"
         android:name="${applicationName}"
