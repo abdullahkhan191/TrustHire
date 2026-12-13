@@ -36,6 +36,19 @@ jobs:
           mkdir -p "$HOME/.gradle/init.d"
           cat > "$HOME/.gradle/init.d/mirror.gradle" <<'GRADLE'
           def mirror = 'https://maven-central.storage-download.googleapis.com/maven2/'
+          // Changes the address of Maven Central where the build already asks
+          // for it. Adding repositories to a project is refused by Flutter's
+          // own build settings.
+          def swap = { repos ->
+              repos.configureEach { repo ->
+                  if (repo instanceof MavenArtifactRepository &&
+                          repo.url.toString().startsWith('https://repo.maven.apache.org/')) {
+                      repo.url = mirror
+                  }
+              }
+          }
+          // Plugins: the mirror goes ahead of the plugin portal, which sends
+          // these downloads on to Maven Central.
           beforeSettings { settings ->
               settings.pluginManagement.repositories {
                   maven { url mirror }
@@ -43,9 +56,13 @@ jobs:
                   gradlePluginPortal()
               }
           }
+          settingsEvaluated { settings ->
+              swap(settings.pluginManagement.repositories)
+              swap(settings.dependencyResolutionManagement.repositories)
+          }
           allprojects {
-              buildscript.repositories { maven { url mirror }; google() }
-              repositories { maven { url mirror }; google() }
+              swap(buildscript.repositories)
+              swap(repositories)
           }
           GRADLE
       # Signed with a debug key made on the runner: fine for testing, not for a
