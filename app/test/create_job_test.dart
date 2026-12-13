@@ -84,7 +84,7 @@ void main() {
   }
 
   group('flexible posting', () {
-    test('an empty draft cannot be saved, and says why', () async {
+    test('ATC-29 FR-036, BR-12: an empty draft cannot be saved, and says why', () async {
       final (draft, _, _) = await buildDraft();
 
       expect(draft.hasContent, isFalse);
@@ -184,7 +184,7 @@ void main() {
     });
 
     test(
-      'three is the limit, and the fourth is refused, not swapped',
+      'ATC-30 FR-028, BR-50: three is the limit, and the fourth is refused, not swapped',
       () async {
         // Silently evicting the first choice would leave the user unable to
         // tell which three survived.

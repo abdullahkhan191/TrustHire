@@ -115,7 +115,7 @@ void main() {
   });
 
   group('commission', () {
-    test('is five per cent of the agreed fare', () {
+    test('ATC-36 FR-139, BR-29: is five per cent of the agreed fare', () {
       expect(rules.commissionOn(2000), 100);
       expect(rules.commissionOn(25000), 1250);
     });
@@ -141,7 +141,7 @@ void main() {
   });
 
   group('the first job credit', () {
-    test('covers the first commission, up to Rs. 500', () {
+    test('ATC-37 FR-093, BR-29: covers the first commission, up to Rs. 500', () {
       final entries = rules.onJobCompleted(
         wallet: Wallet(userId: 'w'),
         jobId: 'j1',
@@ -311,7 +311,7 @@ void main() {
       expect(rules.canTakeWork(wallet), isTrue);
     });
 
-    test('a second unpaid job locks the account', () {
+    test('ATC-38 FR-095, BR-31: a second unpaid job locks the account', () {
       // Section 11: "a second job goes unpaid on top of that".
       final wallet = walletWith([
         entry(WalletEntryKind.commission, -1000, jobId: 'j1'),
@@ -439,7 +439,7 @@ void main() {
   });
 
   group('the cancellation penalty', () {
-    test('is charged to the worker who walked away', () {
+    test('ATC-39 FR-048, BR-39: is charged to the worker who walked away', () {
       final entries = rules.onWorkerCancelled(jobId: 'j1', now: now);
 
       expect(entries.single.tokens, -WalletRules.cancellationPenaltyTokens);

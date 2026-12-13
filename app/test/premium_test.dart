@@ -72,7 +72,7 @@ void main() {
   );
 
   group('the hirer discount', () {
-    test('takes 2.5% off, in the hirer\'s favour', () {
+    test('ATC-40 FR-075, BR-20: takes 2.5% off, in the hirer\'s favour', () {
       expect(rules.priceForHirer(3000), 2925);
       expect(rules.discountOn(3000), 75);
 
@@ -142,7 +142,7 @@ void main() {
           isFalse);
     });
 
-    test('not somebody whose subscription ran out', () {
+    test('ATC-41 FR-137, BR-41: not somebody whose subscription ran out', () {
       // Section 9's lapse handling: future searches only.
       expect(
         rules.appearsInDirectory(listing(daysLeft: -1), now: now),
@@ -188,7 +188,7 @@ void main() {
   });
 
   group('how far a worker will travel', () {
-    test('their own radius, not the job\'s', () {
+    test('ATC-42 FR-066, BR-43: their own radius, not the job\'s', () {
       // Section 9 is explicit that this is "a separate mechanism from the
       // job-centered geofence in Mode A". In Mode A the hirer decides how far
       // to cast; here the worker decides how far to go.

@@ -42,7 +42,7 @@ void main() {
       WorkerProfile(userId: 'w1', tags: tags);
 
   group('tag overlap', () {
-    test('a specialty job never reaches a worker on the default tag', () {
+    test('ATC-26 FR-014, BR-09: a specialty job never reaches a worker on the default tag', () {
       // The single most important assertion in this file. A lawyer's job
       // showing up in a labourer's feed is exactly the failure Section 8
       // names, and the "she cannot do it, so she should not see it" call is
@@ -117,7 +117,7 @@ void main() {
       );
     });
 
-    test('a job in another city is not', () {
+    test('ATC-27 FR-016, BR-10: a job in another city is not', () {
       final faraway = job(location: muzaffarabad);
 
       expect(
@@ -293,7 +293,7 @@ void main() {
       );
     });
 
-    test('the default tag cannot be dropped', () {
+    test('ATC-28 FR-011, BR-07: the default tag cannot be dropped', () {
       // A worker with no tags would have an empty feed forever, and would have
       // no way to work out why.
       final stripped = worker(tags: {JobTag.plumbing}).withoutTag(JobTag.misc);

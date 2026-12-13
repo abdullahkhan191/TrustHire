@@ -30,7 +30,7 @@ void main() {
   const rules = VerificationRules();
 
   group('the CNIC number', () {
-    test('takes thirteen digits, punctuated or not', () {
+    test('ATC-20 FR-003, BR-01: takes thirteen digits, punctuated or not', () {
       expect(rules.normaliseCnic('35202-1234567-1'), '35202-1234567-1');
       expect(rules.normaliseCnic('3520212345671'), '35202-1234567-1');
       expect(rules.normaliseCnic(' 35202 1234567 1 '), '35202-1234567-1');
@@ -40,7 +40,7 @@ void main() {
       expect(rules.isPlausibleCnic('3520212345671'), isTrue);
     });
 
-    test('refuses anything that is not thirteen digits', () {
+    test('ATC-21 FR-003, BR-01: refuses anything that is not thirteen digits', () {
       expect(rules.isPlausibleCnic('35202-123456-1'), isFalse);
       expect(rules.isPlausibleCnic('35202-12345678-1'), isFalse);
       expect(rules.isPlausibleCnic('abcde-fghijkl-m'), isFalse);
@@ -134,7 +134,7 @@ void main() {
       expect(rules.namesMatch('Usman Raza', 'Usman Ahmed Raza'), isTrue);
     });
 
-    test('catches a different person', () {
+    test('ATC-25 FR-007, BR-04: catches a different person', () {
       expect(rules.namesMatch('Usman Raza', 'Bilal Awan'), isFalse);
       expect(rules.namesMatch('Usman Raza', ''), isFalse);
       expect(rules.namesMatch(null, 'Usman Raza'), isFalse);
@@ -175,7 +175,7 @@ void main() {
       );
     });
 
-    test('a late right code is expired, not wrong', () {
+    test('ATC-23 FR-006, BR-03: a late right code is expired, not wrong', () {
       // The honest answer to "I typed it correctly and it said wrong" is that
       // the code had run out. A screen that cannot tell those apart teaches
       // people to distrust the one that is their own fault.
@@ -186,7 +186,7 @@ void main() {
       );
     });
 
-    test('runs out of guesses', () {
+    test('ATC-24 FR-006, BR-03: runs out of guesses', () {
       expect(
         rules.check(
           challengeAt(sent, attempts: VerificationRules.maxAttempts),
@@ -233,7 +233,7 @@ void main() {
       expect(controller.mine.cnicOnFile, isFalse);
     });
 
-    test('the whole CNIC number never reaches storage', () async {
+    test('ATC-22 FR-004, BR-06: the whole CNIC number never reaches storage', () async {
       // **The one that matters.** Section 13 rules out looking a CNIC up, so a
       // complete national identity number is something the app would be
       // holding for no reason anybody could name.

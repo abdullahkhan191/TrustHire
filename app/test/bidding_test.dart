@@ -105,7 +105,7 @@ void main() {
       );
     });
 
-    test('a hirer cannot bid on their own job', () {
+    test('ATC-33 FR-043: a hirer cannot bid on their own job', () {
       expect(
         rules.refusalFor(
           job(postedBy: 'w1'),
@@ -222,7 +222,7 @@ void main() {
   });
 
   group('choosing', () {
-    test('one accepted, everyone else passed over', () {
+    test('ATC-34 FR-046, BR-37: one accepted, everyone else passed over', () {
       final all = [bid('a', 1500), bid('b', 2000), bid('c', 2500)];
       final after = rules.accept(all[1], allBidsOnJob: all);
 
@@ -258,7 +258,7 @@ void main() {
       expect(accepted.startingFare, 2000);
     });
 
-    test('a second acceptance changes nothing', () {
+    test('ATC-35 FR-047, BR-36: a second acceptance changes nothing', () {
       // The whole basis of Section 11: the commission is trustworthy because
       // the figure it is taken from was fixed before the work started.
       final accepted = job().withAcceptedBid(workerId: 'w9', fare: 1800);

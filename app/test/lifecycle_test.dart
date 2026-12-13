@@ -345,7 +345,7 @@ void main() {
   });
 
   group('the location reveal', () {
-    test('nobody sees the exact spot while offers are open', () {
+    test('ATC-32 FR-047, BR-11: nobody sees the exact spot while offers are open', () {
       for (final role in JobRole.values) {
         expect(
           lifecycle.revealsExactLocation(job(), role: role),

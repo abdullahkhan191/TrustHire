@@ -72,7 +72,7 @@ void main() {
       );
     });
 
-    test('nothing else does', () {
+    test('ATC-43 FR-122, BR-45: nothing else does', () {
       expect(rules.mayOpenCnic('user-009', disputes: const []), isFalse);
 
       // A dispute about somebody else is not a reason to look at this
@@ -129,7 +129,7 @@ void main() {
   });
 
   group('nothing happens without a line in the log', () {
-    test('approving', () async {
+    test('ATC-44 FR-120, BR-44: approving', () async {
       final panel = await admin();
       await panel.approve('user-009');
 

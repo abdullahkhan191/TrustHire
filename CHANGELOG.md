@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Test case IDs `ATC-20` to `ATC-44` added to the names of existing tests of the
+  core rules, for the report's traceability matrix. No app behaviour changed.
+
+## [Unreleased]
+
 ## [0.39.1] - 2026-12-13
 
 ### Added
