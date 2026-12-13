@@ -29,12 +29,37 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
+      # Maven Central often refuses GitHub's shared machines with "429 Too Many
+      # Requests", so Gradle tries Google's copy of it first.
+      - name: Use a Maven Central mirror
+        run: |
+          mkdir -p "$HOME/.gradle/init.d"
+          cat > "$HOME/.gradle/init.d/mirror.gradle" <<'GRADLE'
+          def mirror = 'https://maven-central.storage-download.googleapis.com/maven2/'
+          beforeSettings { settings ->
+              settings.pluginManagement.repositories {
+                  maven { url mirror }
+                  google()
+                  gradlePluginPortal()
+              }
+          }
+          allprojects {
+              buildscript.repositories { maven { url mirror }; google() }
+              repositories { maven { url mirror }; google() }
+          }
+          GRADLE
       # Signed with a debug key made on the runner: fine for testing, not for a
       # store, and a new build cannot be installed over an older one.
       - name: Build the APK
         run: |
           set -o pipefail
-          flutter build apk --release 2>&1 | tee build.log
+          # Downloads that succeeded are kept, so a retry gets further.
+          for attempt in 1 2 3; do
+            flutter build apk --release 2>&1 | tee build.log && exit 0
+            echo "Attempt $attempt failed"
+            sleep 60
+          done
+          exit 1
       # The full log needs a GitHub sign-in to read; a note on the run does not.
       - name: Say why it failed
         if: failure()
