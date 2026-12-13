@@ -7,7 +7,13 @@
 - Test case IDs `ATC-20` to `ATC-44` added to the names of existing tests of the
   core rules, for the report's traceability matrix. No app behaviour changed.
 
-## [Unreleased]
+### Added
+
+- `ml/trade_classifier/`: a classifier trained on 1,339 sentences in English,
+  Roman Urdu and Urdu that gives a job's trade, marks a question about the app,
+  or refuses anything else. Dataset, training script and results included
+  (test accuracy 0.75; 87% of off-topic questions refused on a separate
+  challenge set). Not connected to the app yet.
 
 ## [0.39.1] - 2026-12-13
 

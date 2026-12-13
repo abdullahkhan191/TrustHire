@@ -1,0 +1,27 @@
+                 precision    recall  f1-score   support
+
+       app_help      0.688     0.688     0.688        16
+applianceRepair      0.667     0.600     0.632        10
+         beauty      0.875     0.778     0.824         9
+      carpentry      0.571     0.800     0.667        10
+       cleaning      1.000     0.727     0.842        11
+   construction      0.714     0.556     0.625         9
+        cooking      0.889     0.800     0.842        10
+        driving      0.750     0.900     0.818        10
+     electrical      0.583     0.636     0.609        11
+      gardening      0.600     0.667     0.632         9
+          legal      0.625     0.556     0.588         9
+        masonry      0.727     0.800     0.762        10
+        medical      0.778     0.700     0.737        10
+           misc      0.714     0.909     0.800        11
+         moving      0.667     0.600     0.632        10
+      off_topic      0.851     0.905     0.877        63
+       painting      0.444     0.400     0.421        10
+       plumbing      0.700     0.636     0.667        11
+       security      0.875     0.778     0.824         9
+      tailoring      0.875     0.700     0.778        10
+       tutoring      0.900     0.900     0.900        10
+
+       accuracy                          0.754       268
+      macro avg      0.738     0.716     0.722       268
+   weighted avg      0.759     0.754     0.752       268

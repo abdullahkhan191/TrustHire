@@ -16,6 +16,8 @@ backend/
   database/              PostgreSQL schema: migrations/, test/, tool/
   ai-worker/             Cloudflare Worker between the app and the AI model
   stripe/                Creates Stripe test-mode payment links
+ml/
+  trade_classifier/      Trained model: job text to trade or off-topic (see its README)
 docs/
   product/               Overview, demo script, list of claims the app makes
   design/                Design system and brand guidelines
@@ -30,7 +32,7 @@ scripts/                 setup.ps1 and check.ps1
 |---|---|---|
 | Flutter (stable) | 3.50.3 | the app |
 | Node.js | 20 or newer | the AI worker |
-| Python | 3.10 or newer | the Stripe tool |
+| Python | 3.10 or newer | the Stripe tool and the trade classifier |
 | Android SDK | not set up yet | running on a phone or emulator |
 | PostgreSQL | 16, not set up yet | the database tests |
 

@@ -1,0 +1,685 @@
+# Sentences written for the TrustHire Job Text dataset.
+# A line "## label" starts a class. Every other line is "language|text":
+# en = English, ru = Roman Urdu, ur = Urdu script. Lines starting with # are notes.
+# Labels are the app's trade ids (app/lib/models/job_tag.dart), plus off_topic
+# for questions the app should not answer.
+
+## plumbing
+en|The kitchen sink is leaking from below
+en|Water keeps dripping from the bathroom tap
+en|Need someone to fix a burst pipe in the street line
+en|Toilet is not flushing properly
+en|Install a new water motor on the roof tank
+en|Shower has very low pressure
+en|Water tank overflows every night, float valve broken
+en|Drain in the courtyard is blocked
+en|Replace the old geyser pipes with new ones
+en|Fit a wash basin in the guest bathroom
+ru|Kitchen ka nalka tapak raha hai
+ru|Bathroom mein pani ka pipe phat gaya hai
+ru|Flush kaam nahi kar raha, plumber chahiye
+ru|Tanki se pani bahar gir raha hai
+ru|Gutter band ho gaya hai, pani wapas aa raha hai
+ru|Naya wash basin lagwana hai
+ru|Motor se pani upar nahi ja raha
+ru|Shower mein pani bohat kam aata hai
+ru|Sink ke neeche se pani nikal raha hai
+ru|Ghar ki pani ki line change karwani hai
+ru|Commode leak kar raha hai
+ru|Nalkay ki tooti badalni hai
+ur|باورچی خانے کا نلکا ٹپک رہا ہے
+ur|باتھ روم کا پائپ پھٹ گیا ہے
+ur|فلش ٹھیک سے کام نہیں کر رہا
+ur|ٹینکی سے پانی بہہ رہا ہے
+ur|گٹر بند ہو گیا ہے
+ur|نیا واش بیسن لگوانا ہے
+ur|پلمبر کی ضرورت ہے، پانی کی لائن خراب ہے
+ur|موٹر پانی اوپر نہیں چڑھا رہی
+
+## electrical
+en|Lights keep tripping in the main room
+en|Need new wiring for one room
+en|Fan is making a noise and runs slowly
+en|Install a ceiling fan in the bedroom
+en|Two switchboards are burnt, need replacement
+en|Fix the UPS connection to the house
+en|Put in a new electricity meter connection
+en|Sparks come from the kitchen socket
+en|Fit LED lights in the drawing room
+en|Change the breaker on the main board
+ru|Bijli ka kaam hai, wiring karwani hai
+ru|Pankha chal nahi raha
+ru|Switch board jal gaya hai
+ru|UPS ki wiring theek karni hai
+ru|Light baar baar trip ho rahi hai
+ru|Kamray mein naye bulb aur tube light lagani hain
+ru|Socket mein se chingari nikal rahi hai
+ru|Ghar mein current aa raha hai deewar mein
+ru|Electrician chahiye fan lagane ke liye
+ru|Main breaker badalna hai
+ru|Generator ki connection ghar se jorni hai
+ru|Bijli ka meter naya lagwana hai
+ur|بجلی کی وائرنگ کروانی ہے
+ur|پنکھا نہیں چل رہا
+ur|سوئچ بورڈ جل گیا ہے
+ur|الیکٹریشن چاہیے، لائٹ بار بار ٹرپ ہو رہی ہے
+ur|کمرے میں نئی لائٹس لگانی ہیں
+ur|ساکٹ سے چنگاری نکل رہی ہے
+ur|یو پی ایس کی وائرنگ ٹھیک کرنی ہے
+ur|بجلی کا میٹر لگوانا ہے
+
+## painting
+en|Paint two rooms before Eid
+en|Whitewash the outer wall of the house
+en|The ceiling has damp patches, needs repainting
+en|Polish the wooden doors and windows
+en|Paint the main gate, it is rusting
+en|Need weather coat on the front of the house
+en|Repaint a small shop inside
+en|Colour the boundary wall white
+en|Apply distemper in three bedrooms
+en|Fix cracks and paint the stairs
+ru|Do kamron mein rang karwana hai
+ru|Ghar ki deewaron pe paint karwana hai
+ru|Gate ko rang karna hai, zang lag gaya hai
+ru|Chhat pe seelan ke dhabbay hain, dobara paint chahiye
+ru|Safedi karwani hai poore ghar ki
+ru|Darwazon pe polish karwani hai
+ru|Dukaan ke andar naya rang chahiye
+ru|Bahar ki deewar pe weather coat lagwana hai
+ru|Painter chahiye Eid se pehle
+ru|Seerhiyon ka rang kharab ho gaya hai
+ru|Distemper karwana hai teen kamron mein
+ru|Grill aur khirkiyon pe enamel paint
+ur|دو کمروں میں رنگ کروانا ہے
+ur|گھر کی دیواروں پر پینٹ کرنا ہے
+ur|گیٹ کو رنگ کرنا ہے
+ur|سفیدی کروانی ہے
+ur|دروازوں پر پالش کروانی ہے
+ur|چھت پر سیلن ہے، دوبارہ پینٹ چاہیے
+ur|پینٹر چاہیے عید سے پہلے
+ur|باہر کی دیوار پر رنگ کرنا ہے
+
+## carpentry
+en|The wardrobe door has come off its hinge
+en|Make a new wooden cupboard for the kitchen
+en|Fix a broken bed frame
+en|The main door does not close properly
+en|Build bookshelves in the study
+en|Repair the legs of a dining table
+en|Fit new locks on the wooden doors
+en|Make a small wooden stand for plants
+en|Kitchen cabinets need new handles and hinges
+en|Sofa frame is broken on one side
+ru|Almari ka darwaza toot gaya hai
+ru|Lakri ki nayi almari banwani hai
+ru|Bed ka paya toot gaya hai
+ru|Darwaza theek se band nahi hota
+ru|Tarkhan chahiye kitchen cabinet ke liye
+ru|Kitabon ke liye shelf banwana hai
+ru|Dining table ki taangein hil rahi hain
+ru|Darwazon pe naye taalay lagane hain
+ru|Sofay ka dhaancha toot gaya hai
+ru|Furniture repair karwana hai
+ru|Khirki ki chaukhat kharab ho gayi hai
+ru|Bachon ke liye lakri ka bed banana hai
+ur|الماری کا دروازہ ٹوٹ گیا ہے
+ur|لکڑی کی نئی الماری بنوانی ہے
+ur|بیڈ کا پایہ ٹوٹ گیا ہے
+ur|ترکھان چاہیے
+ur|دروازہ ٹھیک سے بند نہیں ہوتا
+ur|فرنیچر کی مرمت کروانی ہے
+ur|کچن کیبنٹ کے قبضے بدلنے ہیں
+ur|کتابوں کے لیے شیلف بنوانا ہے
+
+## masonry
+en|Lay new tiles in the bathroom floor
+en|Plaster the back wall of the house
+en|Build a small brick wall around the garden
+en|Fix cracks in the courtyard floor
+en|Make two steps at the front door
+en|Repair the broken boundary wall
+en|Lay marble in the lounge
+en|Cement the roof to stop leaks
+en|Build a base for the water tank
+en|Redo the kitchen floor tiles
+ru|Bathroom ka farsh naye tile se lagana hai
+ru|Deewar pe plaster karna hai
+ru|Eenton ki chhoti deewar banani hai
+ru|Sehan ke farsh mein daraarein hain
+ru|Darwazay ke aagay do seerhiyan banani hain
+ru|Boundary wall toot gayi hai
+ru|Mistri chahiye tile lagane ke liye
+ru|Chhat pe cement ka kaam karna hai
+ru|Tanki ke liye base banana hai
+ru|Lounge mein marble lagwana hai
+ru|Kitchen ki tiles toot gayi hain
+ru|Raj mistri chahiye do din ke liye
+ur|باتھ روم میں نئی ٹائلیں لگانی ہیں
+ur|دیوار پر پلستر کرنا ہے
+ur|اینٹوں کی دیوار بنانی ہے
+ur|صحن کے فرش میں دراڑیں ہیں
+ur|راج مستری چاہیے
+ur|چھت پر سیمنٹ کا کام کرنا ہے
+ur|باؤنڈری وال ٹوٹ گئی ہے
+ur|لاؤنج میں ماربل لگوانا ہے
+
+## construction
+en|Build one extra room on the roof
+en|Need a contractor for a full house renovation
+en|Construct a garage at the side of the house
+en|Add a second storey to a small house
+en|Renovate an old shop completely
+en|Build a boundary and gate for an empty plot
+en|Need labour team for a two month building job
+en|Make a new kitchen extension
+en|Grey structure work for a five marla house
+en|Lay the foundation for a small room
+ru|Chhat pe ek kamra banwana hai
+ru|Poore ghar ki renovation karwani hai
+ru|Thekedar chahiye makan banane ke liye
+ru|Garage banwana hai ghar ke saath
+ru|Doosri manzil banwani hai
+ru|Purani dukaan ko naya banwana hai
+ru|Plot pe deewar aur gate banwana hai
+ru|Paanch marla ka grey structure banana hai
+ru|Kamray ki buniyaad dalni hai
+ru|Construction ka kaam hai do mahine ka
+ru|Kitchen ko barha karna hai
+ru|Makan ki tameer ke liye mazdoor aur mistri chahiye
+ur|چھت پر ایک کمرہ بنوانا ہے
+ur|پورے گھر کی مرمت اور تعمیر کروانی ہے
+ur|ٹھیکیدار چاہیے مکان بنانے کے لیے
+ur|گیراج بنوانا ہے
+ur|دوسری منزل بنوانی ہے
+ur|پلاٹ پر دیوار اور گیٹ بنوانا ہے
+ur|مکان کی بنیاد ڈالنی ہے
+ur|تعمیر کا کام دو مہینے کا ہے
+
+## applianceRepair
+en|Microwave stopped heating
+en|Fridge is not cooling at all
+en|AC needs a gas refill and service
+en|Washing machine does not spin
+en|Gas geyser will not light
+en|Split AC is dripping water inside
+en|Deep freezer makes a loud noise
+en|Iron does not heat up
+en|Water dispenser is not cooling
+en|Install a new split AC in the bedroom
+ru|Fridge thanda nahi kar raha
+ru|AC ki gas khatam ho gayi hai
+ru|Washing machine ghoom nahi rahi
+ru|Microwave garam nahi kar raha
+ru|Geyser jal nahi raha
+ru|AC se andar pani tapak raha hai
+ru|Freezer bohat shor karta hai
+ru|AC ki service karwani hai garmi se pehle
+ru|Istri garam nahi hoti
+ru|Water dispenser theek karwana hai
+ru|Naya split AC lagwana hai
+ru|Oven ka button kaam nahi karta
+ur|فریج ٹھنڈا نہیں کر رہا
+ur|اے سی کی گیس بھروانی ہے
+ur|واشنگ مشین نہیں گھوم رہی
+ur|مائیکرو ویو گرم نہیں کر رہا
+ur|گیزر نہیں جل رہا
+ur|اے سی کی سروس کروانی ہے
+ur|فریزر بہت شور کرتا ہے
+ur|استری گرم نہیں ہوتی
+
+## cleaning
+en|Deep clean the house before moving in
+en|Need a maid for daily sweeping and mopping
+en|Clean the windows and grilles
+en|Wash the carpets in two rooms
+en|Clean the water tank on the roof
+en|Office needs cleaning after renovation
+en|Sofa and curtains need washing
+en|Clean the kitchen and remove grease
+en|Weekly cleaning of a small flat
+en|Clean up after a wedding function at home
+ru|Ghar ki poori safai karwani hai
+ru|Rozana jharu pocha ke liye maasi chahiye
+ru|Khirkiyon aur grill ki safai
+ru|Qaleen dhulwane hain
+ru|Chhat wali tanki saaf karwani hai
+ru|Office ki safai karni hai renovation ke baad
+ru|Sofay aur pardon ki dhulai
+ru|Kitchen ki chiknai saaf karni hai
+ru|Har hafte flat ki safai
+ru|Shaadi ke baad ghar ki safai
+ru|Bathroom bohat ganda hai, saaf karwana hai
+ru|Naye ghar mein shift hone se pehle safai
+ur|گھر کی پوری صفائی کروانی ہے
+ur|روزانہ جھاڑو پوچے کے لیے ماسی چاہیے
+ur|کھڑکیوں کی صفائی
+ur|قالین دھلوانے ہیں
+ur|چھت والی ٹینکی صاف کروانی ہے
+ur|کچن کی چکنائی صاف کرنی ہے
+ur|دفتر کی صفائی کرنی ہے
+ur|صوفے اور پردوں کی دھلائی
+
+## moving
+en|Shift furniture to a new house across town
+en|Need a loader pickup for household items
+en|Move shop stock to a new location
+en|Carry a fridge and sofa up to the third floor
+en|Pack and move a two bedroom flat
+en|Need two labourers to load a truck
+en|Shift office furniture on Sunday
+en|Move a piano carefully to the next street
+en|Bring a new bed from the market to home
+en|Transport boxes from the godown to the shop
+ru|Saman naye ghar shift karna hai
+ru|Loader chahiye ghar ka saman le jane ke liye
+ru|Dukaan ka maal doosri jagah le jana hai
+ru|Fridge aur sofa teesri manzil pe chadhana hai
+ru|Do kamron ka saman pack karke shift karna hai
+ru|Truck load karne ke liye do bande chahiye
+ru|Itwar ko office ka furniture shift karna hai
+ru|Market se bed ghar tak lana hai
+ru|Godam se dabbe dukaan tak pohnchane hain
+ru|Ghar badal rahe hain, shifting mein madad chahiye
+ru|Suzuki pickup chahiye saman ke liye
+ru|Hostel ka saman ghar le jana hai
+ur|سامان نئے گھر شفٹ کرنا ہے
+ur|لوڈر چاہیے گھر کا سامان لے جانے کے لیے
+ur|دکان کا مال دوسری جگہ لے جانا ہے
+ur|فریج اور صوفہ تیسری منزل پر چڑھانا ہے
+ur|ٹرک لوڈ کرنے کے لیے دو بندے چاہیے
+ur|گھر بدل رہے ہیں، شفٹنگ میں مدد چاہیے
+ur|سامان پیک کر کے شفٹ کرنا ہے
+ur|گودام سے ڈبے دکان تک پہنچانے ہیں
+
+## driving
+en|Airport drop at 4am
+en|Need a driver for the whole day
+en|Drive my car to Lahore and back
+en|Pick the children from school every day
+en|Driver for a wedding car on Saturday
+en|Take my mother to the hospital and wait
+en|Monthly driver for office pick and drop
+en|Need someone to drive a rented coaster
+en|Drop guests to the railway station
+en|Drive a loader van for one week
+ru|Subah 4 baje airport chhorna hai
+ru|Poore din ke liye driver chahiye
+ru|Gaari Lahore le ke jani hai aur wapas lani hai
+ru|Bachon ko school se lana hai rozana
+ru|Shaadi ki gaari ke liye driver
+ru|Ammi ko hospital le jana hai
+ru|Office ke pick and drop ke liye mahana driver
+ru|Mehmanon ko station chhorna hai
+ru|Coaster chalane wala chahiye
+ru|Mujhe Islamabad tak gaari chala ke le jaye koi
+ru|Raat ko ghar chhorne ke liye driver chahiye
+ru|Ek hafte ke liye van chalani hai
+ur|صبح چار بجے ایئرپورٹ چھوڑنا ہے
+ur|پورے دن کے لیے ڈرائیور چاہیے
+ur|گاڑی لاہور لے کر جانی ہے
+ur|بچوں کو اسکول سے لانا ہے
+ur|شادی کی گاڑی کے لیے ڈرائیور
+ur|امی کو ہسپتال لے جانا ہے
+ur|مہمانوں کو اسٹیشن چھوڑنا ہے
+ur|دفتر آنے جانے کے لیے ماہانہ ڈرائیور
+
+## gardening
+en|Cut the grass in the front lawn
+en|Plant new flowers along the wall
+en|Trim the hedges and trees
+en|Need a gardener twice a week
+en|Water the plants while we are away
+en|Make a small vegetable patch on the roof
+en|Remove weeds from the garden
+en|Put new soil and fertiliser in the pots
+en|Cut a dry tree branch over the gate
+en|Lay new grass in the backyard
+ru|Lawn ki ghaas katwani hai
+ru|Deewar ke saath naye phool lagane hain
+ru|Paudon ki kaant chhaant karni hai
+ru|Haftay mein do din mali chahiye
+ru|Hum bahar ja rahe hain, paudon ko pani dena hai
+ru|Chhat pe sabzi ugani hai
+ru|Bagh se jhaarian nikalni hain
+ru|Gamlon mein nayi mitti aur khaad dalni hai
+ru|Darakht ki sookhi shaakh kaatni hai
+ru|Peechay naya ghaas lagwana hai
+ru|Ghar ke bagheechay ki dekh bhaal
+ru|Mali chahiye roz subah ke liye
+ur|لان کی گھاس کٹوانی ہے
+ur|نئے پھول لگانے ہیں
+ur|پودوں کی کانٹ چھانٹ کرنی ہے
+ur|مالی چاہیے ہفتے میں دو دن
+ur|پودوں کو پانی دینا ہے
+ur|باغ سے جھاڑیاں نکالنی ہیں
+ur|گملوں میں نئی مٹی ڈالنی ہے
+ur|درخت کی سوکھی شاخ کاٹنی ہے
+
+## tailoring
+en|Stitch three shalwar kameez suits
+en|Alter the length of two trousers
+en|Stitch cushion covers for the sofa
+en|Make school uniforms for two children
+en|Fix the zip on a jacket
+en|Stitch a bridal dress with embroidery
+en|Make new curtains for the drawing room
+en|Take in a kurta that is too loose
+en|Stitch a waistcoat for a wedding
+en|Hem the bottoms of five dupattas
+ru|Teen jorray silwane hain
+ru|Do pant chhoti karwani hain
+ru|Sofay ke cushion cover silwane hain
+ru|Bachon ki school uniform silwani hai
+ru|Jacket ki zip theek karni hai
+ru|Dulhan ka jora silwana hai kadhai ke saath
+ru|Drawing room ke parday silwane hain
+ru|Kurta dheela hai, tang karwana hai
+ru|Shaadi ke liye waistcoat silwana hai
+ru|Darzi chahiye Eid ke kapron ke liye
+ru|Dupattay ki pecho karwani hai
+ru|Kameez ki aasteen chhoti karni hai
+ur|تین جوڑے سلوانے ہیں
+ur|دو پتلونیں چھوٹی کروانی ہیں
+ur|بچوں کا اسکول یونیفارم سلوانا ہے
+ur|جیکٹ کی زپ ٹھیک کرنی ہے
+ur|دلہن کا جوڑا سلوانا ہے
+ur|پردے سلوانے ہیں
+ur|درزی چاہیے عید کے کپڑوں کے لیے
+ur|کرتا ڈھیلا ہے، تنگ کروانا ہے
+
+## cooking
+en|Catering for a small mehndi
+en|Cook biryani for fifty guests
+en|Need a cook for daily lunch and dinner
+en|Make food for a birthday party at home
+en|Cook for a family of six for one week
+en|Prepare BBQ for a weekend gathering
+en|Bake a cake and snacks for a small event
+en|Need a chef for a dawat of thirty people
+en|Make healthy meals for an elderly person
+en|Cook iftar for a gathering in Ramzan
+ru|Mehndi ke liye khana banwana hai
+ru|Pachas logon ke liye biryani pakani hai
+ru|Rozana do waqt ka khana banane wala chahiye
+ru|Salgirah ke liye khana tayar karna hai
+ru|Ek hafte ke liye bawarchi chahiye
+ru|BBQ banana hai weekend pe
+ru|Tees mehmanon ki dawat ka khana
+ru|Buzurg ke liye halka khana banana hai
+ru|Iftar ka khana tayar karna hai
+ru|Ghar pe cook chahiye mahine ke liye
+ru|Qorma aur naan banwane hain function ke liye
+ru|Degh pakani hai niyaz ke liye
+ur|مہندی کے لیے کھانا بنوانا ہے
+ur|پچاس لوگوں کے لیے بریانی پکانی ہے
+ur|روزانہ کھانا بنانے والا چاہیے
+ur|باورچی چاہیے ایک ہفتے کے لیے
+ur|دعوت کا کھانا تیار کرنا ہے
+ur|افطار کا کھانا بنانا ہے
+ur|سالگرہ کے لیے کھانا بنانا ہے
+ur|نیاز کے لیے دیگ پکانی ہے
+
+## tutoring
+en|Maths tutor for class 9
+en|Quran teacher for two children
+en|English conversation practice twice a week
+en|Help with O level chemistry
+en|Home tuition for a class 5 student
+en|Prepare my son for the entry test
+en|Teach computer basics to my father
+en|Physics teacher for FSc part 2
+en|Online Urdu lessons for a child abroad
+en|Help my daughter with homework every evening
+ru|Class 9 ke liye maths ka tutor chahiye
+ru|Bachon ke liye Quran parhane wale qari sahib
+ru|English bolna seekhna hai
+ru|O level chemistry ki tuition
+ru|Panchvi class ke bachay ko ghar pe parhana hai
+ru|Entry test ki tayari karwani hai
+ru|Abbu ko computer chalana sikhana hai
+ru|FSc physics ke liye ustad chahiye
+ru|Beti ko roz shaam homework karwana hai
+ru|Matric ke paper ki tayari
+ru|Ghar pe tuition ke liye teacher
+ru|Bachay ko Urdu parhani hai online
+ur|نویں جماعت کے لیے ریاضی کا ٹیوٹر چاہیے
+ur|بچوں کو قرآن پڑھانے کے لیے قاری صاحب
+ur|انگریزی بولنا سیکھنا ہے
+ur|گھر پر ٹیوشن کے لیے استاد چاہیے
+ur|انٹری ٹیسٹ کی تیاری کروانی ہے
+ur|میٹرک کے پیپر کی تیاری
+ur|بیٹی کو روز ہوم ورک کروانا ہے
+ur|ابو کو کمپیوٹر سکھانا ہے
+
+## security
+en|Need a guard for the night at a shop
+en|Security guard for a wedding function
+en|Chowkidar for a house under construction
+en|Install CCTV cameras at home
+en|Armed guard for a bank visit
+en|Watchman for a plot for one month
+en|Guard for the street gate at night
+en|Need security staff for a school event
+en|Someone to watch the house while we travel
+en|Night duty guard for a warehouse
+ru|Dukaan ke liye raat ka guard chahiye
+ru|Shaadi ke function pe security guard
+ru|Zer-e-tameer ghar ke liye chowkidar
+ru|Ghar pe CCTV camera lagwane hain
+ru|Bank jane ke liye hathiyar band guard
+ru|Plot ki nigrani ke liye chowkidar ek mahine
+ru|Gali ke gate pe raat ka chowkidar
+ru|School ke event ke liye security staff
+ru|Hum safar pe hain, ghar ki nigrani karni hai
+ru|Godam ke liye raat ki duty wala guard
+ru|Chowkidar chahiye mahana tankhwah pe
+ru|Office ke bahar guard rakhna hai
+ur|دکان کے لیے رات کا گارڈ چاہیے
+ur|شادی کی تقریب پر سیکیورٹی گارڈ
+ur|چوکیدار چاہیے
+ur|گھر پر سی سی ٹی وی کیمرے لگوانے ہیں
+ur|پلاٹ کی نگرانی کے لیے چوکیدار
+ur|گودام کے لیے رات کا گارڈ
+ur|اسکول کی تقریب کے لیے سیکیورٹی
+ur|ہم سفر پر ہیں، گھر کی نگرانی کرنی ہے
+
+## legal
+en|Rent agreement to check before signing
+en|Need a lawyer for a property dispute
+en|Help with a family court case
+en|Prepare a will for my father
+en|Legal advice on a land transfer
+en|Register a small business with the right papers
+en|Draft a sale deed for a plot
+en|Advice on an unpaid salary complaint
+en|Help to file a case in the consumer court
+en|Check the papers of a house before buying
+ru|Kiraya nama check karwana hai sign se pehle
+ru|Zameen ke jhagray ke liye wakeel chahiye
+ru|Family court ka case hai, madad chahiye
+ru|Abbu ki wasiyat likhwani hai
+ru|Zameen ka intiqal karwane ka mashwara
+ru|Business register karwana hai
+ru|Plot ka bay nama tayar karwana hai
+ru|Tankhwah nahi mili, qanooni mashwara chahiye
+ru|Consumer court mein case darj karna hai
+ru|Ghar khareedne se pehle kaghzat check karwane hain
+ru|Advocate chahiye court ki tareekh ke liye
+ru|Stamp paper pe muahida likhwana hai
+ur|کرایہ نامہ چیک کروانا ہے
+ur|زمین کے جھگڑے کے لیے وکیل چاہیے
+ur|فیملی کورٹ کا کیس ہے
+ur|وصیت لکھوانی ہے
+ur|زمین کے انتقال کا مشورہ
+ur|پلاٹ کا بیع نامہ تیار کروانا ہے
+ur|قانونی مشورہ چاہیے
+ur|گھر خریدنے سے پہلے کاغذات چیک کروانے ہیں
+
+## medical
+en|Nurse to change a dressing at home
+en|Caregiver for an elderly patient at night
+en|Check blood pressure and sugar daily
+en|Give injections at home for one week
+en|Physiotherapy at home after a knee operation
+en|Doctor home visit for a sick child
+en|Attendant for a bed ridden patient
+en|Fit a drip at home
+en|Help a patient with exercises after a stroke
+en|Look after my grandmother during the day
+ru|Ghar pe patti badalne ke liye nurse chahiye
+ru|Buzurg mareez ke liye raat ka attendant
+ru|Rozana BP aur sugar check karna hai
+ru|Ek hafte ghar pe injection lagwane hain
+ru|Ghutne ke operation ke baad physiotherapy
+ru|Beemar bachay ke liye doctor ghar aaye
+ru|Bistar pe mareez ki dekh bhaal
+ru|Ghar pe drip lagwani hai
+ru|Faalij ke baad exercise karwani hai
+ru|Daadi amma ki din mein dekh bhaal karni hai
+ru|Nurse chahiye operation ke baad
+ru|Mareez ko dawai time pe deni hai
+ur|گھر پر پٹی بدلنے کے لیے نرس چاہیے
+ur|بزرگ مریض کی دیکھ بھال
+ur|روزانہ بلڈ پریشر اور شوگر چیک کرنا ہے
+ur|گھر پر انجکشن لگوانے ہیں
+ur|ڈاکٹر گھر آ کر بچے کو دیکھے
+ur|گھر پر ڈرپ لگوانی ہے
+ur|آپریشن کے بعد فزیوتھراپی
+ur|مریض کو وقت پر دوائی دینی ہے
+
+## beauty
+en|Haircut at home for two children
+en|Bridal makeup on the wedding day
+en|Mehndi design for hands and feet
+en|Facial and threading at home
+en|Beard trim and haircut at home for an old man
+en|Makeup for a party tonight
+en|Hair colour and blow dry at home
+en|Manicure and pedicure for three people
+en|Waxing and facial before Eid
+en|Groom makeup and hair setting
+ru|Ghar pe bachon ki hajamat
+ru|Dulhan ka makeup shaadi wale din
+ru|Haathon aur pairon pe mehndi lagwani hai
+ru|Ghar pe facial aur threading
+ru|Abbu ki daarhi aur baal ghar pe katne hain
+ru|Aaj raat party ke liye makeup
+ru|Baalon ko rang aur blow dry
+ru|Teen logon ka manicure pedicure
+ru|Eid se pehle waxing aur facial
+ru|Dulhay ka makeup aur baal set karne hain
+ru|Beautician ghar aa sakti hai?
+ru|Nai chahiye ghar pe baal katne ke liye
+ur|گھر پر بچوں کی حجامت
+ur|دلہن کا میک اپ
+ur|ہاتھوں پر مہندی لگوانی ہے
+ur|گھر پر فیشل اور تھریڈنگ
+ur|ابو کی داڑھی اور بال کاٹنے ہیں
+ur|پارٹی کے لیے میک اپ
+ur|بالوں کو رنگ کرنا ہے
+ur|عید سے پہلے فیشل
+
+## misc
+en|Help needed for a day
+en|Need a helper to stand in a queue at the bank
+en|Someone to run errands for the afternoon
+en|Help to set up chairs for a function
+en|Need a person to deliver some documents
+en|Help an old man with shopping
+en|Odd jobs around the house for one day
+en|Extra hands for a stall at a fair
+en|Fill up and carry water bottles for an event
+en|Need a labourer for general work
+ru|Ek din ke liye madad chahiye
+ru|Bank ki line mein khara hone ke liye banda chahiye
+ru|Dopehar mein kuch chhote kaam karwane hain
+ru|Function ke liye kursiyan lagani hain
+ru|Kuch kaghzat pohnchane hain
+ru|Buzurg ke saath bazaar jana hai
+ru|Ghar ke chhote motay kaam
+ru|Mela mein stall pe madad chahiye
+ru|Mazdoor chahiye aam kaam ke liye
+ru|Koi bhi kaam ho, helper chahiye
+ru|Tent lagane mein madad karni hai
+ru|Saara din saath reh ke kaam karna hai
+ur|ایک دن کے لیے مدد چاہیے
+ur|بینک کی لائن میں کھڑا ہونے کے لیے بندہ چاہیے
+ur|گھر کے چھوٹے موٹے کام
+ur|تقریب کے لیے کرسیاں لگانی ہیں
+ur|کچھ کاغذات پہنچانے ہیں
+ur|مزدور چاہیے عام کام کے لیے
+ur|بزرگ کے ساتھ بازار جانا ہے
+ur|ٹینٹ لگانے میں مدد چاہیے
+
+## off_topic
+en|Who won the cricket match yesterday?
+en|Write an essay on climate change
+en|What is the capital of France?
+en|Tell me a joke
+en|What will the weather be tomorrow?
+en|Who is the prime minister of Pakistan?
+en|Solve this maths equation for me
+en|Write a poem about love
+en|How do I make a website in Python?
+en|What is the price of gold today?
+en|Translate this paragraph into French
+en|Who wrote Hamlet?
+en|Give me tips to lose weight
+en|What movies are showing this week?
+en|Summarise the news for today
+en|Explain quantum physics simply
+en|What is the dollar rate today?
+en|Recommend a good book to read
+en|How far is the moon from the earth?
+en|Write my university assignment
+en|What is your favourite colour?
+en|Help me write a cover letter for a bank job
+en|Which phone should I buy under 50000?
+en|Tell me about the history of the Mughal empire
+en|Who will win the next election?
+en|What is the best diet for diabetes?
+en|Play some music
+en|How do I hack my neighbour's wifi?
+en|Generate a picture of a cat
+en|What is the meaning of life?
+ru|Kal ka cricket match kis ne jeeta?
+ru|Climate change pe essay likh do
+ru|France ka capital kya hai?
+ru|Koi lateefa sunao
+ru|Kal mausam kaisa hoga?
+ru|Pakistan ka prime minister kaun hai?
+ru|Ye sawal hal kar do
+ru|Mohabbat pe shayari likho
+ru|Python mein website kaise banate hain?
+ru|Aaj sonay ka rate kya hai?
+ru|Dollar ka rate kitna hai aaj?
+ru|Koi achi kitab batao
+ru|Mera assignment likh do
+ru|Wazan kam karne ke tareeqay batao
+ru|Is hafte kaunsi film lagi hai?
+ru|Aaj ki khabrein batao
+ru|Pachas hazar mein kaunsa mobile lun?
+ru|Mughal saltanat ki tareekh batao
+ru|Agla election kaun jeetega?
+ru|Sugar ke mareez ko kya khana chahiye?
+ru|Gaana chalao
+ru|Zindagi ka maqsad kya hai?
+ru|Tum kaun ho aur kis ne banaya?
+ru|Mujhe CV likhne mein madad karo
+ru|Chand zameen se kitna door hai?
+ur|کل کا کرکٹ میچ کس نے جیتا؟
+ur|موسمیاتی تبدیلی پر مضمون لکھ دو
+ur|فرانس کا دارالحکومت کیا ہے؟
+ur|کوئی لطیفہ سناؤ
+ur|کل موسم کیسا ہوگا؟
+ur|پاکستان کا وزیر اعظم کون ہے؟
+ur|محبت پر شاعری لکھو
+ur|آج سونے کا ریٹ کیا ہے؟
+ur|ڈالر کا ریٹ کتنا ہے؟
+ur|کوئی اچھی کتاب بتاؤ
+ur|میرا اسائنمنٹ لکھ دو
+ur|آج کی خبریں بتاؤ
+ur|مغل سلطنت کی تاریخ بتاؤ
+ur|اگلا الیکشن کون جیتے گا؟
+ur|زندگی کا مقصد کیا ہے؟
