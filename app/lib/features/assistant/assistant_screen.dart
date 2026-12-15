@@ -226,6 +226,9 @@ class _AiStatusBar extends StatelessWidget {
     final theme = Theme.of(context);
     final ai = context.watch<AiController>();
 
+    // Where there is no AI to speak of, there is nothing to tell the user.
+    if (ai.state == AiState.unavailable) return const SizedBox.shrink();
+
     final (IconData icon, String text, Widget? action) = switch (ai.state) {
       // Who will answer, not who did: nothing has been asked yet.
       AiState.on => (
@@ -539,31 +542,34 @@ class _Answered extends StatelessWidget {
                   ),
                 ),
               ),
-          Row(
-            children: [
-              Icon(
-                reply.model == null
-                    ? Icons.text_fields_rounded
-                    : Icons.cloud_rounded,
-                size: 14,
-                color: theme.colorScheme.onSurfaceVariant,
-              ),
-              const SizedBox(width: BrandSizing.spaceXs),
-              Expanded(
-                child: Text(
-                  switch (reply.aiFailure) {
-                    null => author,
-                    AssistantEngine.setAside => strings.assistantAiSetAsideNote,
-                    'timeout' => strings.assistantAiSlowNote,
-                    _ => strings.assistantAiFailedNote,
-                  },
-                  style: theme.textTheme.labelSmall?.copyWith(
-                    color: theme.colorScheme.onSurfaceVariant,
+          // Who answered is said only where an AI had a part in it.
+          if (reply.model != null || reply.aiFailure != null)
+            Row(
+              children: [
+                Icon(
+                  reply.model == null
+                      ? Icons.text_fields_rounded
+                      : Icons.cloud_rounded,
+                  size: 14,
+                  color: theme.colorScheme.onSurfaceVariant,
+                ),
+                const SizedBox(width: BrandSizing.spaceXs),
+                Expanded(
+                  child: Text(
+                    switch (reply.aiFailure) {
+                      null => author,
+                      AssistantEngine.setAside =>
+                        strings.assistantAiSetAsideNote,
+                      'timeout' => strings.assistantAiSlowNote,
+                      _ => strings.assistantAiFailedNote,
+                    },
+                    style: theme.textTheme.labelSmall?.copyWith(
+                      color: theme.colorScheme.onSurfaceVariant,
+                    ),
                   ),
                 ),
-              ),
-            ],
-          ),
+              ],
+            ),
         ],
       ),
     );

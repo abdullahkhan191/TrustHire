@@ -760,8 +760,8 @@ void main() {
     expect(find.text('What are you looking for?'), findsOneWidget);
     expect(
       find.text('Matched from your words. No AI is involved.'),
-      findsOneWidget,
-      reason: 'off the web there is no model, and the screen says so',
+      findsNothing,
+      reason: 'off the web there is no model, and nothing says so',
     );
 
     await tester.tap(find.text('Who can fix wiring?'));
@@ -773,6 +773,7 @@ void main() {
       findsWidgets,
       reason: 'the answer names the trade it searched for',
     );
+    expect(find.textContaining('No AI'), findsNothing);
   });
 
   // 0.37: asked on the live site for "job with a voice note" and "my posts",
